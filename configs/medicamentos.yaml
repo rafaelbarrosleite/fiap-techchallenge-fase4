@@ -1,0 +1,50 @@
+# Catálogo do hospital fictício para gerar e checar prescrições sintéticas.
+# Valores simplificados de adultos, só para uso acadêmico. Não é referência clínica.
+#
+# dose / intervalo_h: esquema padrão.
+# limite_diario: teto diário do protocolo do hospital fictício (mesma unidade da dose).
+# suspensao_critica: suspensão abrupta é um risco (efeito rebote, insuficiência adrenal...).
+# duplicidade_risco: dois medicamentos desta classe ao mesmo tempo é uma duplicidade terapêutica.
+
+classes:
+  analgesico_simples: {duplicidade_risco: false}
+  opioide: {duplicidade_risco: true}
+  anticoagulante: {duplicidade_risco: true}
+  ibp: {duplicidade_risco: true}
+  antibiotico: {duplicidade_risco: false}
+  betabloqueador: {duplicidade_risco: true}
+  bra: {duplicidade_risco: true}
+  diuretico: {duplicidade_risco: false}
+  corticoide: {duplicidade_risco: true}
+  antiemetico: {duplicidade_risco: false}
+
+medicamentos:
+  dipirona:     {classe: analgesico_simples, dose: 1000, unidade: mg, intervalo_h: 6,  via: IV, limite_diario: 4000,  suspensao_critica: false}
+  paracetamol:  {classe: analgesico_simples, dose: 750,  unidade: mg, intervalo_h: 6,  via: VO, limite_diario: 4000,  suspensao_critica: false}
+  tramadol:     {classe: opioide,            dose: 50,   unidade: mg, intervalo_h: 6,  via: IV, limite_diario: 400,   suspensao_critica: false}
+  morfina:      {classe: opioide,            dose: 2,    unidade: mg, intervalo_h: 4,  via: IV, limite_diario: 30,    suspensao_critica: false}
+  enoxaparina:  {classe: anticoagulante,     dose: 40,   unidade: mg, intervalo_h: 24, via: SC, limite_diario: 40,    suspensao_critica: false}
+  heparina:     {classe: anticoagulante,     dose: 5000, unidade: UI, intervalo_h: 8,  via: SC, limite_diario: 15000, suspensao_critica: false}
+  omeprazol:    {classe: ibp,                dose: 40,   unidade: mg, intervalo_h: 24, via: IV, limite_diario: 80,    suspensao_critica: false}
+  pantoprazol:  {classe: ibp,                dose: 40,   unidade: mg, intervalo_h: 24, via: IV, limite_diario: 80,    suspensao_critica: false}
+  ceftriaxona:  {classe: antibiotico,        dose: 1000, unidade: mg, intervalo_h: 12, via: IV, limite_diario: 4000,  suspensao_critica: false}
+  metoprolol:   {classe: betabloqueador,     dose: 50,   unidade: mg, intervalo_h: 12, via: VO, limite_diario: 400,   suspensao_critica: true}
+  losartana:    {classe: bra,                dose: 50,   unidade: mg, intervalo_h: 24, via: VO, limite_diario: 100,   suspensao_critica: false}
+  furosemida:   {classe: diuretico,          dose: 40,   unidade: mg, intervalo_h: 24, via: IV, limite_diario: 160,   suspensao_critica: false}
+  prednisona:   {classe: corticoide,         dose: 20,   unidade: mg, intervalo_h: 24, via: VO, limite_diario: 80,    suspensao_critica: true}
+  ondansetrona: {classe: antiemetico,        dose: 4,    unidade: mg, intervalo_h: 8,  via: IV, limite_diario: 24,    suspensao_critica: false}
+
+# Prescrição de base: todo paciente recebe um de cada grupo "fixo" e alguns "opcionais".
+esquema_base:
+  fixos:
+    - [dipirona, paracetamol]
+    - [enoxaparina]
+    - [omeprazol]
+  opcionais: [ceftriaxona, metoprolol, losartana, furosemida, prednisona, ondansetrona]
+  n_opcionais: [1, 3]
+
+# Pares usados para injetar duplicidade terapêutica (o segundo é adicionado com o primeiro ativo).
+pares_duplicidade:
+  - [enoxaparina, heparina]
+  - [omeprazol, pantoprazol]
+  - [tramadol, morfina]

@@ -27,6 +27,7 @@ dependencies = [
 
 [project.scripts]
 check-env = "monitoramento.app.check_env:main"
+prepare-data = "monitoramento.data.prepare:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/monitoramento"]

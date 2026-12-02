@@ -1,0 +1,82 @@
+# Fontes de dados e parâmetros da M1. Lido por `uv run prepare-data`.
+
+semente: 42
+
+# Data fictícia da internação. O MIMIC-III desloca as datas (anos 2100+);
+# mantemos só a hora do dia de início de cada registro, que importa para dia/noite.
+data_referencia: "2026-11-02"
+
+sinais_vitais:
+  fonte: MIMIC-III Waveform Database Matched Subset v1.0 (registros numéricos, 1 amostra/min)
+  url_base: https://physionet.org/files/mimic3wdb-matched/1.0/
+  licenca: Open Data Commons Open Database License v1.0
+  citacao: >-
+    Moody B, Moody G, Villarroel M, Clifford GD, Silva I. MIMIC-III Waveform Database Matched Subset
+    (version 1.0). PhysioNet (2020). https://doi.org/10.13026/c2294b
+  destino: data/raw/mimic3
+  # Sinais exigidos pelo enunciado (batimentos, pressão arterial, oxigenação) e frequência respiratória.
+  sinais:
+    HR: fc
+    ABPSys: pas
+    ABPDias: pad
+    ABPMean: pam
+    SpO2: spo2
+    RESP: fr
+  n_pacientes: 7
+  # Fração mínima de minutos com FC, PA sistólica e SpO2 presentes para o registro ser aceito.
+  cobertura_minima: 0.8
+  # Candidatos escolhidos pela leitura dos cabeçalhos: têm os 6 sinais e duram de 24 h a 72 h.
+  # Os primeiros `n_pacientes` com cobertura suficiente viram P01, P02..., nesta ordem. Na v1.0, 7 dos 16 passam do corte.
+  candidatos:
+    - {dir: p00/p000079, registro: p000079-2175-09-26-12-28n, dat: 3887555n.dat}
+    - {dir: p00/p000123, registro: p000123-2161-10-29-03-01n, dat: 3485814n.dat}
+    - {dir: p00/p000177, registro: p000177-2125-11-29-12-35n, dat: 3555290n.dat}
+    - {dir: p00/p000208, registro: p000208-2188-05-18-00-06n, dat: 3096101n.dat}
+    - {dir: p00/p000214, registro: p000214-2188-10-24-16-23n, dat: 3027112n.dat}
+    - {dir: p00/p000263, registro: p000263-2160-01-08-23-52n, dat: 3399537n.dat}
+    - {dir: p00/p000308, registro: p000308-2135-09-04-12-57n, dat: 3092323n.dat}
+    - {dir: p00/p000318, registro: p000318-2129-06-07-07-15n, dat: 3703142n.dat}
+    - {dir: p00/p000379, registro: p000379-2123-06-18-12-20n, dat: 3588498n.dat}
+    - {dir: p00/p000462, registro: p000462-2131-05-25-15-50n, dat: 3351227n.dat}
+    - {dir: p00/p000515, registro: p000515-2162-07-01-10-44n, dat: 3052808n.dat}
+    - {dir: p00/p000549, registro: p000549-2161-08-19-12-24n, dat: 3652043n.dat}
+    - {dir: p00/p000565, registro: p000565-2125-10-11-14-14n, dat: 3340570n.dat}
+    - {dir: p00/p000608, registro: p000608-2167-03-23-08-12n, dat: 3662739n.dat}
+    - {dir: p00/p000625, registro: p000625-2178-04-25-03-12n, dat: 3902310n.dat}
+    - {dir: p00/p000695, registro: p000695-2178-08-05-13-17n, dat: 3066921n.dat}
+
+# Pesos dos modelos de vídeo. sha256 vazio = registrado no manifesto no primeiro download.
+modelos:
+  - nome: openpose_coco_prototxt
+    descricao: Arquitetura do OpenPose (modelo COCO, 18 pontos), repositório oficial da CMU
+    url: https://raw.githubusercontent.com/CMU-Perceptual-Computing-Lab/openpose/3d2c0e2f723f31b96cafc6efe334244c7d8f55df/models/pose/coco/pose_deploy_linevec.prototxt
+    destino: models/openpose/pose_deploy_linevec.prototxt
+    tamanho: 46372
+    sha256: 17051b87f709aa094e09c5da7b78e9016a1f37b2b452ed1f190fe74cce70b1ad
+    licenca: OpenPose (CMU), uso acadêmico não comercial
+  - nome: openpose_coco_pesos
+    descricao: >-
+      Pesos oficiais do OpenPose COCO (pose_iter_440000). O servidor da CMU (posefs1.perception.cs.cmu.edu)
+      não respondia em 01/12/2026; usamos um espelho no Hugging Face. O hash confere com outro espelho
+      independente (dylanholmes/openpose-caffemodels, coco.caffemodel).
+    url: https://huggingface.co/Tlaloc-Es/openpose/resolve/main/pose_iter_440000.caffemodel
+    url_original: http://posefs1.perception.cs.cmu.edu/OpenPose/models/pose/coco/pose_iter_440000.caffemodel
+    destino: models/openpose/pose_iter_440000.caffemodel
+    tamanho: 209274056
+    sha256: b4cf475576abd7b15d5316f1ee65eb492b5c9f5865e70a2e7882ed31fb682549
+    licenca: OpenPose (CMU), uso acadêmico não comercial
+  - nome: yolov8n
+    descricao: YOLOv8 nano pré-treinado no COCO, release oficial da Ultralytics
+    url: https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8n.pt
+    destino: models/yolo/yolov8n.pt
+    tamanho: 6549796
+    sha256: f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36  # registrado no primeiro download (02/12/2026)
+    licenca: AGPL-3.0 (Ultralytics)
+
+sinteticos:
+  destino: data/synthetic
+  catalogo_medicamentos: configs/medicamentos.yaml
+  # Resolução da série de movimentação na internação, em minutos.
+  passo_movimentacao_min: 10
+  # Fração de pacientes que recebem anomalias injetadas (rotuladas, só para avaliação).
+  fracao_com_anomalia: 0.6

@@ -1,0 +1,354 @@
+{
+  "arquivos": {
+    "mimic3/3027112n.dat": {
+      "nome": "mimic3/3027112n.dat",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000214/3027112n.dat",
+      "destino": "data/raw/mimic3/p00/p000214/3027112n.dat",
+      "tamanho": 129270,
+      "sha256": "bfa53b0f2fa10b1bad40b5b2ca52ae7c3ac9e40486d2e9e919727480c475df20",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/3052808n.dat": {
+      "nome": "mimic3/3052808n.dat",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000515/3052808n.dat",
+      "destino": "data/raw/mimic3/p00/p000515/3052808n.dat",
+      "tamanho": 35720,
+      "sha256": "da4f95380e4bcc3149d17a08653a4fdebc0ca66f0c1396fa8eb5fbd0eff7c85d",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/3066921n.dat": {
+      "nome": "mimic3/3066921n.dat",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000695/3066921n.dat",
+      "destino": "data/raw/mimic3/p00/p000695/3066921n.dat",
+      "tamanho": 46354,
+      "sha256": "2fae9a5252f8c9590f79bfafca0f2ec56e68ddbf7766c1ce3113f72454145934",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/3092323n.dat": {
+      "nome": "mimic3/3092323n.dat",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000308/3092323n.dat",
+      "destino": "data/raw/mimic3/p00/p000308/3092323n.dat",
+      "tamanho": 65920,
+      "sha256": "852c89a8dfb682e506923f7d828010a68169c5d11ca7df35a2e467768214cfb5",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/3096101n.dat": {
+      "nome": "mimic3/3096101n.dat",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000208/3096101n.dat",
+      "destino": "data/raw/mimic3/p00/p000208/3096101n.dat",
+      "tamanho": 49880,
+      "sha256": "65043e91f0e2ea2eff941653dc7a31bf15662a190880c84ebe4a6bd49834d7c8",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/3340570n.dat": {
+      "nome": "mimic3/3340570n.dat",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000565/3340570n.dat",
+      "destino": "data/raw/mimic3/p00/p000565/3340570n.dat",
+      "tamanho": 41338,
+      "sha256": "b4036aea546d54c67006cc0832831175045a1fb7e310ec867bd3ca291d4b5879",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/3351227n.dat": {
+      "nome": "mimic3/3351227n.dat",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000462/3351227n.dat",
+      "destino": "data/raw/mimic3/p00/p000462/3351227n.dat",
+      "tamanho": 79080,
+      "sha256": "049665ea54b33ff754ffb7f4ca36b14e79b0fb7142bad9c13eb1d53ea4685e62",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/3399537n.dat": {
+      "nome": "mimic3/3399537n.dat",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000263/3399537n.dat",
+      "destino": "data/raw/mimic3/p00/p000263/3399537n.dat",
+      "tamanho": 50700,
+      "sha256": "a5af07f2e324e54964512e1ebd178a088cae4c90ca15e05b6dc5f3a7adfb140c",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/3485814n.dat": {
+      "nome": "mimic3/3485814n.dat",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000123/3485814n.dat",
+      "destino": "data/raw/mimic3/p00/p000123/3485814n.dat",
+      "tamanho": 40800,
+      "sha256": "aa435155878d1b7de119cac36ef122ac1e0588057cc632cc123932301fa90e5a",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/3555290n.dat": {
+      "nome": "mimic3/3555290n.dat",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000177/3555290n.dat",
+      "destino": "data/raw/mimic3/p00/p000177/3555290n.dat",
+      "tamanho": 31660,
+      "sha256": "e12737bf01772ed795c6358764698d4a88281b5dbc6be7d77089deb9d277584a",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/3588498n.dat": {
+      "nome": "mimic3/3588498n.dat",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000379/3588498n.dat",
+      "destino": "data/raw/mimic3/p00/p000379/3588498n.dat",
+      "tamanho": 53960,
+      "sha256": "7747d7ae6c47f81f18bb5837509a32313f2150c40d477c5582f33eed26a7031c",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/3652043n.dat": {
+      "nome": "mimic3/3652043n.dat",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000549/3652043n.dat",
+      "destino": "data/raw/mimic3/p00/p000549/3652043n.dat",
+      "tamanho": 61020,
+      "sha256": "cb5afedef59e9a3844abe1db45bcc50c5374a877e9a0988927162b604a3efd60",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/3662739n.dat": {
+      "nome": "mimic3/3662739n.dat",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000608/3662739n.dat",
+      "destino": "data/raw/mimic3/p00/p000608/3662739n.dat",
+      "tamanho": 41096,
+      "sha256": "707cffe0bd754e9c11f3cf31736ee37da0570717c3c2eac2827234a915ae98f1",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/3703142n.dat": {
+      "nome": "mimic3/3703142n.dat",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000318/3703142n.dat",
+      "destino": "data/raw/mimic3/p00/p000318/3703142n.dat",
+      "tamanho": 80136,
+      "sha256": "e9f18d02034709ddf8c7d9541f325582dad23bce74372744e22125d339ecd18f",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/3887555n.dat": {
+      "nome": "mimic3/3887555n.dat",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000079/3887555n.dat",
+      "destino": "data/raw/mimic3/p00/p000079/3887555n.dat",
+      "tamanho": 59592,
+      "sha256": "9eeb69d5bb203cc63b0a8125cc819c6eebd26312ab7e2be30119aac7b7bdbbe2",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/3902310n.dat": {
+      "nome": "mimic3/3902310n.dat",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000625/3902310n.dat",
+      "destino": "data/raw/mimic3/p00/p000625/3902310n.dat",
+      "tamanho": 81344,
+      "sha256": "d783663a3ef1c7fd303fb6db586540c2f9970870c7d91fd4b8a2589d394b7135",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/p000079-2175-09-26-12-28n.hea": {
+      "nome": "mimic3/p000079-2175-09-26-12-28n.hea",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000079/p000079-2175-09-26-12-28n.hea",
+      "destino": "data/raw/mimic3/p00/p000079/p000079-2175-09-26-12-28n.hea",
+      "tamanho": 695,
+      "sha256": "bc2726f5666a9059a0836d2f60fff858310c55fed3fe4a7fb82a74d0718bf5b0",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/p000123-2161-10-29-03-01n.hea": {
+      "nome": "mimic3/p000123-2161-10-29-03-01n.hea",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000123/p000123-2161-10-29-03-01n.hea",
+      "destino": "data/raw/mimic3/p00/p000123/p000123-2161-10-29-03-01n.hea",
+      "tamanho": 549,
+      "sha256": "e9c0e691006b09fc8f64186f619cafd2abad19bc59ecf226c71cf53dfde1a49f",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/p000177-2125-11-29-12-35n.hea": {
+      "nome": "mimic3/p000177-2125-11-29-12-35n.hea",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000177/p000177-2125-11-29-12-35n.hea",
+      "destino": "data/raw/mimic3/p00/p000177/p000177-2125-11-29-12-35n.hea",
+      "tamanho": 554,
+      "sha256": "08b0aa1bc46a1c6f349633928cd03b395de11e016414c62606143c6db7ad280b",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/p000208-2188-05-18-00-06n.hea": {
+      "nome": "mimic3/p000208-2188-05-18-00-06n.hea",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000208/p000208-2188-05-18-00-06n.hea",
+      "destino": "data/raw/mimic3/p00/p000208/p000208-2188-05-18-00-06n.hea",
+      "tamanho": 550,
+      "sha256": "42521f0ba69c895bbd331ce8687c76b5e1664c39f56fb2e059b75e955fe5255c",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/p000214-2188-10-24-16-23n.hea": {
+      "nome": "mimic3/p000214-2188-10-24-16-23n.hea",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000214/p000214-2188-10-24-16-23n.hea",
+      "destino": "data/raw/mimic3/p00/p000214/p000214-2188-10-24-16-23n.hea",
+      "tamanho": 802,
+      "sha256": "3a486a90f83eba45d759720903d59e788a1378583860cc7cb457a660935c390a",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/p000263-2160-01-08-23-52n.hea": {
+      "nome": "mimic3/p000263-2160-01-08-23-52n.hea",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000263/p000263-2160-01-08-23-52n.hea",
+      "destino": "data/raw/mimic3/p00/p000263/p000263-2160-01-08-23-52n.hea",
+      "tamanho": 552,
+      "sha256": "dfc1ad3aa97c180c102c6bae5080456f1a0ee36711939f473b45a644d29fb4f6",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/p000308-2135-09-04-12-57n.hea": {
+      "nome": "mimic3/p000308-2135-09-04-12-57n.hea",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000308/p000308-2135-09-04-12-57n.hea",
+      "destino": "data/raw/mimic3/p00/p000308/p000308-2135-09-04-12-57n.hea",
+      "tamanho": 551,
+      "sha256": "af902d842b900595917474e9d41260d2a7f9d2c7accce5a0d849b702ffd84768",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/p000318-2129-06-07-07-15n.hea": {
+      "nome": "mimic3/p000318-2129-06-07-07-15n.hea",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000318/p000318-2129-06-07-07-15n.hea",
+      "destino": "data/raw/mimic3/p00/p000318/p000318-2129-06-07-07-15n.hea",
+      "tamanho": 743,
+      "sha256": "4020f568c6860e5ec6c7902dffaac9b4f995aff1b6e5ee9df5a9967d37fffc52",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/p000379-2123-06-18-12-20n.hea": {
+      "nome": "mimic3/p000379-2123-06-18-12-20n.hea",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000379/p000379-2123-06-18-12-20n.hea",
+      "destino": "data/raw/mimic3/p00/p000379/p000379-2123-06-18-12-20n.hea",
+      "tamanho": 562,
+      "sha256": "fa9f749dc90a7e0bef644501053b143393d17f71b74b3a77a09fad3d6fad9fcd",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/p000462-2131-05-25-15-50n.hea": {
+      "nome": "mimic3/p000462-2131-05-25-15-50n.hea",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000462/p000462-2131-05-25-15-50n.hea",
+      "destino": "data/raw/mimic3/p00/p000462/p000462-2131-05-25-15-50n.hea",
+      "tamanho": 553,
+      "sha256": "6e3d7ef2742b0332a49ab121c82f858dc5583e63bb66913e4d4026ff7c9c1454",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/p000515-2162-07-01-10-44n.hea": {
+      "nome": "mimic3/p000515-2162-07-01-10-44n.hea",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000515/p000515-2162-07-01-10-44n.hea",
+      "destino": "data/raw/mimic3/p00/p000515/p000515-2162-07-01-10-44n.hea",
+      "tamanho": 549,
+      "sha256": "6039c3de679ac68c6c5336b2229e74b7ca04ced2b84284a8d9ae134e33a4c599",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/p000549-2161-08-19-12-24n.hea": {
+      "nome": "mimic3/p000549-2161-08-19-12-24n.hea",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000549/p000549-2161-08-19-12-24n.hea",
+      "destino": "data/raw/mimic3/p00/p000549/p000549-2161-08-19-12-24n.hea",
+      "tamanho": 561,
+      "sha256": "6c3ba3b6b9d5dac54cd3e23fd74d408db4b94d85366768110a2d1964bc47c5d3",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/p000565-2125-10-11-14-14n.hea": {
+      "nome": "mimic3/p000565-2125-10-11-14-14n.hea",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000565/p000565-2125-10-11-14-14n.hea",
+      "destino": "data/raw/mimic3/p00/p000565/p000565-2125-10-11-14-14n.hea",
+      "tamanho": 601,
+      "sha256": "241d1ce6d865948081fa566df21ab8628ce2a62e629b24e43b1af98cf2844cc6",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/p000608-2167-03-23-08-12n.hea": {
+      "nome": "mimic3/p000608-2167-03-23-08-12n.hea",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000608/p000608-2167-03-23-08-12n.hea",
+      "destino": "data/raw/mimic3/p00/p000608/p000608-2167-03-23-08-12n.hea",
+      "tamanho": 608,
+      "sha256": "39c31f5c2b454e3d96847cd6ce2f05676111ba4ba367249786039967363e3a81",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/p000625-2178-04-25-03-12n.hea": {
+      "nome": "mimic3/p000625-2178-04-25-03-12n.hea",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000625/p000625-2178-04-25-03-12n.hea",
+      "destino": "data/raw/mimic3/p00/p000625/p000625-2178-04-25-03-12n.hea",
+      "tamanho": 838,
+      "sha256": "a00bff3d057cddbbd4ad18ea34aa0fe82ec36883fa6a338e10054a7007484238",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "mimic3/p000695-2178-08-05-13-17n.hea": {
+      "nome": "mimic3/p000695-2178-08-05-13-17n.hea",
+      "url": "https://physionet.org/files/mimic3wdb-matched/1.0/p00/p000695/p000695-2178-08-05-13-17n.hea",
+      "destino": "data/raw/mimic3/p00/p000695/p000695-2178-08-05-13-17n.hea",
+      "tamanho": 597,
+      "sha256": "c14cf8901340737b9f3ee16755545844f27f907c1831c9e8119314ef4120bc2c",
+      "sha256_fixado": false,
+      "licenca": "Open Data Commons Open Database License v1.0",
+      "verificado_em": "2026-12-02T12:48:48+00:00"
+    },
+    "openpose_coco_pesos": {
+      "nome": "openpose_coco_pesos",
+      "url": "https://huggingface.co/Tlaloc-Es/openpose/resolve/main/pose_iter_440000.caffemodel",
+      "destino": "models/openpose/pose_iter_440000.caffemodel",
+      "tamanho": 209274056,
+      "sha256": "b4cf475576abd7b15d5316f1ee65eb492b5c9f5865e70a2e7882ed31fb682549",
+      "sha256_fixado": true,
+      "licenca": "OpenPose (CMU), uso acadêmico não comercial",
+      "verificado_em": "2026-12-02T12:49:10+00:00"
+    },
+    "openpose_coco_prototxt": {
+      "nome": "openpose_coco_prototxt",
+      "url": "https://raw.githubusercontent.com/CMU-Perceptual-Computing-Lab/openpose/3d2c0e2f723f31b96cafc6efe334244c7d8f55df/models/pose/coco/pose_deploy_linevec.prototxt",
+      "destino": "models/openpose/pose_deploy_linevec.prototxt",
+      "tamanho": 46372,
+      "sha256": "17051b87f709aa094e09c5da7b78e9016a1f37b2b452ed1f190fe74cce70b1ad",
+      "sha256_fixado": true,
+      "licenca": "OpenPose (CMU), uso acadêmico não comercial",
+      "verificado_em": "2026-12-02T12:49:10+00:00"
+    },
+    "yolov8n": {
+      "nome": "yolov8n",
+      "url": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8n.pt",
+      "destino": "models/yolo/yolov8n.pt",
+      "tamanho": 6549796,
+      "sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+      "sha256_fixado": true,
+      "licenca": "AGPL-3.0 (Ultralytics)",
+      "verificado_em": "2026-12-02T12:49:10+00:00"
+    }
+  }
+}

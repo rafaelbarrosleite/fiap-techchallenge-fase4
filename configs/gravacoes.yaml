@@ -1,0 +1,54 @@
+# Gabarito das gravações próprias (vídeo de fisioterapia e áudio de consulta).
+# Como gravar: docs/protocolo_coleta.md. Os arquivos brutos ficam em data/raw/ (fora do git);
+# versões curtas para a demonstração vão para data/samples/.
+# Os campos `esperado` são o gabarito da avaliação (M7); os detectores não os leem.
+
+video:
+  pasta: data/raw/video
+  formato: mp4, 720p ou 1080p, 30 fps, câmera fixa, corpo inteiro no quadro
+  clipes:
+    # Exercício 1: sentar e levantar da cadeira (vista lateral)
+    - {arquivo: sentar_levantar_correto.mp4,       exercicio: sentar_levantar, vista: lateral, condicao: correto,  esperado: []}
+    - {arquivo: sentar_levantar_amplitude.mp4,     exercicio: sentar_levantar, vista: lateral, condicao: erro,     esperado: [amplitude_reduzida]}
+    - {arquivo: sentar_levantar_tronco.mp4,        exercicio: sentar_levantar, vista: lateral, condicao: erro,     esperado: [inclinacao_tronco]}
+    # Exercício 2: elevação lateral dos braços (vista frontal)
+    - {arquivo: elevacao_bracos_correto.mp4,       exercicio: elevacao_bracos, vista: frontal, condicao: correto,  esperado: []}
+    - {arquivo: elevacao_bracos_assimetria.mp4,    exercicio: elevacao_bracos, vista: frontal, condicao: erro,     esperado: [assimetria]}
+    - {arquivo: elevacao_bracos_compensacao.mp4,   exercicio: elevacao_bracos, vista: frontal, condicao: erro,     esperado: [inclinacao_tronco]}
+    # Exercício 3: marcha no corredor (vista frontal ou diagonal)
+    - {arquivo: marcha_correta.mp4,                exercicio: marcha,          vista: frontal, condicao: correto,  esperado: []}
+    - {arquivo: marcha_obstaculo.mp4,              exercicio: marcha,          vista: frontal, condicao: erro,     esperado: [obstaculo_area_critica]}
+    - {arquivo: marcha_queda_simulada.mp4,         exercicio: marcha,          vista: frontal, condicao: erro,     esperado: [queda]}
+    - {arquivo: marcha_saida_area.mp4,             exercicio: marcha,          vista: frontal, condicao: erro,     esperado: [fora_da_area]}
+
+audio:
+  pasta: data/raw/audio
+  formato: WAV PCM 16 bits, mono, 16 kHz (formato recomendado pela Azure)
+  # Desenho 2x2: o mesmo texto lido com voz normal e alterada separa o conteúdo
+  # (Text Analytics) da voz (indicadores acústicos).
+  gravacoes:
+    - {arquivo: consulta_a_normal.wav,   texto: consulta_a, voz: normal,   esperado: {termos_criticos: false, alteracao_vocal: false}}
+    - {arquivo: consulta_a_cansaco.wav,  texto: consulta_a, voz: cansaco,  esperado: {termos_criticos: false, alteracao_vocal: true}}
+    - {arquivo: consulta_b_normal.wav,   texto: consulta_b, voz: normal,   esperado: {termos_criticos: true,  alteracao_vocal: false}}
+    - {arquivo: consulta_b_dispneia.wav, texto: consulta_b, voz: dispneia, esperado: {termos_criticos: true,  alteracao_vocal: true}}
+
+# Textos de referência das consultas (encenadas). Também servem para medir o erro da transcrição.
+textos:
+  consulta_a: |
+    Médico: Bom dia, como o senhor passou a noite?
+    Paciente: Bom dia, doutor. Dormi razoavelmente bem, acordei só uma vez. O joelho melhorou bastante depois da fisioterapia de ontem.
+    Médico: E a respiração, alguma dificuldade?
+    Paciente: Não, a respiração está tranquila. Consegui caminhar no corredor com o andador sem precisar parar.
+    Médico: Está se alimentando bem?
+    Paciente: Sim, comi o almoço inteiro e estou tomando bastante água.
+    Médico: Ótimo. Vamos manter a fisioterapia duas vezes por dia.
+    Paciente: Combinado, doutor. Estou animado para voltar para casa.
+  consulta_b: |
+    Médico: Boa tarde, como o senhor está se sentindo hoje?
+    Paciente: Não muito bem, doutor. Estou com muito cansaço, qualquer esforço me deixa exausto.
+    Médico: Sentiu falta de ar?
+    Paciente: Senti, sim. Hoje de manhã, na fisioterapia, fiquei com falta de ar e precisei parar no meio do exercício. Também senti uma pressão no peito e um pouco de tontura.
+    Médico: A dor no peito ainda está presente?
+    Paciente: Agora está mais fraca, mas voltou duas vezes desde ontem à noite. E as pernas estão inchadas.
+    Médico: Vou pedir alguns exames e avisar a equipe.
+    Paciente: Obrigado, doutor. Estou preocupado.

@@ -1,0 +1,34 @@
+{
+  "semente": 42,
+  "pacientes": 7,
+  "prescricoes": {
+    "linhas": 101,
+    "linhas_anomalas": 4,
+    "por_tipo": {
+      "dose_acima_limite": 2,
+      "duplicidade_terapeutica": 1,
+      "salto_dose": 1
+    },
+    "pacientes_com_anomalia": [
+      "P02",
+      "P03",
+      "P04",
+      "P06"
+    ]
+  },
+  "movimentacao": {
+    "linhas": 1798,
+    "linhas_anomalas": 73,
+    "por_tipo": {
+      "agitacao_noturna": 9,
+      "imobilidade_prolongada": 60,
+      "saida_leito_noturna": 4
+    },
+    "pacientes_com_anomalia": [
+      "P01",
+      "P02",
+      "P06",
+      "P07"
+    ]
+  }
+}

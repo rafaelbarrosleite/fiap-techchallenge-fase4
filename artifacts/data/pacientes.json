@@ -1,0 +1,185 @@
+{
+  "fonte": "MIMIC-III Waveform Database Matched Subset v1.0 (registros numéricos, 1 amostra/min)",
+  "licenca": "Open Data Commons Open Database License v1.0",
+  "citacao": "Moody B, Moody G, Villarroel M, Clifford GD, Silva I. MIMIC-III Waveform Database Matched Subset (version 1.0). PhysioNet (2020). https://doi.org/10.13026/c2294b",
+  "data_referencia": "2026-11-02",
+  "pacientes": [
+    {
+      "id": "P01",
+      "registro": "p000177-2125-11-29-12-35n",
+      "dir": "p00/p000177",
+      "minutos": 1583,
+      "cobertura": 0.95,
+      "hora_inicio": "12:35:33.833000",
+      "inicio": "2026-11-02T12:35:00"
+    },
+    {
+      "id": "P02",
+      "registro": "p000208-2188-05-18-00-06n",
+      "dir": "p00/p000208",
+      "minutos": 2494,
+      "cobertura": 0.833,
+      "hora_inicio": "00:06:59.746000",
+      "inicio": "2026-11-02T00:06:00"
+    },
+    {
+      "id": "P03",
+      "registro": "p000308-2135-09-04-12-57n",
+      "dir": "p00/p000308",
+      "minutos": 3296,
+      "cobertura": 0.934,
+      "hora_inicio": "12:57:08.693000",
+      "inicio": "2026-11-02T12:57:00"
+    },
+    {
+      "id": "P04",
+      "registro": "p000318-2129-06-07-07-15n",
+      "dir": "p00/p000318",
+      "minutos": 2862,
+      "cobertura": 0.867,
+      "hora_inicio": "07:15:59.590000",
+      "inicio": "2026-11-02T07:15:00"
+    },
+    {
+      "id": "P05",
+      "registro": "p000549-2161-08-19-12-24n",
+      "dir": "p00/p000549",
+      "minutos": 3051,
+      "cobertura": 0.923,
+      "hora_inicio": "12:24:07.004000",
+      "inicio": "2026-11-02T12:24:00"
+    },
+    {
+      "id": "P06",
+      "registro": "p000625-2178-04-25-03-12n",
+      "dir": "p00/p000625",
+      "minutos": 2542,
+      "cobertura": 0.926,
+      "hora_inicio": "03:12:05.758000",
+      "inicio": "2026-11-02T03:12:00"
+    },
+    {
+      "id": "P07",
+      "registro": "p000695-2178-08-05-13-17n",
+      "dir": "p00/p000695",
+      "minutos": 2107,
+      "cobertura": 0.818,
+      "hora_inicio": "13:17:25.314000",
+      "inicio": "2026-11-02T13:17:00"
+    }
+  ],
+  "candidatos": [
+    {
+      "registro": "p000079-2175-09-26-12-28n",
+      "dir": "p00/p000079",
+      "minutos": 2292,
+      "cobertura": 0.062,
+      "hora_inicio": "12:28:00"
+    },
+    {
+      "registro": "p000123-2161-10-29-03-01n",
+      "dir": "p00/p000123",
+      "minutos": 2040,
+      "cobertura": 0.162,
+      "hora_inicio": "03:01:28.280000"
+    },
+    {
+      "registro": "p000177-2125-11-29-12-35n",
+      "dir": "p00/p000177",
+      "minutos": 1583,
+      "cobertura": 0.95,
+      "hora_inicio": "12:35:33.833000"
+    },
+    {
+      "registro": "p000208-2188-05-18-00-06n",
+      "dir": "p00/p000208",
+      "minutos": 2494,
+      "cobertura": 0.833,
+      "hora_inicio": "00:06:59.746000"
+    },
+    {
+      "registro": "p000214-2188-10-24-16-23n",
+      "dir": "p00/p000214",
+      "minutos": 4309,
+      "cobertura": 0.447,
+      "hora_inicio": "16:23:47.482000"
+    },
+    {
+      "registro": "p000263-2160-01-08-23-52n",
+      "dir": "p00/p000263",
+      "minutos": 2535,
+      "cobertura": 0.769,
+      "hora_inicio": "23:52:57.879000"
+    },
+    {
+      "registro": "p000308-2135-09-04-12-57n",
+      "dir": "p00/p000308",
+      "minutos": 3296,
+      "cobertura": 0.934,
+      "hora_inicio": "12:57:08.693000"
+    },
+    {
+      "registro": "p000318-2129-06-07-07-15n",
+      "dir": "p00/p000318",
+      "minutos": 2862,
+      "cobertura": 0.867,
+      "hora_inicio": "07:15:59.590000"
+    },
+    {
+      "registro": "p000379-2123-06-18-12-20n",
+      "dir": "p00/p000379",
+      "minutos": 2698,
+      "cobertura": 0.008,
+      "hora_inicio": "12:20:05.193000"
+    },
+    {
+      "registro": "p000462-2131-05-25-15-50n",
+      "dir": "p00/p000462",
+      "minutos": 3954,
+      "cobertura": 0.018,
+      "hora_inicio": "15:50:11.464000"
+    },
+    {
+      "registro": "p000515-2162-07-01-10-44n",
+      "dir": "p00/p000515",
+      "minutos": 1786,
+      "cobertura": 0.088,
+      "hora_inicio": "10:44:43.693000"
+    },
+    {
+      "registro": "p000549-2161-08-19-12-24n",
+      "dir": "p00/p000549",
+      "minutos": 3051,
+      "cobertura": 0.923,
+      "hora_inicio": "12:24:07.004000"
+    },
+    {
+      "registro": "p000565-2125-10-11-14-14n",
+      "dir": "p00/p000565",
+      "minutos": 1879,
+      "cobertura": 0.688,
+      "hora_inicio": "14:14:35.158000"
+    },
+    {
+      "registro": "p000608-2167-03-23-08-12n",
+      "dir": "p00/p000608",
+      "minutos": 1868,
+      "cobertura": 0.16,
+      "hora_inicio": "08:12:01.478000"
+    },
+    {
+      "registro": "p000625-2178-04-25-03-12n",
+      "dir": "p00/p000625",
+      "minutos": 2542,
+      "cobertura": 0.926,
+      "hora_inicio": "03:12:05.758000"
+    },
+    {
+      "registro": "p000695-2178-08-05-13-17n",
+      "dir": "p00/p000695",
+      "minutos": 2107,
+      "cobertura": 0.818,
+      "hora_inicio": "13:17:25.314000"
+    }
+  ]
+}

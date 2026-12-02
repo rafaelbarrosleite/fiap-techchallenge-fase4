@@ -98,10 +98,10 @@ Um paciente internado em reabilitação: sessão de **fisioterapia** filmada, **
 
 | Item | Proposta | Alternativa |
 |---|---|---|
-| Postura | **OpenPose** (pesos oficiais da CMU, modelo COCO de 18 pontos, via `cv2.dnn`) | MediaPipe Pose (aula 03) só como comparação ou plano B, se o OpenPose ficar lento demais na CPU |
+| Postura | **OpenPose** (pesos oficiais da CMU, modelo COCO de 18 pontos, via `cv2.dnn`). O servidor da CMU estava fora do ar em 01/12/2026; os pesos vêm de um espelho no Hugging Face, com SHA-256 conferido contra um segundo espelho | MediaPipe Pose (aula 03) só como comparação ou plano B, se o OpenPose ficar lento demais na CPU |
 | Objetos e áreas críticas | **YOLOv8n** (`ultralytics`), pesos COCO | — |
 | Desvios | Ângulos articulares, amplitude, assimetria esquerda/direita, ritmo das repetições, inclinação do tronco; comparação com uma execução de referência | Isolation Forest sobre as mesmas medidas |
-| Dados | Vídeos gravados por nós: execuções corretas e com erros propositais | Vídeo público de exercício, se a licença permitir |
+| Dados | Vídeos gravados por nós: 3 exercícios, execuções corretas e com erros propositais ([`protocolo_coleta.md`](protocolo_coleta.md)) | Vídeo público de exercício, se a licença permitir |
 
 Saídas: vídeo anotado, série temporal de medidas (CSV) e relatório de desvios.
 
@@ -121,8 +121,8 @@ Limitação a declarar no relatório: indicadores acústicos são heurísticos e
 
 | Fonte | Dados | Técnica |
 |---|---|---|
-| Sinais vitais | PhysioNet. Candidatos: BIDMC PPG and Respiration (FC, FR, SpO2 a 1 Hz) e um subconjunto aberto do MIMIC com pressão arterial. Escolha na M1 | Limites clínicos, z-score em janela móvel e Isolation Forest |
-| Prescrições | Histórico sintético | Regras: salto de dose, suspensão abrupta, duplicidade, medicamento fora do padrão do paciente |
+| Sinais vitais | PhysioNet: **MIMIC-III Waveform Matched Subset**, registros numéricos (1 amostra/min) com FC, PA sistólica/diastólica/média, SpO2 e FR; 7 pacientes de 26 h a 55 h (os 7 de 16 candidatos com 80% ou mais de cobertura). Escolhido na M1: o BIDMC não tem pressão arterial | Limites clínicos, z-score em janela móvel e Isolation Forest |
+| Prescrições | Histórico sintético com catálogo de 14 medicamentos e anomalias rotuladas | Regras: salto de dose, dose acima do limite, suspensão abrupta, duplicidade terapêutica |
 | Movimentação | Série de atividade derivada do vídeo e série sintética de internação | Imobilidade prolongada, agitação, saída da área do leito |
 
 Tudo local com scikit-learn. O Azure Anomaly Detector não entra: a Microsoft marcou a desativação para 1º de outubro de 2026 e já não permitia criar recursos novos desde 2023. O enunciado não exige Azure nesta parte.
@@ -159,6 +159,7 @@ fiap-techchallenge-fase4/
 │   ├── samples/                 # amostras curtas versionadas para a demo
 │   └── synthetic/               # prescrições e movimentação
 ├── src/monitoramento/
+│   ├── data/                    # downloads verificados, sinais vitais, sintéticos
 │   ├── video/                   # pose, YOLO, desvios, relatório
 │   ├── audio/                   # extração, acústica
 │   ├── cloud/                   # providers: azure, fake
@@ -181,7 +182,7 @@ fiap-techchallenge-fase4/
 Comandos previstos:
 
 ```bash
-uv run prepare-data          # baixa PhysioNet e gera os sintéticos
+uv run prepare-data          # baixa pesos e PhysioNet (com SHA-256) e gera os sintéticos
 uv run analyze-video <arquivo>
 uv run analyze-audio <arquivo> [--provider azure|fake]
 uv run detect-anomalies

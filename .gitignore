@@ -11,9 +11,12 @@ __pycache__/
 # Dados brutos e pesos de modelos (baixados por script)
 data/raw/*
 !data/raw/.gitkeep
+# Sinais vitais convertidos: regeneráveis por `uv run prepare-data --etapas sinais`
+data/processed/
 models/
 *.caffemodel
 *.pt
+*.part
 
 # Saídas geradas
 logs/*
