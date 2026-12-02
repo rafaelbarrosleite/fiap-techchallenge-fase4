@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Segredos
+.env
+
+# Dados brutos e pesos de modelos (baixados por script)
+data/raw/*
+!data/raw/.gitkeep
+models/
+*.caffemodel
+*.pt
+
+# Saídas geradas
+logs/*
+!logs/.gitkeep
+.DS_Store

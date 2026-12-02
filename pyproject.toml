@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fiap-techchallenge-fase4"
+version = "0.1.0"
+description = "Monitoramento multimodal de pacientes (vídeo, áudio, texto e sinais vitais) com detecção de anomalias e serviços Azure para o Tech Challenge Fase 4 da FIAP."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "azure-ai-textanalytics==5.4.0",
+    "azure-cognitiveservices-speech==1.53.1",
+    "librosa==0.11.0",
+    "matplotlib==3.11.2",
+    "numpy==2.4.6",
+    "opencv-python==4.14.0.94",
+    "pandas==3.1.2",
+    "python-dotenv==1.2.4",
+    "pyyaml==6.0.4",
+    "scikit-learn==1.9.1",
+    "streamlit==1.67.0",
+    "tqdm==4.70.1",
+    "ultralytics==8.4.223",
+    "wfdb==5.11.0",
+]
+
+[project.scripts]
+check-env = "monitoramento.app.check_env:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/monitoramento"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "markdown==3.11.4",
+    "pytest==9.2.0",
+]
