@@ -41,7 +41,7 @@ alteracoes:
       pausas_por_min: {min: 25}
       respiracoes_por_min: {min: 10}
 
-# Sentimento da consulta: só vira achado se o documento for negativo com esta confiança.
+# Sentimento da consulta: só vira achado se a pontuação negativa do documento chegar a este valor.
 sentimento:
   negativo_min: 0.6
   gravidade: baixa

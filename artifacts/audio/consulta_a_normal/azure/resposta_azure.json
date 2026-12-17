@@ -1,0 +1,775 @@
+{
+  "provider": "azure",
+  "sha256_audio": "0cf683acc89e99d60f8ef5149075a9cbd8374f8a3983a8dbd6c3f105c37bd251",
+  "idioma_fala": "pt-BR",
+  "idioma_texto": "pt",
+  "transcricao": [
+    {
+      "texto": "Bom dia.",
+      "inicio_s": 0.83,
+      "fim_s": 1.07,
+      "confianca": 0.8757426,
+      "palavras": [
+        {
+          "texto": "bom",
+          "inicio_s": 0.83,
+          "fim_s": 0.95
+        },
+        {
+          "texto": "dia",
+          "inicio_s": 0.95,
+          "fim_s": 1.07
+        }
+      ]
+    },
+    {
+      "texto": "Bia, como o senhor passou a noite?",
+      "inicio_s": 1.19,
+      "fim_s": 3.03,
+      "confianca": 0.8458791,
+      "palavras": [
+        {
+          "texto": "bia",
+          "inicio_s": 1.19,
+          "fim_s": 1.51
+        },
+        {
+          "texto": "como",
+          "inicio_s": 1.59,
+          "fim_s": 1.91
+        },
+        {
+          "texto": "o",
+          "inicio_s": 1.91,
+          "fim_s": 1.95
+        },
+        {
+          "texto": "senhor",
+          "inicio_s": 1.95,
+          "fim_s": 2.19
+        },
+        {
+          "texto": "passou",
+          "inicio_s": 2.19,
+          "fim_s": 2.51
+        },
+        {
+          "texto": "a",
+          "inicio_s": 2.51,
+          "fim_s": 2.59
+        },
+        {
+          "texto": "noite",
+          "inicio_s": 2.59,
+          "fim_s": 3.03
+        }
+      ]
+    },
+    {
+      "texto": "Bom dia, doutor. Dormi razoavelmente bem, acordei só uma vez. O joelho melhorou bastante depois da fisioterapia de ontem.",
+      "inicio_s": 3.9,
+      "fim_s": 11.3,
+      "confianca": 0.901092,
+      "palavras": [
+        {
+          "texto": "bom",
+          "inicio_s": 3.9,
+          "fim_s": 4.14
+        },
+        {
+          "texto": "dia",
+          "inicio_s": 4.14,
+          "fim_s": 4.34
+        },
+        {
+          "texto": "doutor",
+          "inicio_s": 4.34,
+          "fim_s": 4.82
+        },
+        {
+          "texto": "dormi",
+          "inicio_s": 4.94,
+          "fim_s": 5.3
+        },
+        {
+          "texto": "razoavelmente",
+          "inicio_s": 5.3,
+          "fim_s": 6.14
+        },
+        {
+          "texto": "bem",
+          "inicio_s": 6.14,
+          "fim_s": 6.5
+        },
+        {
+          "texto": "acordei",
+          "inicio_s": 6.66,
+          "fim_s": 7.22
+        },
+        {
+          "texto": "só",
+          "inicio_s": 7.22,
+          "fim_s": 7.42
+        },
+        {
+          "texto": "uma",
+          "inicio_s": 7.42,
+          "fim_s": 7.58
+        },
+        {
+          "texto": "vez",
+          "inicio_s": 7.58,
+          "fim_s": 8.02
+        },
+        {
+          "texto": "o",
+          "inicio_s": 8.38,
+          "fim_s": 8.54
+        },
+        {
+          "texto": "joelho",
+          "inicio_s": 8.54,
+          "fim_s": 8.82
+        },
+        {
+          "texto": "melhorou",
+          "inicio_s": 8.82,
+          "fim_s": 9.26
+        },
+        {
+          "texto": "bastante",
+          "inicio_s": 9.26,
+          "fim_s": 9.78
+        },
+        {
+          "texto": "depois",
+          "inicio_s": 9.78,
+          "fim_s": 10.1
+        },
+        {
+          "texto": "da",
+          "inicio_s": 10.1,
+          "fim_s": 10.22
+        },
+        {
+          "texto": "fisioterapia",
+          "inicio_s": 10.22,
+          "fim_s": 10.9
+        },
+        {
+          "texto": "de",
+          "inicio_s": 10.9,
+          "fim_s": 11.02
+        },
+        {
+          "texto": "ontem",
+          "inicio_s": 11.02,
+          "fim_s": 11.3
+        }
+      ]
+    },
+    {
+      "texto": "E a respiração, alguma dificuldade?",
+      "inicio_s": 12.23,
+      "fim_s": 14.51,
+      "confianca": 0.8470784,
+      "palavras": [
+        {
+          "texto": "e",
+          "inicio_s": 12.23,
+          "fim_s": 12.35
+        },
+        {
+          "texto": "a",
+          "inicio_s": 12.35,
+          "fim_s": 12.43
+        },
+        {
+          "texto": "respiração",
+          "inicio_s": 12.43,
+          "fim_s": 13.03
+        },
+        {
+          "texto": "alguma",
+          "inicio_s": 13.19,
+          "fim_s": 13.71
+        },
+        {
+          "texto": "dificuldade",
+          "inicio_s": 13.71,
+          "fim_s": 14.51
+        }
+      ]
+    },
+    {
+      "texto": "Não. A respiração está tranquila. Consegui caminhar no corredor com o andador, sem precisar parar.",
+      "inicio_s": 15.47,
+      "fim_s": 20.99,
+      "confianca": 0.85291547,
+      "palavras": [
+        {
+          "texto": "não",
+          "inicio_s": 15.47,
+          "fim_s": 15.91
+        },
+        {
+          "texto": "a",
+          "inicio_s": 15.95,
+          "fim_s": 16.11
+        },
+        {
+          "texto": "respiração",
+          "inicio_s": 16.11,
+          "fim_s": 16.71
+        },
+        {
+          "texto": "está",
+          "inicio_s": 16.71,
+          "fim_s": 16.91
+        },
+        {
+          "texto": "tranquila",
+          "inicio_s": 16.91,
+          "fim_s": 17.47
+        },
+        {
+          "texto": "consegui",
+          "inicio_s": 17.79,
+          "fim_s": 18.15
+        },
+        {
+          "texto": "caminhar",
+          "inicio_s": 18.15,
+          "fim_s": 18.55
+        },
+        {
+          "texto": "no",
+          "inicio_s": 18.55,
+          "fim_s": 18.63
+        },
+        {
+          "texto": "corredor",
+          "inicio_s": 18.63,
+          "fim_s": 19.15
+        },
+        {
+          "texto": "com",
+          "inicio_s": 19.15,
+          "fim_s": 19.35
+        },
+        {
+          "texto": "o",
+          "inicio_s": 19.35,
+          "fim_s": 19.39
+        },
+        {
+          "texto": "andador",
+          "inicio_s": 19.39,
+          "fim_s": 19.91
+        },
+        {
+          "texto": "sem",
+          "inicio_s": 19.91,
+          "fim_s": 20.07
+        },
+        {
+          "texto": "precisar",
+          "inicio_s": 20.07,
+          "fim_s": 20.59
+        },
+        {
+          "texto": "parar",
+          "inicio_s": 20.59,
+          "fim_s": 20.99
+        }
+      ]
+    },
+    {
+      "texto": "Está se alimentando bem? Sim. Comi o almoço inteiro e estou tomando bastante água.",
+      "inicio_s": 21.75,
+      "fim_s": 27.07,
+      "confianca": 0.95638466,
+      "palavras": [
+        {
+          "texto": "está",
+          "inicio_s": 21.75,
+          "fim_s": 21.99
+        },
+        {
+          "texto": "se",
+          "inicio_s": 21.99,
+          "fim_s": 22.15
+        },
+        {
+          "texto": "alimentando",
+          "inicio_s": 22.15,
+          "fim_s": 22.67
+        },
+        {
+          "texto": "bem",
+          "inicio_s": 22.67,
+          "fim_s": 23.11
+        },
+        {
+          "texto": "sim",
+          "inicio_s": 23.63,
+          "fim_s": 24.15
+        },
+        {
+          "texto": "comi",
+          "inicio_s": 24.15,
+          "fim_s": 24.47
+        },
+        {
+          "texto": "o",
+          "inicio_s": 24.47,
+          "fim_s": 24.51
+        },
+        {
+          "texto": "almoço",
+          "inicio_s": 24.51,
+          "fim_s": 24.95
+        },
+        {
+          "texto": "inteiro",
+          "inicio_s": 24.95,
+          "fim_s": 25.43
+        },
+        {
+          "texto": "e",
+          "inicio_s": 25.43,
+          "fim_s": 25.47
+        },
+        {
+          "texto": "estou",
+          "inicio_s": 25.47,
+          "fim_s": 25.87
+        },
+        {
+          "texto": "tomando",
+          "inicio_s": 25.87,
+          "fim_s": 26.23
+        },
+        {
+          "texto": "bastante",
+          "inicio_s": 26.23,
+          "fim_s": 26.71
+        },
+        {
+          "texto": "água",
+          "inicio_s": 26.71,
+          "fim_s": 27.07
+        }
+      ]
+    },
+    {
+      "texto": "Ótimo, vamos manter a fisioterapia 2 vezes por dia.",
+      "inicio_s": 27.63,
+      "fim_s": 31.43,
+      "confianca": 0.9351478,
+      "palavras": [
+        {
+          "texto": "ótimo",
+          "inicio_s": 27.63,
+          "fim_s": 28.19
+        },
+        {
+          "texto": "vamos",
+          "inicio_s": 28.27,
+          "fim_s": 28.59
+        },
+        {
+          "texto": "manter",
+          "inicio_s": 28.59,
+          "fim_s": 28.95
+        },
+        {
+          "texto": "a",
+          "inicio_s": 28.95,
+          "fim_s": 29.03
+        },
+        {
+          "texto": "fisioterapia",
+          "inicio_s": 29.03,
+          "fim_s": 29.95
+        },
+        {
+          "texto": "duas",
+          "inicio_s": 30.15,
+          "fim_s": 30.51
+        },
+        {
+          "texto": "vezes",
+          "inicio_s": 30.51,
+          "fim_s": 30.95
+        },
+        {
+          "texto": "por",
+          "inicio_s": 30.95,
+          "fim_s": 31.11
+        },
+        {
+          "texto": "dia",
+          "inicio_s": 31.11,
+          "fim_s": 31.43
+        }
+      ]
+    },
+    {
+      "texto": "Combinado, doutor, estou animado para voltar para casa.",
+      "inicio_s": 32.11,
+      "fim_s": 35.03,
+      "confianca": 0.90799063,
+      "palavras": [
+        {
+          "texto": "combinado",
+          "inicio_s": 32.11,
+          "fim_s": 32.59
+        },
+        {
+          "texto": "doutor",
+          "inicio_s": 32.59,
+          "fim_s": 33.11
+        },
+        {
+          "texto": "estou",
+          "inicio_s": 33.11,
+          "fim_s": 33.43
+        },
+        {
+          "texto": "animado",
+          "inicio_s": 33.43,
+          "fim_s": 33.87
+        },
+        {
+          "texto": "para",
+          "inicio_s": 33.87,
+          "fim_s": 34.03
+        },
+        {
+          "texto": "voltar",
+          "inicio_s": 34.03,
+          "fim_s": 34.43
+        },
+        {
+          "texto": "para",
+          "inicio_s": 34.43,
+          "fim_s": 34.63
+        },
+        {
+          "texto": "casa",
+          "inicio_s": 34.63,
+          "fim_s": 35.03
+        }
+      ]
+    }
+  ],
+  "texto": {
+    "sentimento": "mixed",
+    "escores": {
+      "positive": 0.82,
+      "neutral": 0.05,
+      "negative": 0.13
+    },
+    "frases": [
+      {
+        "texto": "Bom dia. ",
+        "sentimento": "positive",
+        "escores": {
+          "positive": 0.99,
+          "neutral": 0.01,
+          "negative": 0.0
+        }
+      },
+      {
+        "texto": "Bia, como o senhor passou a noite? ",
+        "sentimento": "neutral",
+        "escores": {
+          "positive": 0.05,
+          "neutral": 0.91,
+          "negative": 0.04
+        }
+      },
+      {
+        "texto": "Bom dia, doutor. ",
+        "sentimento": "positive",
+        "escores": {
+          "positive": 0.98,
+          "neutral": 0.02,
+          "negative": 0.0
+        }
+      },
+      {
+        "texto": "Dormi razoavelmente bem, acordei só uma vez. ",
+        "sentimento": "positive",
+        "escores": {
+          "positive": 0.9,
+          "neutral": 0.08,
+          "negative": 0.02
+        }
+      },
+      {
+        "texto": "O joelho melhorou bastante depois da fisioterapia de ontem. ",
+        "sentimento": "positive",
+        "escores": {
+          "positive": 0.97,
+          "neutral": 0.02,
+          "negative": 0.0
+        }
+      },
+      {
+        "texto": "E a respiração, alguma dificuldade? ",
+        "sentimento": "negative",
+        "escores": {
+          "positive": 0.0,
+          "neutral": 0.01,
+          "negative": 0.99
+        }
+      },
+      {
+        "texto": "Não. ",
+        "sentimento": "neutral",
+        "escores": {
+          "positive": 0.01,
+          "neutral": 0.9,
+          "negative": 0.09
+        }
+      },
+      {
+        "texto": "A respiração está tranquila. ",
+        "sentimento": "neutral",
+        "escores": {
+          "positive": 0.02,
+          "neutral": 0.98,
+          "negative": 0.0
+        }
+      },
+      {
+        "texto": "Consegui caminhar no corredor com o andador, sem precisar parar. ",
+        "sentimento": "neutral",
+        "escores": {
+          "positive": 0.03,
+          "neutral": 0.96,
+          "negative": 0.0
+        }
+      },
+      {
+        "texto": "Está se alimentando bem? ",
+        "sentimento": "positive",
+        "escores": {
+          "positive": 0.75,
+          "neutral": 0.25,
+          "negative": 0.0
+        }
+      },
+      {
+        "texto": "Sim. ",
+        "sentimento": "neutral",
+        "escores": {
+          "positive": 0.17,
+          "neutral": 0.81,
+          "negative": 0.01
+        }
+      },
+      {
+        "texto": "Comi o almoço inteiro e estou tomando bastante água. ",
+        "sentimento": "neutral",
+        "escores": {
+          "positive": 0.08,
+          "neutral": 0.92,
+          "negative": 0.0
+        }
+      },
+      {
+        "texto": "Ótimo, vamos manter a fisioterapia 2 vezes por dia. ",
+        "sentimento": "positive",
+        "escores": {
+          "positive": 1.0,
+          "neutral": 0.0,
+          "negative": 0.0
+        }
+      },
+      {
+        "texto": "Combinado, doutor, estou animado para voltar para casa.",
+        "sentimento": "positive",
+        "escores": {
+          "positive": 0.94,
+          "neutral": 0.04,
+          "negative": 0.02
+        }
+      }
+    ],
+    "frases_chave": [
+      "respiração",
+      "almoço",
+      "Bom dia",
+      "Bia",
+      "senhor",
+      "noite",
+      "doutor",
+      "joelho",
+      "fisioterapia",
+      "ontem",
+      "dificuldade",
+      "corredor",
+      "andador",
+      "bastante",
+      "água",
+      "Combinado",
+      "casa"
+    ],
+    "entidades": [
+      {
+        "texto": "noite",
+        "categoria": "DateTime",
+        "confianca": 0.91
+      },
+      {
+        "texto": "doutor",
+        "categoria": "PersonType",
+        "confianca": 0.91
+      },
+      {
+        "texto": "uma",
+        "categoria": "Quantity",
+        "confianca": 0.87
+      },
+      {
+        "texto": "ontem",
+        "categoria": "DateTime",
+        "confianca": 0.88
+      },
+      {
+        "texto": "corredor",
+        "categoria": "Location",
+        "confianca": 0.85
+      },
+      {
+        "texto": "andador",
+        "categoria": "PersonType",
+        "confianca": 0.98
+      },
+      {
+        "texto": "água",
+        "categoria": "Product",
+        "confianca": 0.78
+      },
+      {
+        "texto": "2 vezes por dia",
+        "categoria": "DateTime",
+        "confianca": 0.74
+      },
+      {
+        "texto": "doutor",
+        "categoria": "PersonType",
+        "confianca": 0.98
+      },
+      {
+        "texto": "casa",
+        "categoria": "Location",
+        "confianca": 0.77
+      }
+    ],
+    "saude": [
+      {
+        "texto": "doutor",
+        "categoria": "HealthcareProfession",
+        "certeza": null,
+        "inicio": 53,
+        "confianca": 0.79
+      },
+      {
+        "texto": "Dormi",
+        "categoria": "SymptomOrSign",
+        "certeza": null,
+        "inicio": 61,
+        "confianca": 0.97
+      },
+      {
+        "texto": "bem",
+        "categoria": "SymptomOrSign",
+        "certeza": null,
+        "inicio": 81,
+        "confianca": 0.61
+      },
+      {
+        "texto": "acordei só uma",
+        "categoria": "SymptomOrSign",
+        "certeza": null,
+        "inicio": 86,
+        "confianca": 0.85
+      },
+      {
+        "texto": "melhorou bastante",
+        "categoria": "SymptomOrSign",
+        "certeza": null,
+        "inicio": 115,
+        "confianca": 0.67
+      },
+      {
+        "texto": "fisioterapia",
+        "categoria": "TreatmentName",
+        "certeza": null,
+        "inicio": 143,
+        "confianca": 1.0
+      },
+      {
+        "texto": "ontem",
+        "categoria": "Time",
+        "certeza": null,
+        "inicio": 159,
+        "confianca": 0.99
+      },
+      {
+        "texto": "respiração",
+        "categoria": "ExaminationName",
+        "certeza": null,
+        "inicio": 170,
+        "confianca": 0.72
+      },
+      {
+        "texto": "dificuldade",
+        "categoria": "SymptomOrSign",
+        "certeza": null,
+        "inicio": 189,
+        "confianca": 0.99
+      },
+      {
+        "texto": "respiração está tranquila",
+        "categoria": "SymptomOrSign",
+        "certeza": null,
+        "inicio": 209,
+        "confianca": 0.92
+      },
+      {
+        "texto": "se alimentando bem",
+        "categoria": "SymptomOrSign",
+        "certeza": null,
+        "inicio": 306,
+        "confianca": 0.96
+      },
+      {
+        "texto": "fisioterapia",
+        "categoria": "TreatmentName",
+        "certeza": null,
+        "inicio": 406,
+        "confianca": 0.98
+      },
+      {
+        "texto": "2 vezes por dia",
+        "categoria": "Frequency",
+        "certeza": null,
+        "inicio": 419,
+        "confianca": 0.96
+      },
+      {
+        "texto": "doutor",
+        "categoria": "HealthcareProfession",
+        "certeza": null,
+        "inicio": 447,
+        "confianca": 0.59
+      }
+    ],
+    "avisos": []
+  }
+}

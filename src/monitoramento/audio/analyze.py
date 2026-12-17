@@ -105,9 +105,10 @@ def analisar(audio: Path, cfg: dict, settings: Settings, *, provider: str | None
     achados += [Achado(m.termo, "texto", m.gravidade, round(m.tempo_s, 2), round(m.tempo_s, 2),
                        f"“{m.expressao}” em: {m.frase}") for m in mencoes]
     s = cfg["sentimento"]
-    if texto.sentimento == "negative" and texto.escores["negative"] >= s["negativo_min"]:
+    # Vale a pontuação, não o rótulo: a Azure marca "mixed" sempre que há frases positivas e negativas.
+    if texto.escores["negative"] >= s["negativo_min"]:
         achados.append(Achado("sentimento_negativo", "texto", s["gravidade"], 0.0, voz.medidas["duracao_s"],
-                              f"sentimento geral negativo (confiança {texto.escores['negative']:.0%})"))
+                              f"sentimento predominantemente negativo ({texto.escores['negative']:.0%})"))
 
     pasta = saida / audio.stem / nome
     pasta.mkdir(parents=True, exist_ok=True)

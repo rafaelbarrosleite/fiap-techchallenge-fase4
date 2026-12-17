@@ -1,0 +1,993 @@
+{
+  "audio": "consulta_b_normal.m4a",
+  "sha256": "4bd399bf1e5a0bd1eeb51bca31edcfaa365180906cd4f9598fceed37787f225d",
+  "provider": "azure",
+  "referencia": null,
+  "confianca_transcricao": 0.9,
+  "voz": {
+    "duracao_s": 37.1,
+    "taxa_fala": 150.49,
+    "taxa_articulacao": 201.08,
+    "palavras_por_grupo": 6.2,
+    "pausas_por_min": 22.65,
+    "pausa_media_s": 0.67,
+    "proporcao_pausas": 0.25,
+    "respiracoes_por_min": 3.24,
+    "nivel_db": -14.63,
+    "tom_mediano_hz": 109.32,
+    "variacao_tom_st": 7.53
+  },
+  "voz_referencia": null,
+  "achados": [
+    {
+      "tipo": "cansaco",
+      "origem": "texto",
+      "gravidade": "media",
+      "inicio_s": 6.19,
+      "fim_s": 6.19,
+      "descricao": "“cansaço” em: Estou com muito cansaço."
+    },
+    {
+      "tipo": "cansaco",
+      "origem": "texto",
+      "gravidade": "media",
+      "inicio_s": 8.47,
+      "fim_s": 8.47,
+      "descricao": "“exausto” em: Qualquer esforço me deixa exausto."
+    },
+    {
+      "tipo": "falta_de_ar",
+      "origem": "texto",
+      "gravidade": "alta",
+      "inicio_s": 10.23,
+      "fim_s": 10.23,
+      "descricao": "“falta de ar” em: Sentiu falta de ar? Senti sim."
+    },
+    {
+      "tipo": "falta_de_ar",
+      "origem": "texto",
+      "gravidade": "alta",
+      "inicio_s": 15.27,
+      "fim_s": 15.27,
+      "descricao": "“falta de ar” em: Hoje de manhã, na fisioterapia, fiquei com falta de ar e precisei parar no meio do exercício."
+    },
+    {
+      "tipo": "dor_no_peito",
+      "origem": "texto",
+      "gravidade": "alta",
+      "inicio_s": 19.07,
+      "fim_s": 19.07,
+      "descricao": "“pressão no peito” em: Também sentiu uma pressão no peito e um pouco de tontura."
+    },
+    {
+      "tipo": "tontura",
+      "origem": "texto",
+      "gravidade": "media",
+      "inicio_s": 20.43,
+      "fim_s": 20.43,
+      "descricao": "“tontura” em: Também sentiu uma pressão no peito e um pouco de tontura."
+    },
+    {
+      "tipo": "dor_no_peito",
+      "origem": "texto",
+      "gravidade": "alta",
+      "inicio_s": 22.03,
+      "fim_s": 22.03,
+      "descricao": "“dor no peito” em: A dor no peito ainda está presente."
+    },
+    {
+      "tipo": "inchaco",
+      "origem": "texto",
+      "gravidade": "media",
+      "inicio_s": 30.35,
+      "fim_s": 30.35,
+      "descricao": "“inchadas” em: Agora está mais fraca, mas voltou 2 vezes depois de ontem à noite e as pernas estão inchadas."
+    },
+    {
+      "tipo": "sentimento_negativo",
+      "origem": "texto",
+      "gravidade": "baixa",
+      "inicio_s": 0.0,
+      "fim_s": 37.1,
+      "descricao": "sentimento predominantemente negativo (79%)"
+    }
+  ],
+  "respiracoes": [
+    [
+      0.13,
+      0.6
+    ],
+    [
+      30.66,
+      30.93
+    ]
+  ],
+  "transcricao": [
+    {
+      "texto": "Boa tarde, como o senhor está se sentindo hoje?",
+      "inicio_s": 0.51,
+      "fim_s": 3.35,
+      "confianca": 0.84487396,
+      "palavras": [
+        {
+          "texto": "boa",
+          "inicio_s": 0.51,
+          "fim_s": 0.83
+        },
+        {
+          "texto": "tarde",
+          "inicio_s": 0.83,
+          "fim_s": 1.27
+        },
+        {
+          "texto": "como",
+          "inicio_s": 1.63,
+          "fim_s": 1.87
+        },
+        {
+          "texto": "o",
+          "inicio_s": 1.87,
+          "fim_s": 1.95
+        },
+        {
+          "texto": "senhor",
+          "inicio_s": 1.95,
+          "fim_s": 2.15
+        },
+        {
+          "texto": "está",
+          "inicio_s": 2.15,
+          "fim_s": 2.39
+        },
+        {
+          "texto": "se",
+          "inicio_s": 2.39,
+          "fim_s": 2.51
+        },
+        {
+          "texto": "sentindo",
+          "inicio_s": 2.51,
+          "fim_s": 2.99
+        },
+        {
+          "texto": "hoje",
+          "inicio_s": 2.99,
+          "fim_s": 3.35
+        }
+      ]
+    },
+    {
+      "texto": "Não muito bem, doutor. Estou com muito cansaço. Qualquer esforço me deixa exausto.",
+      "inicio_s": 4.15,
+      "fim_s": 9.11,
+      "confianca": 0.926579,
+      "palavras": [
+        {
+          "texto": "não",
+          "inicio_s": 4.15,
+          "fim_s": 4.39
+        },
+        {
+          "texto": "muito",
+          "inicio_s": 4.39,
+          "fim_s": 4.59
+        },
+        {
+          "texto": "bem",
+          "inicio_s": 4.59,
+          "fim_s": 4.75
+        },
+        {
+          "texto": "doutor",
+          "inicio_s": 4.75,
+          "fim_s": 5.27
+        },
+        {
+          "texto": "estou",
+          "inicio_s": 5.39,
+          "fim_s": 5.71
+        },
+        {
+          "texto": "com",
+          "inicio_s": 5.71,
+          "fim_s": 5.87
+        },
+        {
+          "texto": "muito",
+          "inicio_s": 5.87,
+          "fim_s": 6.19
+        },
+        {
+          "texto": "cansaço",
+          "inicio_s": 6.19,
+          "fim_s": 6.95
+        },
+        {
+          "texto": "qualquer",
+          "inicio_s": 7.11,
+          "fim_s": 7.55
+        },
+        {
+          "texto": "esforço",
+          "inicio_s": 7.55,
+          "fim_s": 8.03
+        },
+        {
+          "texto": "me",
+          "inicio_s": 8.03,
+          "fim_s": 8.15
+        },
+        {
+          "texto": "deixa",
+          "inicio_s": 8.15,
+          "fim_s": 8.47
+        },
+        {
+          "texto": "exausto",
+          "inicio_s": 8.47,
+          "fim_s": 9.11
+        }
+      ]
+    },
+    {
+      "texto": "Sentiu falta de ar? Senti sim. Hoje de manhã, na fisioterapia, fiquei com falta de ar e precisei parar no meio do exercício.",
+      "inicio_s": 9.83,
+      "fim_s": 17.75,
+      "confianca": 0.89223224,
+      "palavras": [
+        {
+          "texto": "sentiu",
+          "inicio_s": 9.83,
+          "fim_s": 10.23
+        },
+        {
+          "texto": "falta",
+          "inicio_s": 10.23,
+          "fim_s": 10.55
+        },
+        {
+          "texto": "de",
+          "inicio_s": 10.55,
+          "fim_s": 10.67
+        },
+        {
+          "texto": "ar",
+          "inicio_s": 10.67,
+          "fim_s": 10.95
+        },
+        {
+          "texto": "senti",
+          "inicio_s": 11.43,
+          "fim_s": 11.91
+        },
+        {
+          "texto": "sim",
+          "inicio_s": 11.91,
+          "fim_s": 12.27
+        },
+        {
+          "texto": "hoje",
+          "inicio_s": 12.47,
+          "fim_s": 12.75
+        },
+        {
+          "texto": "de",
+          "inicio_s": 12.75,
+          "fim_s": 12.87
+        },
+        {
+          "texto": "manhã",
+          "inicio_s": 12.87,
+          "fim_s": 13.39
+        },
+        {
+          "texto": "na",
+          "inicio_s": 13.43,
+          "fim_s": 13.63
+        },
+        {
+          "texto": "fisioterapia",
+          "inicio_s": 13.63,
+          "fim_s": 14.39
+        },
+        {
+          "texto": "fiquei",
+          "inicio_s": 14.63,
+          "fim_s": 15.07
+        },
+        {
+          "texto": "com",
+          "inicio_s": 15.07,
+          "fim_s": 15.27
+        },
+        {
+          "texto": "falta",
+          "inicio_s": 15.27,
+          "fim_s": 15.55
+        },
+        {
+          "texto": "de",
+          "inicio_s": 15.55,
+          "fim_s": 15.71
+        },
+        {
+          "texto": "ar",
+          "inicio_s": 15.71,
+          "fim_s": 15.91
+        },
+        {
+          "texto": "e",
+          "inicio_s": 15.91,
+          "fim_s": 16.03
+        },
+        {
+          "texto": "precisei",
+          "inicio_s": 16.03,
+          "fim_s": 16.43
+        },
+        {
+          "texto": "parar",
+          "inicio_s": 16.43,
+          "fim_s": 16.79
+        },
+        {
+          "texto": "no",
+          "inicio_s": 16.79,
+          "fim_s": 16.91
+        },
+        {
+          "texto": "meio",
+          "inicio_s": 16.91,
+          "fim_s": 17.15
+        },
+        {
+          "texto": "do",
+          "inicio_s": 17.15,
+          "fim_s": 17.23
+        },
+        {
+          "texto": "exercício",
+          "inicio_s": 17.23,
+          "fim_s": 17.75
+        }
+      ]
+    },
+    {
+      "texto": "Também sentiu uma pressão no peito e um pouco de tontura.",
+      "inicio_s": 18.31,
+      "fim_s": 20.95,
+      "confianca": 0.89026946,
+      "palavras": [
+        {
+          "texto": "também",
+          "inicio_s": 18.31,
+          "fim_s": 18.63
+        },
+        {
+          "texto": "sentiu",
+          "inicio_s": 18.63,
+          "fim_s": 18.91
+        },
+        {
+          "texto": "uma",
+          "inicio_s": 18.91,
+          "fim_s": 19.07
+        },
+        {
+          "texto": "pressão",
+          "inicio_s": 19.07,
+          "fim_s": 19.39
+        },
+        {
+          "texto": "no",
+          "inicio_s": 19.39,
+          "fim_s": 19.51
+        },
+        {
+          "texto": "peito",
+          "inicio_s": 19.51,
+          "fim_s": 19.87
+        },
+        {
+          "texto": "e",
+          "inicio_s": 19.87,
+          "fim_s": 19.91
+        },
+        {
+          "texto": "um",
+          "inicio_s": 19.91,
+          "fim_s": 20.03
+        },
+        {
+          "texto": "pouco",
+          "inicio_s": 20.03,
+          "fim_s": 20.31
+        },
+        {
+          "texto": "de",
+          "inicio_s": 20.31,
+          "fim_s": 20.43
+        },
+        {
+          "texto": "tontura",
+          "inicio_s": 20.43,
+          "fim_s": 20.95
+        }
+      ]
+    },
+    {
+      "texto": "A dor no peito ainda está presente.",
+      "inicio_s": 21.83,
+      "fim_s": 23.91,
+      "confianca": 0.9668013,
+      "palavras": [
+        {
+          "texto": "a",
+          "inicio_s": 21.83,
+          "fim_s": 22.03
+        },
+        {
+          "texto": "dor",
+          "inicio_s": 22.03,
+          "fim_s": 22.19
+        },
+        {
+          "texto": "no",
+          "inicio_s": 22.19,
+          "fim_s": 22.31
+        },
+        {
+          "texto": "peito",
+          "inicio_s": 22.31,
+          "fim_s": 22.67
+        },
+        {
+          "texto": "ainda",
+          "inicio_s": 22.71,
+          "fim_s": 23.07
+        },
+        {
+          "texto": "está",
+          "inicio_s": 23.07,
+          "fim_s": 23.31
+        },
+        {
+          "texto": "presente",
+          "inicio_s": 23.31,
+          "fim_s": 23.91
+        }
+      ]
+    },
+    {
+      "texto": "Agora está mais fraca, mas voltou 2 vezes depois de ontem à noite e as pernas estão inchadas.",
+      "inicio_s": 24.63,
+      "fim_s": 30.99,
+      "confianca": 0.8880145,
+      "palavras": [
+        {
+          "texto": "agora",
+          "inicio_s": 24.63,
+          "fim_s": 25.11
+        },
+        {
+          "texto": "está",
+          "inicio_s": 25.11,
+          "fim_s": 25.31
+        },
+        {
+          "texto": "mais",
+          "inicio_s": 25.31,
+          "fim_s": 25.51
+        },
+        {
+          "texto": "fraca",
+          "inicio_s": 25.51,
+          "fim_s": 25.95
+        },
+        {
+          "texto": "mas",
+          "inicio_s": 26.03,
+          "fim_s": 26.31
+        },
+        {
+          "texto": "voltou",
+          "inicio_s": 26.31,
+          "fim_s": 26.71
+        },
+        {
+          "texto": "duas",
+          "inicio_s": 26.71,
+          "fim_s": 27.03
+        },
+        {
+          "texto": "vezes",
+          "inicio_s": 27.03,
+          "fim_s": 27.31
+        },
+        {
+          "texto": "depois",
+          "inicio_s": 27.31,
+          "fim_s": 27.87
+        },
+        {
+          "texto": "de",
+          "inicio_s": 27.99,
+          "fim_s": 28.23
+        },
+        {
+          "texto": "ontem",
+          "inicio_s": 28.23,
+          "fim_s": 28.55
+        },
+        {
+          "texto": "à",
+          "inicio_s": 28.55,
+          "fim_s": 28.59
+        },
+        {
+          "texto": "noite",
+          "inicio_s": 28.59,
+          "fim_s": 29.07
+        },
+        {
+          "texto": "e",
+          "inicio_s": 29.27,
+          "fim_s": 29.47
+        },
+        {
+          "texto": "as",
+          "inicio_s": 29.47,
+          "fim_s": 29.63
+        },
+        {
+          "texto": "pernas",
+          "inicio_s": 29.63,
+          "fim_s": 30.03
+        },
+        {
+          "texto": "estão",
+          "inicio_s": 30.03,
+          "fim_s": 30.35
+        },
+        {
+          "texto": "inchadas",
+          "inicio_s": 30.35,
+          "fim_s": 30.99
+        }
+      ]
+    },
+    {
+      "texto": "Vou pedir alguns exames e avisar a equipe.",
+      "inicio_s": 31.73,
+      "fim_s": 33.93,
+      "confianca": 0.8817622,
+      "palavras": [
+        {
+          "texto": "vou",
+          "inicio_s": 31.73,
+          "fim_s": 31.93
+        },
+        {
+          "texto": "pedir",
+          "inicio_s": 31.93,
+          "fim_s": 32.25
+        },
+        {
+          "texto": "alguns",
+          "inicio_s": 32.25,
+          "fim_s": 32.57
+        },
+        {
+          "texto": "exames",
+          "inicio_s": 32.57,
+          "fim_s": 32.97
+        },
+        {
+          "texto": "e",
+          "inicio_s": 32.97,
+          "fim_s": 33.01
+        },
+        {
+          "texto": "avisar",
+          "inicio_s": 33.01,
+          "fim_s": 33.41
+        },
+        {
+          "texto": "a",
+          "inicio_s": 33.41,
+          "fim_s": 33.45
+        },
+        {
+          "texto": "equipe",
+          "inicio_s": 33.45,
+          "fim_s": 33.93
+        }
+      ]
+    },
+    {
+      "texto": "Obrigado, doutor, estou preocupado.",
+      "inicio_s": 34.47,
+      "fim_s": 36.19,
+      "confianca": 0.9087343,
+      "palavras": [
+        {
+          "texto": "obrigado",
+          "inicio_s": 34.47,
+          "fim_s": 34.87
+        },
+        {
+          "texto": "doutor",
+          "inicio_s": 34.87,
+          "fim_s": 35.31
+        },
+        {
+          "texto": "estou",
+          "inicio_s": 35.31,
+          "fim_s": 35.55
+        },
+        {
+          "texto": "preocupado",
+          "inicio_s": 35.55,
+          "fim_s": 36.19
+        }
+      ]
+    }
+  ],
+  "texto": {
+    "sentimento": "mixed",
+    "escores": {
+      "positive": 0.16,
+      "neutral": 0.04,
+      "negative": 0.79
+    },
+    "frases": [
+      {
+        "texto": "Boa tarde, como o senhor está se sentindo hoje? ",
+        "sentimento": "positive",
+        "escores": {
+          "positive": 1.0,
+          "neutral": 0.0,
+          "negative": 0.0
+        }
+      },
+      {
+        "texto": "Não muito bem, doutor. ",
+        "sentimento": "negative",
+        "escores": {
+          "positive": 0.0,
+          "neutral": 0.01,
+          "negative": 0.98
+        }
+      },
+      {
+        "texto": "Estou com muito cansaço. ",
+        "sentimento": "negative",
+        "escores": {
+          "positive": 0.0,
+          "neutral": 0.01,
+          "negative": 0.99
+        }
+      },
+      {
+        "texto": "Qualquer esforço me deixa exausto. ",
+        "sentimento": "negative",
+        "escores": {
+          "positive": 0.0,
+          "neutral": 0.01,
+          "negative": 0.99
+        }
+      },
+      {
+        "texto": "Sentiu falta de ar? ",
+        "sentimento": "negative",
+        "escores": {
+          "positive": 0.01,
+          "neutral": 0.19,
+          "negative": 0.81
+        }
+      },
+      {
+        "texto": "Senti sim. ",
+        "sentimento": "neutral",
+        "escores": {
+          "positive": 0.03,
+          "neutral": 0.96,
+          "negative": 0.01
+        }
+      },
+      {
+        "texto": "Hoje de manhã, na fisioterapia, fiquei com falta de ar e precisei parar no meio do exercício. ",
+        "sentimento": "negative",
+        "escores": {
+          "positive": 0.0,
+          "neutral": 0.03,
+          "negative": 0.97
+        }
+      },
+      {
+        "texto": "Também sentiu uma pressão no peito e um pouco de tontura. ",
+        "sentimento": "negative",
+        "escores": {
+          "positive": 0.0,
+          "neutral": 0.02,
+          "negative": 0.98
+        }
+      },
+      {
+        "texto": "A dor no peito ainda está presente. ",
+        "sentimento": "negative",
+        "escores": {
+          "positive": 0.0,
+          "neutral": 0.0,
+          "negative": 1.0
+        }
+      },
+      {
+        "texto": "Agora está mais fraca, mas voltou 2 vezes depois de ontem à noite e as pernas estão inchadas. ",
+        "sentimento": "negative",
+        "escores": {
+          "positive": 0.0,
+          "neutral": 0.02,
+          "negative": 0.98
+        }
+      },
+      {
+        "texto": "Vou pedir alguns exames e avisar a equipe. ",
+        "sentimento": "negative",
+        "escores": {
+          "positive": 0.0,
+          "neutral": 0.19,
+          "negative": 0.81
+        }
+      },
+      {
+        "texto": "Obrigado, doutor, estou preocupado.",
+        "sentimento": "positive",
+        "escores": {
+          "positive": 0.8,
+          "neutral": 0.01,
+          "negative": 0.2
+        }
+      }
+    ],
+    "frases_chave": [
+      "cansaço",
+      "esforço",
+      "exercício",
+      "pressão",
+      "senhor",
+      "doutor",
+      "falta",
+      "ar",
+      "fisioterapia",
+      "meio",
+      "peito",
+      "tontura",
+      "dor",
+      "ontem",
+      "noite",
+      "pernas",
+      "exames",
+      "equipe"
+    ],
+    "entidades": [
+      {
+        "texto": "hoje",
+        "categoria": "DateTime",
+        "confianca": 0.87
+      },
+      {
+        "texto": "doutor",
+        "categoria": "PersonType",
+        "confianca": 0.97
+      },
+      {
+        "texto": "Hoje de manhã",
+        "categoria": "DateTime",
+        "confianca": 0.75
+      },
+      {
+        "texto": "fisioterapia",
+        "categoria": "Skill",
+        "confianca": 0.59
+      },
+      {
+        "texto": "meio",
+        "categoria": "Quantity",
+        "confianca": 0.8
+      },
+      {
+        "texto": "uma",
+        "categoria": "Quantity",
+        "confianca": 0.8
+      },
+      {
+        "texto": "um",
+        "categoria": "Quantity",
+        "confianca": 0.8
+      },
+      {
+        "texto": "2",
+        "categoria": "Quantity",
+        "confianca": 0.98
+      },
+      {
+        "texto": "ontem à noite",
+        "categoria": "DateTime",
+        "confianca": 0.8
+      },
+      {
+        "texto": "exames",
+        "categoria": "Event",
+        "confianca": 0.7
+      },
+      {
+        "texto": "equipe",
+        "categoria": "PersonType",
+        "confianca": 0.7
+      },
+      {
+        "texto": "doutor",
+        "categoria": "PersonType",
+        "confianca": 0.98
+      }
+    ],
+    "saude": [
+      {
+        "texto": "hoje",
+        "categoria": "Time",
+        "certeza": null,
+        "inicio": 42,
+        "confianca": 0.95
+      },
+      {
+        "texto": "Não muito bem",
+        "categoria": "SymptomOrSign",
+        "certeza": null,
+        "inicio": 48,
+        "confianca": 0.88
+      },
+      {
+        "texto": "doutor",
+        "categoria": "HealthcareProfession",
+        "certeza": null,
+        "inicio": 63,
+        "confianca": 0.76
+      },
+      {
+        "texto": "muito",
+        "categoria": "ConditionQualifier",
+        "certeza": null,
+        "inicio": 81,
+        "confianca": 0.89
+      },
+      {
+        "texto": "cansaço",
+        "categoria": "SymptomOrSign",
+        "certeza": null,
+        "inicio": 87,
+        "confianca": 0.99
+      },
+      {
+        "texto": "exausto",
+        "categoria": "SymptomOrSign",
+        "certeza": null,
+        "inicio": 122,
+        "confianca": 0.81
+      },
+      {
+        "texto": "falta de ar",
+        "categoria": "SymptomOrSign",
+        "certeza": "positivePossible",
+        "inicio": 138,
+        "confianca": 1.0
+      },
+      {
+        "texto": "sim",
+        "categoria": "SymptomOrSign",
+        "certeza": null,
+        "inicio": 157,
+        "confianca": 0.6
+      },
+      {
+        "texto": "Hoje de manhã",
+        "categoria": "Time",
+        "certeza": null,
+        "inicio": 162,
+        "confianca": 0.96
+      },
+      {
+        "texto": "fisioterapia",
+        "categoria": "TreatmentName",
+        "certeza": null,
+        "inicio": 180,
+        "confianca": 0.62
+      },
+      {
+        "texto": "falta de ar",
+        "categoria": "SymptomOrSign",
+        "certeza": null,
+        "inicio": 205,
+        "confianca": 0.98
+      },
+      {
+        "texto": "pressão no",
+        "categoria": "SymptomOrSign",
+        "certeza": "positivePossible",
+        "inicio": 274,
+        "confianca": 0.9
+      },
+      {
+        "texto": "peito",
+        "categoria": "BodyStructure",
+        "certeza": null,
+        "inicio": 285,
+        "confianca": 0.63
+      },
+      {
+        "texto": "um pouco",
+        "categoria": "ConditionQualifier",
+        "certeza": null,
+        "inicio": 293,
+        "confianca": 0.69
+      },
+      {
+        "texto": "tontura",
+        "categoria": "SymptomOrSign",
+        "certeza": null,
+        "inicio": 305,
+        "confianca": 1.0
+      },
+      {
+        "texto": "dor no peito",
+        "categoria": "SymptomOrSign",
+        "certeza": null,
+        "inicio": 316,
+        "confianca": 0.86
+      },
+      {
+        "texto": "presente",
+        "categoria": "Course",
+        "certeza": null,
+        "inicio": 340,
+        "confianca": 0.63
+      },
+      {
+        "texto": "Agora",
+        "categoria": "Time",
+        "certeza": null,
+        "inicio": 350,
+        "confianca": 0.79
+      },
+      {
+        "texto": "fraca",
+        "categoria": "SymptomOrSign",
+        "certeza": null,
+        "inicio": 366,
+        "confianca": 0.99
+      },
+      {
+        "texto": "ontem à noite",
+        "categoria": "Time",
+        "certeza": null,
+        "inicio": 402,
+        "confianca": 0.86
+      },
+      {
+        "texto": "pernas estão inchadas",
+        "categoria": "SymptomOrSign",
+        "certeza": null,
+        "inicio": 421,
+        "confianca": 0.9
+      },
+      {
+        "texto": "exames",
+        "categoria": "ExaminationName",
+        "certeza": null,
+        "inicio": 461,
+        "confianca": 0.97
+      }
+    ],
+    "avisos": []
+  }
+}

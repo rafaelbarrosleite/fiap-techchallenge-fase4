@@ -99,3 +99,13 @@ def test_termos_e_limites_do_config():
             assert a.get("obrigatorio") in {None, *a[grupo]}
     for t in CFG["termos_criticos"].values():
         assert t["gravidade"] in {"baixa", "media", "alta"} and t["variantes"]
+
+
+@pytest.mark.parametrize(("negativo", "esperado"), [(0.75, True), (0.13, False)])
+def test_sentimento_misto_vale_pela_pontuacao(pasta, negativo, esperado):
+    class Mista(Nuvem):
+        def analisar_texto(self, texto):
+            return Texto("mixed", {"positive": 1 - negativo, "neutral": 0.0, "negative": negativo})
+
+    rel = rodar(pasta / "consulta_b_normal.wav", pasta, provider="azure", criar=lambda *_: Mista())
+    assert ("sentimento_negativo" in {a["tipo"] for a in rel["achados"]}) is esperado
