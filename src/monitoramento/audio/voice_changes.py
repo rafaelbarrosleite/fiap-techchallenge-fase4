@@ -33,7 +33,7 @@ class Achado:
 
 
 def _num(v: float) -> str:
-    return f"{v:.1f}".replace(".", ",")
+    return (f"{v:.2f}" if abs(v) < 1 else f"{v:.1f}").replace(".", ",")
 
 
 def _passou(valor: float, ref: float | None, regra: dict) -> bool:
@@ -52,14 +52,15 @@ def _passou(valor: float, ref: float | None, regra: dict) -> bool:
 def detectar(medidas: dict, cfg_alteracoes: dict, referencia: dict | None = None) -> list[Achado]:
     achados = []
     for tipo, regra in cfg_alteracoes.items():
-        indicadores = []
+        indicadores = {}
         for nome, limite in regra["relativos" if referencia else "absolutos"].items():
             valor, ref = medidas.get(nome), referencia.get(nome) if referencia else None
             if valor is None or (referencia and ref is None) or not _passou(valor, ref, limite):
                 continue
             rotulo, unidade = ROTULOS[nome]
             texto = f"{rotulo.lower()} {_num(valor)} {unidade}".strip()
-            indicadores.append(texto + (f" (normal: {_num(ref)})" if referencia else ""))
-        if len(indicadores) >= regra["minimo"]:
-            achados.append(Achado(tipo, "voz", regra["gravidade"], 0.0, medidas["duracao_s"], "; ".join(indicadores)))
+            indicadores[nome] = texto + (f" (normal: {_num(ref)})" if referencia else "")
+        if len(indicadores) >= regra["minimo"] and regra.get("obrigatorio", next(iter(indicadores))) in indicadores:
+            achados.append(Achado(tipo, "voz", regra["gravidade"], 0.0, medidas["duracao_s"],
+                                  "; ".join(indicadores.values())))
     return achados

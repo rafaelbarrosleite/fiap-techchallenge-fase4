@@ -57,11 +57,19 @@ def medir(wav: Path, n_palavras: int, cfg: dict) -> Voz:
     if not vozeado.any():
         raise ValueError("nenhuma voz encontrada no áudio")
     ativo = db > max(topo - 45, piso + 8)
-    # Som sem voz: curto é consoante (faz parte da fala); longo é respiração.
+    # Som sem voz: curto é consoante; longo é respiração, se for mais fraco e mais agudo que a voz.
+    # Longo mas forte ou grave é sílaba rouca ou sussurrada, comum no fim das frases: também é fala.
+    centro = librosa.feature.spectral_centroid(y=y, sr=TAXA, n_fft=JANELA // 2, hop_length=PASSO)[0][:n]
+    nivel_voz = np.median(db[vozeado])
+
+    def respira(a: int, b: int) -> bool:
+        return (np.percentile(db[a:b], 90) <= nivel_voz + cfg["respiracao_nivel_max_db"]
+                and np.median(centro[a:b]) >= cfg["respiracao_centro_min_hz"])
+
     surdo = _sem_curtos(ativo & ~vozeado, 3, True)
     fala, resp = vozeado.copy(), []
     for a, b in _blocos(surdo):
-        if (b - a) * DT < cfg["respiracao_min_s"]:
+        if (b - a) * DT < cfg["respiracao_min_s"] or not respira(a, b):
             fala[a:b] = True
         elif (b - a) * DT <= cfg["respiracao_max_s"]:
             resp.append((a, b))

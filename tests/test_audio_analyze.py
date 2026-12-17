@@ -96,5 +96,6 @@ def test_termos_e_limites_do_config():
         assert a["gravidade"] in {"baixa", "media", "alta"}
         for grupo in ("relativos", "absolutos"):
             assert set(a[grupo]) <= set(ROTULOS) and len(a[grupo]) >= a["minimo"]
+            assert a.get("obrigatorio") in {None, *a[grupo]}
     for t in CFG["termos_criticos"].values():
         assert t["gravidade"] in {"baixa", "media", "alta"} and t["variantes"]

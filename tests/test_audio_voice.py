@@ -56,3 +56,19 @@ def test_sem_referencia_nao_usa_nivel_nem_medida_ausente():
 def test_audio_sem_fala(tmp_path):
     with pytest.raises(ValueError, match="fala|voz"):
         medir(vozes.gravar(tmp_path / "vazio.wav", [vozes.silencio(3)]), 0, CFG["voz"])
+
+
+def test_silaba_rouca_nao_e_respiracao(tmp_path):
+    """Som longo sem tom, mas tão forte quanto a voz, é fala (fim de frase rouco)."""
+    partes = [p for _ in range(4) for p in (vozes.fala(1), vozes.chiado(0.5, ganho=0.25), vozes.silencio(0.5))]
+    v = medir(vozes.gravar(tmp_path / "r.wav", [*partes, vozes.fala(1)]), 10, CFG["voz"])
+    assert not v.respiracoes and len(v.pausas) == 4
+
+
+def test_falta_de_ar_exige_respiracao_audivel():
+    normal = dict(taxa_fala=140, pausa_media_s=0.7, proporcao_pausas=0.2, palavras_por_grupo=7, pausas_por_min=17,
+                  respiracoes_por_min=2, nivel_db=-15, variacao_tom_st=6, duracao_s=40)
+    pausada = {**normal, "taxa_fala": 115, "proporcao_pausas": 0.34, "palavras_por_grupo": 4, "pausas_por_min": 28}
+    assert [a.tipo for a in detectar(pausada, CFG["alteracoes"], normal)] == ["fadiga_vocal"]
+    tipos = {a.tipo for a in detectar({**pausada, "respiracoes_por_min": 18}, CFG["alteracoes"], normal)}
+    assert tipos == {"fadiga_vocal", "dificuldade_respiratoria"}
