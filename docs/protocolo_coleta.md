@@ -51,7 +51,13 @@ Gerados com semente fixa sobre a mesma linha do tempo de cada paciente. Uma part
 | Elevação lateral dos braços (5 repetições) | Frontal | Os dois braços juntos até a altura dos ombros | **Assimetria**: um braço sobe bem menos. **Compensação**: inclinar o tronco para o lado ao subir |
 | Marcha no corredor (4 a 5 m, ida e volta) | Frontal | Caminhar no centro, sem objetos no chão | **Obstáculo**: deixar uma mochila ou cadeira no caminho. **Queda simulada**: ajoelhar e deitar devagar, com segurança. **Saída da área**: desviar para fora da faixa marcada |
 
-Nomes dos arquivos e desvios esperados: [`configs/gravacoes.yaml`](../configs/gravacoes.yaml). Grave primeiro um clipe de teste e rode a pose nele antes de gravar o resto.
+Nomes dos arquivos e desvios esperados: [`configs/gravacoes.yaml`](../configs/gravacoes.yaml). Grave primeiro um clipe de teste e analise-o antes de gravar o resto:
+
+```bash
+uv run analyze-video data/raw/video/marcha_correta.mp4
+```
+
+No `relatorio.md`, a postura deve ser medida em pelo menos 70% dos quadros. No `anotado.mp4`, o trapézio amarelo é a área de caminhada: se não coincidir com o corredor, ajuste `exercicios.marcha.zona` em [`configs/video.yaml`](../configs/video.yaml). Na marcha, entre e saia de cena **dentro** dessa área, exceto no clipe de saída da área.
 
 **Segurança:** a "queda" é só encenada, sem impacto. Use colchonete.
 

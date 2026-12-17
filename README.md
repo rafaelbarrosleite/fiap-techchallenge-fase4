@@ -35,3 +35,19 @@ uv run prepare-data
 Baixa os pesos do OpenPose e do YOLOv8 (cerca de 216 MB) e os sinais vitais do PhysioNet (cerca de 1 MB), conferindo tamanho e SHA-256, e gera as prescrições e a movimentação sintéticas. Cada arquivo baixado fica registrado em `artifacts/data/manifest.json`. As origens dos dados e o protocolo das gravações próprias de vídeo e áudio estão em [`docs/protocolo_coleta.md`](docs/protocolo_coleta.md).
 
 Sinais vitais: MIMIC-III Waveform Database Matched Subset (PhysioNet), licença ODbL. Moody B, Moody G, Villarroel M, Clifford GD, Silva I. https://doi.org/10.13026/c2294b
+
+## Análise de vídeo
+
+```bash
+uv run analyze-video data/raw/video/marcha_obstaculo.mp4
+```
+
+Aceita vários arquivos. O exercício vem do nome do arquivo ou de `--exercicio` (`sentar_levantar`, `elevacao_bracos`, `marcha`). Para cada clipe, grava em `artifacts/video/<clipe>/`:
+
+- `relatorio.md` e `relatorio.json`: repetições, amplitude, ritmo e desvios com horário, gravidade e evidência;
+- `anotado.mp4` e `quadros/`: esqueleto, objetos, área de caminhada e desvios;
+- `medidas.csv` e `medidas.png`: ângulos ao longo do tempo.
+
+O **OpenPose** mede a postura e o **YOLOv8** encontra objetos na área de caminhada e confirma quedas quando a pose falha. Com `--referencia artifacts/video/<clipe_correto>/relatorio.json`, os limites passam a ser relativos à execução correta da mesma pessoa. Os limites ficam em [`configs/video.yaml`](configs/video.yaml).
+
+Em um Apple M4, a análise leva cerca de 0,4 s por quadro a 10 quadros por segundo (uns 2 minutos para um clipe de 30 s). O resultado das redes fica em cache: mudar só os limites não exige processar o vídeo de novo.

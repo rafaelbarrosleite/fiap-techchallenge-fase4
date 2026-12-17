@@ -105,6 +105,8 @@ Um paciente internado em reabilitação: sessão de **fisioterapia** filmada, **
 
 Saídas: vídeo anotado, série temporal de medidas (CSV) e relatório de desvios.
 
+Definido na M2: regras com limites em `configs/video.yaml`, absolutos ou relativos a uma execução de referência; 10 quadros analisados por segundo; queda detectada pelo esqueleto ou pela caixa do YOLO, porque o OpenPose perde pessoas deitadas. Os limites foram testados só com esqueletos simulados e serão calibrados com os clipes gravados. O Isolation Forest não entrou no vídeo: com 10 clipes não há dados para treiná-lo.
+
 ### 4.3 Áudio e texto
 
 | Item | Proposta |

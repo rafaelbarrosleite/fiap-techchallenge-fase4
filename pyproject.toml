@@ -19,6 +19,7 @@ dependencies = [
     "python-dotenv==1.2.4",
     "pyyaml==6.0.4",
     "scikit-learn==1.9.1",
+    "scipy>=1.17,<1.19",
     "streamlit==1.67.0",
     "tqdm==4.70.1",
     "ultralytics==8.4.223",
@@ -28,6 +29,7 @@ dependencies = [
 [project.scripts]
 check-env = "monitoramento.app.check_env:main"
 prepare-data = "monitoramento.data.prepare:main"
+analyze-video = "monitoramento.video.analyze:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/monitoramento"]

@@ -1,0 +1,62 @@
+# Análise dos vídeos de fisioterapia (M2). Ângulos em graus, tempos em segundos.
+# Os limites são iniciais: foram definidos antes das gravações e serão revistos com os clipes reais.
+# São heurísticos, para uso acadêmico; não são limites clínicos.
+
+modelos:
+  openpose_prototxt: models/openpose/pose_deploy_linevec.prototxt
+  openpose_pesos: models/openpose/pose_iter_440000.caffemodel
+  yolo_pesos: models/yolo/yolov8n.pt
+
+amostragem_fps: 10        # quadros analisados por segundo de vídeo
+pose:
+  altura_entrada: 256     # lado menor da imagem na entrada da rede
+  limiar: 0.1
+  limiar_paf: 0.05
+  confianca_minima: 0.15  # pontos abaixo disso são ignorados nas medidas
+objetos:
+  confianca: 0.35
+  # Classes do COCO que podem estar no caminho do paciente (além da pessoa)
+  obstaculos: [chair, bench, backpack, handbag, suitcase, umbrella, sports ball, bottle, potted plant, couch, dining table, skateboard]
+
+suavizacao_s: 0.5         # janela da mediana móvel
+lacuna_max_s: 0.5         # falhas de pose mais curtas são interpoladas
+
+queda:                    # vale para todos os exercícios
+  inclinacao_min: 60      # tronco perto da horizontal...
+  altura_quadril_max: 0.5 # ...com o quadril baixo (altura do quadril sobre o tornozelo / tronco)
+  proporcao_caixa_min: 1.2 # ou caixa da pessoa mais larga do que alta (quando a pose falha)
+  duracao_min_s: 1.0
+
+exercicios:
+  sentar_levantar:
+    sinal: flexao_joelho
+    proeminencia_min: 20      # variação mínima para contar uma repetição
+    amplitude_min: 75         # flexão do joelho ao sentar (90 = sentado)
+    inclinacao_tronco_max: 55
+    duracao_min_s: 0.3
+  elevacao_bracos:
+    sinal: elevacao_braco
+    proeminencia_min: 25
+    amplitude_min: 75         # braço na altura dos ombros = 90
+    assimetria_max: 20        # diferença entre os braços no topo
+    inclinacao_tronco_max: 12
+    duracao_min_s: 0.3
+  marcha:
+    # Área de caminhada (fração da largura e da altura do quadro). Ajuste ao enquadramento.
+    zona: [[0.30, 0.35], [0.70, 0.35], [0.85, 1.0], [0.15, 1.0]]
+    fora_da_area_min_s: 0.7
+    obstaculo_min_s: 1.0
+
+# Com `--referencia`, estes limites passam a ser relativos à execução correta da mesma pessoa.
+margens_referencia:
+  amplitude_min: 15           # limite = amplitude da referência - margem
+  inclinacao_tronco_max: 10   # limite = inclinação da referência + margem
+  assimetria_max: 12
+
+gravidade:                    # baixa, media, alta (usada pela fusão na M5)
+  amplitude_reduzida: baixa
+  inclinacao_tronco: baixa
+  assimetria: media
+  obstaculo_area_critica: media
+  fora_da_area: media
+  queda: alta
