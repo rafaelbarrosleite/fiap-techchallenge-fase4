@@ -1,0 +1,88 @@
+# Análise de áudio de consultas: voz (local) e texto (Azure AI Language + lista de termos críticos).
+# Os limites são heurísticos e precisam ser calibrados com as gravações do protocolo.
+
+voz:
+  f0_min_hz: 65
+  f0_max_hz: 400
+  # Som sem voz mais longo que isto é respiração; mais curto é consoante (s, f, ch).
+  respiracao_min_s: 0.25
+  respiracao_max_s: 2.5
+  pausa_min_s: 0.3
+
+# Cada alteração exige pelo menos `minimo` indicadores. Com uma gravação normal da mesma pessoa usam-se
+# os limites `relativos`; sem ela, os `absolutos` (menos confiáveis).
+#   razao_max / razao_min: valor dividido pelo da referência; dif_max / dif_min: valor menos o da referência.
+alteracoes:
+  fadiga_vocal:
+    gravidade: media
+    minimo: 2
+    relativos:
+      taxa_fala: {razao_max: 0.85}
+      pausa_media_s: {razao_min: 1.3}
+      nivel_db: {dif_max: -3}
+      variacao_tom_st: {razao_max: 0.8}
+    absolutos:
+      taxa_fala: {max: 110}
+      pausa_media_s: {min: 0.9}
+      proporcao_pausas: {min: 0.4}
+  dificuldade_respiratoria:
+    gravidade: alta
+    minimo: 2
+    relativos:
+      palavras_por_grupo: {razao_max: 0.65}
+      pausas_por_min: {razao_min: 1.4}
+      respiracoes_por_min: {dif_min: 4}
+    absolutos:
+      palavras_por_grupo: {max: 4.5}
+      pausas_por_min: {min: 25}
+      respiracoes_por_min: {min: 10}
+
+# Sentimento da consulta: só vira achado se o documento for negativo com esta confiança.
+sentimento:
+  negativo_min: 0.6
+  gravidade: baixa
+
+# Termos críticos, comparados sem acento e sem diferenciar maiúsculas.
+# Perguntas do médico e menções negadas ("sem falta de ar") não contam.
+termos_criticos:
+  falta_de_ar:
+    rotulo: Falta de ar
+    gravidade: alta
+    variantes: [falta de ar, falta ar, dificuldade para respirar, dificuldade de respirar, dificuldade respiratória,
+                não consigo respirar, sem fôlego, sufocado, sufocada, sufocando]
+  dor_no_peito:
+    rotulo: Dor no peito
+    gravidade: alta
+    variantes: [dor no peito, dores no peito, dor torácica, pressão no peito, aperto no peito]
+  desmaio:
+    rotulo: Desmaio
+    gravidade: alta
+    variantes: [desmaio, desmaiei, desmaiou, desmaiar, perdi a consciência, perdi os sentidos]
+  confusao:
+    rotulo: Confusão mental
+    gravidade: alta
+    variantes: [confusão mental, confuso, confusa, desorientado, desorientada]
+  sangramento:
+    rotulo: Sangramento
+    gravidade: alta
+    variantes: [sangramento, sangrando, sangrou, hemorragia]
+  tontura:
+    rotulo: Tontura
+    gravidade: media
+    variantes: [tontura, tonturas, tonto, tonta, vertigem]
+  cansaco:
+    rotulo: Cansaço
+    gravidade: media
+    variantes: [cansaço, cansado, cansada, exausto, exausta, fadiga, sem energia, sem forças]
+  palpitacao:
+    rotulo: Palpitação
+    gravidade: media
+    variantes: [palpitação, palpitações, coração acelerado, coração disparado]
+  inchaco:
+    rotulo: Inchaço
+    gravidade: media
+    variantes: [inchaço, inchado, inchada, inchados, inchadas, edema]
+  febre:
+    rotulo: Febre
+    gravidade: media
+    variantes: [febre, calafrio, calafrios]

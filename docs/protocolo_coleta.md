@@ -36,7 +36,7 @@ Gerados com semente fixa sobre a mesma linha do tempo de cada paciente. Uma part
 
 ### Equipamento e enquadramento
 
-- Celular na horizontal, em tripé ou apoiado, **sem mexer** durante o clipe.
+- Celular em pé ou na horizontal, em tripé ou apoiado, **sem mexer** durante o clipe. Os quatro clipes de marcha usam a mesma posição de câmera, porque a área de caminhada é fixa no quadro.
 - 720p ou 1080p, 30 fps, MP4.
 - **Corpo inteiro no quadro**, da cabeça aos pés, com folga.
 - Boa luz, de frente para a pessoa (nunca contra uma janela); fundo liso se possível.
@@ -59,6 +59,8 @@ uv run analyze-video data/raw/video/marcha_correta.mp4
 
 No `relatorio.md`, a postura deve ser medida em pelo menos 70% dos quadros. No `anotado.mp4`, o trapézio amarelo é a área de caminhada: se não coincidir com o corredor, ajuste `exercicios.marcha.zona` em [`configs/video.yaml`](../configs/video.yaml). Na marcha, entre e saia de cena **dentro** dessa área, exceto no clipe de saída da área.
 
+Com o celular em pé, deite-se **atravessado** em relação à câmera e perto do fundo, para o corpo deitado caber no quadro. Só o paciente deve aparecer na cena.
+
 **Segurança:** a "queda" é só encenada, sem impacto. Use colchonete.
 
 ## 5. Áudio de consulta
@@ -79,7 +81,11 @@ Dois textos de consulta encenada (médico e paciente), cada um lido de dois jeit
 | `consulta_b_normal.wav` | B: cansaço, falta de ar, dor no peito, tontura | Normal |
 | `consulta_b_dispneia.wav` | B | **Falta de ar**: frases quebradas, respiração audível a cada 3 a 5 palavras |
 
-Os textos estão em [`configs/gravacoes.yaml`](../configs/gravacoes.yaml) (`textos`). Leia os dois papéis ou grave com outra pessoa como médico. Cada gravação dura de 40 a 70 s.
+Os textos estão em [`configs/gravacoes.yaml`](../configs/gravacoes.yaml) (`textos`). Leia os dois papéis ou grave com outra pessoa como médico. Cada gravação dura de 40 a 70 s. Mantenha a mesma distância do microfone e o mesmo aparelho nas quatro: o volume da voz é uma das medidas. Leia o texto como está, sem dizer "Médico" e "Paciente".
+
+```bash
+uv run analyze-audio data/raw/audio/consulta_*.wav
+```
 
 ## 6. Limitações
 

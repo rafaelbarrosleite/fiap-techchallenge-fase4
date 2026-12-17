@@ -24,13 +24,14 @@ EXERCICIOS = {"sentar_levantar": "Sentar e levantar", "elevacao_bracos": "Eleva�
               "marcha": "Marcha"}
 SINAIS = {"flexao_joelho": "Flexão do joelho (°)", "elevacao_braco": "Elevação do braço (°)",
           "inclinacao_tronco": "Inclinação do tronco (°)"}
-LARGURA_MAX = 960
+LARGURA_MAX, ALTURA_MAX = 960, 1280
 VERDE, VERMELHO, AMARELO, AZUL = (80, 200, 80), (60, 60, 230), (60, 200, 240), (220, 160, 60)  # BGR
 
 
 def anotar(quadro: np.ndarray, kp, objetos, ativos: list[Desvio], zona, t: float) -> np.ndarray:
     img = quadro.copy()
-    esp = max(2, img.shape[1] // 400)
+    alt, larg = img.shape[:2]
+    esp = max(2, min(larg // 360, max(alt, larg) // 400))  # a linha mais longa cabe no vídeo em pé
     cor = VERMELHO if ativos else VERDE
     if zona is not None:
         cv2.polylines(img, [zona.astype(int)], True, AMARELO, esp)
@@ -69,7 +70,7 @@ def gravar_anotado(video: Path, ext: Extracao, desvios: list[Desvio], cfg: dict,
     """Grava `anotado.mp4` e um quadro por desvio. Devolve {índice do desvio: arquivo}."""
     zona = cfg["exercicios"][exercicio].get("zona")
     zona = zona_em_pixels(zona, ext.largura, ext.altura) if zona else None
-    escala = min(1.0, LARGURA_MAX / ext.largura)
+    escala = min(1.0, LARGURA_MAX / ext.largura, ALTURA_MAX / ext.altura)
     tam = tuple(int(v * escala) // 2 * 2 for v in (ext.largura, ext.altura))
     pasta = saida / "quadros"
     pasta.mkdir(parents=True, exist_ok=True)

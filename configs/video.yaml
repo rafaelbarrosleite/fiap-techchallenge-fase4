@@ -42,8 +42,9 @@ exercicios:
     inclinacao_tronco_max: 12
     duracao_min_s: 0.3
   marcha:
-    # Área de caminhada (fração da largura e da altura do quadro). Ajuste ao enquadramento.
-    zona: [[0.30, 0.35], [0.70, 0.35], [0.85, 1.0], [0.15, 1.0]]
+    # Área de caminhada (fração da largura e da altura do quadro), ajustada ao marcha_correta.mp4
+    # (celular em pé): entre a mesa e o sofá. Vale só enquanto a câmera ficar no mesmo lugar.
+    zona: [[0.46, 0.54], [0.68, 0.54], [0.95, 1.0], [0.10, 1.0]]
     fora_da_area_min_s: 0.7
     obstaculo_min_s: 1.0
 

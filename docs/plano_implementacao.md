@@ -119,6 +119,8 @@ Definido na M2: regras com limites em `configs/video.yaml`, absolutos ou relativ
 
 Limitação a declarar no relatório: indicadores acústicos são heurísticos e não diagnosticam.
 
+Definido na M3: as pausas, as respirações e o nível são medidos no próprio áudio; da transcrição vem só a contagem de palavras, então as medidas não dependem da precisão dos tempos da Azure. Cada alteração vocal exige pelo menos dois indicadores. A fala com falta de ar também pode ser marcada como cansada, porque é mais lenta e tem pausas maiores. Os limites foram testados com tons artificiais e com voz sintética do macOS, e serão calibrados com as gravações. Não há separação de falantes: as medidas incluem a fala do médico, e os termos críticos não identificam quem falou (só descartam perguntas e negações). A Microsoft anunciou o fim da análise de sentimento e das frases-chave no Azure Language para 31/03/2029, depois da entrega.
+
 ### 4.4 Detecção de anomalias
 
 | Fonte | Dados | Técnica |
