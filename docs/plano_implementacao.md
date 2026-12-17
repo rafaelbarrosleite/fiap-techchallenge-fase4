@@ -129,6 +129,14 @@ Definido na M3: as pausas, as respirações e o nível são medidos no próprio 
 | Prescrições | Histórico sintético com catálogo de 14 medicamentos e anomalias rotuladas | Regras: salto de dose, dose acima do limite, suspensão abrupta, duplicidade terapêutica |
 | Movimentação | Série de atividade derivada do vídeo e série sintética de internação | Imobilidade prolongada, agitação, saída da área do leito |
 
+Definido na M4:
+
+- Zeros e valores implausíveis do MIMIC são tratados como falha de sensor, e 30 min sem leitura geram um evento próprio.
+- O z-score usa mediana e intervalo interquartil das 4 h anteriores. O Isolation Forest recebe os z-scores, é treinado sem o paciente avaliado e só gera evento quando nenhum outro método alertou. A contaminação de 2% foi escolhida entre 0,5% e 4% na mesma avaliação relatada; os demais limites foram fixados antes dela.
+- Como os sinais reais não têm gabarito, o recall é medido com alterações artificiais sobre eles; nos dados originais relatamos só alertas por paciente-dia. A precisão não é medida.
+- Prescrições e movimentação são avaliadas em 700 internações geradas com outras sementes. O acerto de 100% é esperado, porque gerador e regras partem das mesmas definições; não indica desempenho real.
+- A movimentação vem só da série sintética. Os eventos do vídeo entram na fusão (M5), no mesmo formato.
+
 Tudo local com scikit-learn. O Azure Anomaly Detector não entra: a Microsoft marcou a desativação para 1º de outubro de 2026 e já não permitia criar recursos novos desde 2023. O enunciado não exige Azure nesta parte.
 
 ### 4.5 Fusão e alertas

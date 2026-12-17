@@ -1,0 +1,39 @@
+# Detecção de anomalias (M4). Uso acadêmico: limites simplificados de adultos, sem valor clínico.
+# Todos os detectores olham só para o passado, como num monitoramento em tempo real.
+
+sinais_vitais:
+  suavizacao_min: 5          # mediana móvel: um pico de 1 ou 2 minutos (artefato) não gera alerta
+  persistencia_min: 3        # minutos seguidos fora do padrão para abrir um evento
+  unir_min: 15               # eventos iguais separados por menos que isto viram um só
+  sem_sinal_min: 30          # sensor sem leitura válida por este tempo
+  # Desvio em relação ao próprio paciente: mediana e dispersão (intervalo interquartil) das horas anteriores.
+  linha_base_min: 240
+  linha_base_validos_min: 60
+  z_min: 4
+  # plausivel: fora da faixa é falha de sensor (o MIMIC grava 0 sem leitura), não anomalia.
+  # limite_*: alerta clínico, gravidade alta. dispersao_min: piso para paciente muito estável.
+  sinais:
+    fc:   {nome: Frequência cardíaca, unidade: bpm, plausivel: [20, 250], limite_min: 40, limite_max: 130, dispersao_min: 4,
+           abaixo: fc_baixa, acima: fc_alta}
+    pas:  {nome: Pressão sistólica, unidade: mmHg, plausivel: [40, 260], limite_min: 90, limite_max: 200, dispersao_min: 6,
+           abaixo: pas_baixa, acima: pas_alta}
+    spo2: {nome: Saturação de oxigênio, unidade: "%", plausivel: [50, 100], limite_min: 90, dispersao_min: 1,
+           abaixo: spo2_baixa}
+    fr:   {nome: Frequência respiratória, unidade: irpm, plausivel: [3, 60], limite_min: 8, limite_max: 30, dispersao_min: 2,
+           abaixo: fr_baixa, acima: fr_alta}
+  # Combinação incomum de sinais, mesmo sem nenhum deles sozinho passar do limite.
+  isolation_forest:
+    arvores: 200
+    contaminacao: 0.02       # 2% dos minutos dos outros pacientes são tratados como incomuns
+    semente: 42
+
+prescricoes:
+  salto_dose_razao: 2        # nova dose diária / dose anterior. Ajustes usuais chegam a 1,5
+  gravidade: {salto_dose: media, dose_acima_limite: alta, suspensao_abrupta: alta, duplicidade_terapeutica: alta}
+
+movimentacao:
+  noite: [22, 6]
+  imobilidade: {atividade_max: 0.05, dia_min: 120, noite_min: 210}  # à noite há reposicionamento a cada 2 a 3 h
+  agitacao: {atividade_min: 0.4, duracao_min: 30}
+  saida_leito_min: 10
+  gravidade: {imobilidade_prolongada: media, agitacao_noturna: media, saida_leito_noturna: alta}

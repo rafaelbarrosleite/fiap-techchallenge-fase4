@@ -78,3 +78,19 @@ Aceita WAV, outros formatos e vídeos (a conversão usa o `ffmpeg`). Para cada g
 | Cansaço e falta de ar na voz | Medidas locais com `librosa`, comparadas com a voz normal da mesma pessoa |
 
 A gravação normal vem de `--referencia` ou, nos arquivos do protocolo, de `consulta_x_normal` na mesma pasta. O provider `fake` **não reconhece fala**: usa o texto conhecido da gravação (protocolo ou um `.txt` com o mesmo nome) e marca o relatório como simulado.
+
+## Detecção de anomalias
+
+```bash
+uv run detect-anomalies
+```
+
+Analisa sinais vitais, prescrições e movimentação dos 7 pacientes e grava em `artifacts/anomalias/` o `relatorio.md`, os `eventos.csv`, um gráfico por paciente e a `avaliacao.json`.
+
+| Dado | Técnica |
+|---|---|
+| Sinais vitais (reais, MIMIC-III) | Limite clínico; desvio em relação às horas anteriores do próprio paciente; Isolation Forest para combinações incomuns, treinado com os outros pacientes |
+| Prescrições (sintéticas) | Regras: salto de dose, dose acima do limite, suspensão sem redução gradual, duplicidade terapêutica |
+| Movimentação (sintética) | Regras: imobilidade prolongada, agitação noturna, saída do leito à noite |
+
+Os detectores usam só dados do passado, como num monitoramento em tempo real, e cada evento registra quando o aviso seria possível. Os limites ficam em [`configs/anomalias.yaml`](configs/anomalias.yaml).

@@ -1,0 +1,154 @@
+paciente_id,origem,tipo,gravidade,inicio,fim,detectado_em,descricao,metodo
+P01,sinais_vitais,spo2_baixa,alta,2026-11-02 14:00:00,2026-11-02 14:23:00,2026-11-02 14:02:00,Saturação de oxigênio chegou a 87% (limite 90; mediana anterior 97),limite+desvio
+P01,sinais_vitais,spo2_baixa,alta,2026-11-02 21:33:00,2026-11-02 21:53:00,2026-11-02 21:35:00,Saturação de oxigênio chegou a 89% (limite 90; mediana anterior 97),limite+desvio
+P01,sinais_vitais,spo2_baixa,alta,2026-11-02 22:40:00,2026-11-02 23:03:00,2026-11-02 22:42:00,Saturação de oxigênio chegou a 87% (limite 90; mediana anterior 97),limite+desvio
+P01,sinais_vitais,sem_sinal,baixa,2026-11-02 23:38:00,2026-11-03 00:46:00,2026-11-03 00:07:00,Frequência respiratória sem leitura válida por 69 min,cobertura
+P01,sinais_vitais,spo2_baixa,alta,2026-11-03 01:32:00,2026-11-03 01:36:00,2026-11-03 01:34:00,Saturação de oxigênio chegou a 85% (limite 90; mediana anterior 97),limite
+P01,movimentacao,saida_leito_noturna,alta,2026-11-03 02:05:00,2026-11-03 02:25:00,2026-11-03 02:15:00,Fora do leito por 20 min à noite,regra
+P01,sinais_vitais,spo2_baixa,alta,2026-11-03 03:04:00,2026-11-03 03:15:00,2026-11-03 03:06:00,Saturação de oxigênio chegou a 89% (limite 90; mediana anterior 98),limite
+P01,sinais_vitais,combinacao_incomum,baixa,2026-11-03 08:33:00,2026-11-03 08:48:00,2026-11-03 08:35:00,Combinação incomum de sinais: pressão sistólica 153 mmHg e frequência cardíaca 54 bpm,isolation_forest
+P01,sinais_vitais,pas_baixa,media,2026-11-03 13:08:00,2026-11-03 13:26:00,2026-11-03 13:10:00,Pressão sistólica chegou a 114 mmHg (mediana anterior 157),desvio
+P01,sinais_vitais,combinacao_incomum,baixa,2026-11-03 13:43:00,2026-11-03 13:46:00,2026-11-03 13:45:00,Combinação incomum de sinais: pressão sistólica 106 mmHg e frequência cardíaca 46 bpm,isolation_forest
+P01,sinais_vitais,sem_sinal,baixa,2026-11-03 13:52:00,2026-11-03 14:57:00,2026-11-03 14:21:00,Pressão sistólica sem leitura válida por 66 min,cobertura
+P01,sinais_vitais,sem_sinal,baixa,2026-11-03 13:55:00,2026-11-03 14:46:00,2026-11-03 14:24:00,Frequência cardíaca sem leitura válida por 52 min,cobertura
+P01,sinais_vitais,sem_sinal,baixa,2026-11-03 13:55:00,2026-11-03 14:47:00,2026-11-03 14:24:00,Saturação de oxigênio sem leitura válida por 53 min,cobertura
+P01,sinais_vitais,sem_sinal,baixa,2026-11-03 13:55:00,2026-11-03 14:46:00,2026-11-03 14:24:00,Frequência respiratória sem leitura válida por 52 min,cobertura
+P01,sinais_vitais,fc_alta,media,2026-11-03 14:49:00,2026-11-03 14:57:00,2026-11-03 14:51:00,Frequência cardíaca chegou a 116 bpm (mediana anterior 58),desvio
+P02,sinais_vitais,fr_alta,alta,2026-11-02 00:54:00,2026-11-02 00:58:00,2026-11-02 00:56:00,Frequência respiratória chegou a 31 irpm (limite 30; mediana anterior 29),limite
+P02,sinais_vitais,fr_alta,alta,2026-11-02 02:56:00,2026-11-02 04:05:00,2026-11-02 02:58:00,Frequência respiratória chegou a 36 irpm (limite 30; mediana anterior 28),limite
+P02,sinais_vitais,fr_alta,alta,2026-11-02 04:22:00,2026-11-02 05:06:00,2026-11-02 04:24:00,Frequência respiratória chegou a 32 irpm (limite 30; mediana anterior 29),limite
+P02,sinais_vitais,fr_alta,alta,2026-11-02 05:51:00,2026-11-02 06:40:00,2026-11-02 05:53:00,Frequência respiratória chegou a 31 irpm (limite 30; mediana anterior 29),limite
+P02,sinais_vitais,pas_alta,media,2026-11-02 08:28:00,2026-11-02 09:02:00,2026-11-02 08:30:00,Pressão sistólica chegou a 178 mmHg (mediana anterior 130),desvio
+P02,sinais_vitais,fr_alta,alta,2026-11-02 08:53:00,2026-11-02 09:26:00,2026-11-02 08:55:00,Frequência respiratória chegou a 32 irpm (limite 30; mediana anterior 29),limite
+P02,sinais_vitais,fr_alta,alta,2026-11-02 10:35:00,2026-11-02 11:24:00,2026-11-02 10:37:00,Frequência respiratória chegou a 37 irpm (limite 30; mediana anterior 28),limite
+P02,sinais_vitais,pas_alta,alta,2026-11-02 11:35:00,2026-11-02 11:39:00,2026-11-02 11:37:00,Pressão sistólica chegou a 218 mmHg (limite 200; mediana anterior 155),limite
+P02,sinais_vitais,fr_alta,alta,2026-11-02 11:41:00,2026-11-02 11:54:00,2026-11-02 11:43:00,Frequência respiratória chegou a 33 irpm (limite 30; mediana anterior 29),limite
+P02,sinais_vitais,sem_sinal,baixa,2026-11-02 12:48:00,2026-11-02 13:18:00,2026-11-02 13:17:00,Pressão sistólica sem leitura válida por 31 min,cobertura
+P02,sinais_vitais,fr_alta,alta,2026-11-02 12:49:00,2026-11-02 13:23:00,2026-11-02 12:51:00,Frequência respiratória chegou a 36 irpm (limite 30; mediana anterior 29),limite
+P02,prescricao,dose_acima_limite,alta,2026-11-02 13:00:00,2026-11-02 13:00:00,2026-11-02 13:00:00,"losartana: 500 mg/dia, acima do limite de 100",regra
+P02,movimentacao,imobilidade_prolongada,media,2026-11-02 13:16:00,2026-11-02 18:06:00,2026-11-02 15:16:00,Sem movimento nem mudança de posição por 290 min durante o dia,regra
+P02,sinais_vitais,fr_alta,alta,2026-11-02 13:54:00,2026-11-02 13:58:00,2026-11-02 13:56:00,Frequência respiratória chegou a 33 irpm (limite 30; mediana anterior 28),limite
+P02,sinais_vitais,pas_alta,media,2026-11-02 18:55:00,2026-11-02 18:57:00,2026-11-02 18:57:00,Pressão sistólica chegou a 194 mmHg (mediana anterior 148),desvio
+P02,sinais_vitais,pas_alta,media,2026-11-02 19:21:00,2026-11-02 19:25:00,2026-11-02 19:23:00,Pressão sistólica chegou a 202 mmHg (mediana anterior 149),desvio
+P02,sinais_vitais,pas_alta,media,2026-11-02 20:06:00,2026-11-02 20:08:00,2026-11-02 20:08:00,Pressão sistólica chegou a 193 mmHg (mediana anterior 150),desvio
+P02,sinais_vitais,fr_alta,alta,2026-11-03 00:00:00,2026-11-03 00:02:00,2026-11-03 00:02:00,Frequência respiratória chegou a 31 irpm (limite 30; mediana anterior 22),limite
+P02,sinais_vitais,fr_alta,alta,2026-11-03 00:32:00,2026-11-03 00:34:00,2026-11-03 00:34:00,Frequência respiratória chegou a 30 irpm (limite 30; mediana anterior 22),limite
+P02,movimentacao,agitacao_noturna,media,2026-11-03 02:06:00,2026-11-03 03:36:00,2026-11-03 02:36:00,Movimentação intensa no leito por 90 min durante a noite,regra
+P02,sinais_vitais,spo2_baixa,media,2026-11-03 07:30:00,2026-11-03 07:47:00,2026-11-03 07:32:00,Saturação de oxigênio chegou a 92% (mediana anterior 97),desvio
+P02,sinais_vitais,sem_sinal,baixa,2026-11-03 11:16:00,2026-11-03 12:22:00,2026-11-03 11:45:00,Frequência cardíaca sem leitura válida por 67 min,cobertura
+P02,sinais_vitais,sem_sinal,baixa,2026-11-03 11:16:00,2026-11-03 12:21:00,2026-11-03 11:45:00,Frequência respiratória sem leitura válida por 66 min,cobertura
+P02,sinais_vitais,sem_sinal,baixa,2026-11-03 11:17:00,2026-11-03 12:21:00,2026-11-03 11:46:00,Saturação de oxigênio sem leitura válida por 65 min,cobertura
+P02,sinais_vitais,sem_sinal,baixa,2026-11-03 11:27:00,2026-11-03 12:23:00,2026-11-03 11:56:00,Pressão sistólica sem leitura válida por 57 min,cobertura
+P02,sinais_vitais,fr_alta,alta,2026-11-03 12:55:00,2026-11-03 13:44:00,2026-11-03 12:57:00,Frequência respiratória chegou a 32 irpm (limite 30; mediana anterior 24),limite
+P02,sinais_vitais,sem_sinal,baixa,2026-11-03 16:36:00,2026-11-03 17:39:00,2026-11-03 17:05:00,Pressão sistólica sem leitura válida por 64 min,cobertura
+P02,sinais_vitais,fr_alta,alta,2026-11-03 16:57:00,2026-11-03 17:23:00,2026-11-03 16:59:00,Frequência respiratória chegou a 35 irpm (limite 30; mediana anterior 25),limite
+P03,sinais_vitais,sem_sinal,baixa,2026-11-02 12:57:00,2026-11-02 15:13:00,2026-11-02 13:26:00,Pressão sistólica sem leitura válida por 137 min,cobertura
+P03,sinais_vitais,fr_alta,alta,2026-11-02 13:04:00,2026-11-02 13:15:00,2026-11-02 13:06:00,Frequência respiratória chegou a 34 irpm (limite 30),limite
+P03,sinais_vitais,fc_alta,alta,2026-11-02 13:40:00,2026-11-02 13:45:00,2026-11-02 13:42:00,Frequência cardíaca chegou a 135 bpm (limite 130; mediana anterior 127),limite
+P03,sinais_vitais,spo2_baixa,alta,2026-11-02 13:40:00,2026-11-02 13:45:00,2026-11-02 13:42:00,Saturação de oxigênio chegou a 86% (limite 90; mediana anterior 93),limite
+P03,sinais_vitais,fc_alta,alta,2026-11-02 14:27:00,2026-11-02 14:46:00,2026-11-02 14:29:00,Frequência cardíaca chegou a 134 bpm (limite 130; mediana anterior 128),limite
+P03,sinais_vitais,pas_baixa,alta,2026-11-02 15:23:00,2026-11-02 15:39:00,2026-11-02 15:25:00,Pressão sistólica chegou a 86 mmHg (limite 90; mediana anterior 99),limite
+P03,sinais_vitais,pas_baixa,alta,2026-11-02 16:03:00,2026-11-02 21:03:00,2026-11-02 16:05:00,Pressão sistólica chegou a 82 mmHg (limite 90; mediana anterior 91),limite
+P03,sinais_vitais,spo2_baixa,alta,2026-11-02 19:32:00,2026-11-02 19:35:00,2026-11-02 19:34:00,Saturação de oxigênio chegou a 88% (limite 90; mediana anterior 95),limite+desvio
+P03,sinais_vitais,pas_baixa,alta,2026-11-02 21:31:00,2026-11-02 23:06:00,2026-11-02 21:33:00,Pressão sistólica chegou a 86 mmHg (limite 90; mediana anterior 87),limite
+P03,sinais_vitais,pas_baixa,alta,2026-11-03 04:31:00,2026-11-03 04:41:00,2026-11-03 04:33:00,Pressão sistólica chegou a 89 mmHg (limite 90; mediana anterior 100),limite
+P03,sinais_vitais,pas_baixa,alta,2026-11-03 05:14:00,2026-11-03 05:52:00,2026-11-03 05:16:00,Pressão sistólica chegou a 79 mmHg (limite 90; mediana anterior 99),limite
+P03,sinais_vitais,spo2_baixa,media,2026-11-03 07:08:00,2026-11-03 07:21:00,2026-11-03 07:10:00,Saturação de oxigênio chegou a 92% (mediana anterior 96),desvio
+P03,sinais_vitais,fr_alta,media,2026-11-03 09:09:00,2026-11-03 10:08:00,2026-11-03 09:11:00,Frequência respiratória chegou a 28 irpm (mediana anterior 12),desvio
+P03,prescricao,duplicidade_terapeutica,alta,2026-11-03 12:00:00,2026-11-03 12:00:00,2026-11-03 12:00:00,heparina iniciado com enoxaparina em uso (mesma classe: anticoagulante),regra
+P03,sinais_vitais,fr_baixa,media,2026-11-03 15:00:00,2026-11-03 15:03:00,2026-11-03 15:02:00,Frequência respiratória chegou a 17 irpm (mediana anterior 28),desvio
+P03,sinais_vitais,spo2_baixa,media,2026-11-03 15:02:00,2026-11-03 15:41:00,2026-11-03 15:04:00,Saturação de oxigênio chegou a 92% (mediana anterior 97),desvio
+P03,sinais_vitais,fr_alta,alta,2026-11-03 15:32:00,2026-11-03 15:49:00,2026-11-03 15:34:00,Frequência respiratória chegou a 32 irpm (limite 30; mediana anterior 28),limite
+P03,sinais_vitais,fr_baixa,media,2026-11-03 16:13:00,2026-11-03 16:22:00,2026-11-03 16:15:00,Frequência respiratória chegou a 9 irpm (mediana anterior 28),desvio
+P03,sinais_vitais,fr_baixa,media,2026-11-03 16:38:00,2026-11-03 16:42:00,2026-11-03 16:40:00,Frequência respiratória chegou a 20 irpm (mediana anterior 28),desvio
+P03,sinais_vitais,pas_baixa,alta,2026-11-03 16:42:00,2026-11-03 16:44:00,2026-11-03 16:44:00,Pressão sistólica chegou a 87 mmHg (limite 90; mediana anterior 103),limite
+P03,sinais_vitais,fr_baixa,alta,2026-11-03 16:59:00,2026-11-03 17:09:00,2026-11-03 17:01:00,Frequência respiratória chegou a 6 irpm (limite 8; mediana anterior 28),limite+desvio
+P03,sinais_vitais,pas_baixa,alta,2026-11-03 21:34:00,2026-11-04 00:18:00,2026-11-03 21:36:00,Pressão sistólica chegou a 84 mmHg (limite 90; mediana anterior 103),limite
+P03,sinais_vitais,fr_alta,media,2026-11-04 02:55:00,2026-11-04 02:57:00,2026-11-04 02:57:00,Frequência respiratória chegou a 20 irpm (mediana anterior 12),desvio
+P03,sinais_vitais,pas_baixa,alta,2026-11-04 04:53:00,2026-11-04 06:24:00,2026-11-04 04:55:00,Pressão sistólica chegou a 81 mmHg (limite 90; mediana anterior 96),limite
+P03,sinais_vitais,spo2_baixa,alta,2026-11-04 05:04:00,2026-11-04 05:06:00,2026-11-04 05:06:00,Saturação de oxigênio chegou a 88% (limite 90; mediana anterior 97),limite+desvio
+P03,sinais_vitais,spo2_baixa,alta,2026-11-04 06:44:00,2026-11-04 06:52:00,2026-11-04 06:46:00,Saturação de oxigênio chegou a 62% (limite 90; mediana anterior 97),limite+desvio
+P03,sinais_vitais,fc_alta,media,2026-11-04 06:54:00,2026-11-04 06:56:00,2026-11-04 06:56:00,Frequência cardíaca chegou a 125 bpm (mediana anterior 108),desvio
+P03,sinais_vitais,fr_alta,media,2026-11-04 08:27:00,2026-11-04 08:31:00,2026-11-04 08:29:00,Frequência respiratória chegou a 22 irpm (mediana anterior 13),desvio
+P03,sinais_vitais,fr_alta,media,2026-11-04 09:01:00,2026-11-04 09:07:00,2026-11-04 09:03:00,Frequência respiratória chegou a 29 irpm (mediana anterior 14),desvio
+P03,sinais_vitais,sem_sinal,baixa,2026-11-04 11:42:00,2026-11-04 12:11:00,2026-11-04 12:11:00,Frequência cardíaca sem leitura válida por 30 min,cobertura
+P03,sinais_vitais,sem_sinal,baixa,2026-11-04 11:42:00,2026-11-04 12:12:00,2026-11-04 12:11:00,Pressão sistólica sem leitura válida por 31 min,cobertura
+P03,sinais_vitais,sem_sinal,baixa,2026-11-04 11:42:00,2026-11-04 12:12:00,2026-11-04 12:11:00,Saturação de oxigênio sem leitura válida por 31 min,cobertura
+P03,sinais_vitais,sem_sinal,baixa,2026-11-04 11:42:00,2026-11-04 12:11:00,2026-11-04 12:11:00,Frequência respiratória sem leitura válida por 30 min,cobertura
+P03,sinais_vitais,combinacao_incomum,baixa,2026-11-04 14:34:00,2026-11-04 14:41:00,2026-11-04 14:36:00,Combinação incomum de sinais: frequência respiratória 29 irpm e frequência cardíaca 122 bpm,isolation_forest
+P03,sinais_vitais,combinacao_incomum,baixa,2026-11-04 16:33:00,2026-11-04 16:36:00,2026-11-04 16:35:00,Combinação incomum de sinais: frequência cardíaca 122 bpm e saturação de oxigênio 97%,isolation_forest
+P03,sinais_vitais,fc_alta,alta,2026-11-04 17:18:00,2026-11-04 17:29:00,2026-11-04 17:20:00,Frequência cardíaca chegou a 137 bpm (limite 130; mediana anterior 113),limite+desvio
+P03,sinais_vitais,pas_baixa,alta,2026-11-04 18:13:00,2026-11-04 18:21:00,2026-11-04 18:15:00,Pressão sistólica chegou a 86 mmHg (limite 90; mediana anterior 100),limite
+P03,sinais_vitais,fr_alta,alta,2026-11-04 18:52:00,2026-11-04 19:52:00,2026-11-04 18:54:00,Frequência respiratória chegou a 36 irpm (limite 30; mediana anterior 23),limite+desvio
+P04,sinais_vitais,sem_sinal,baixa,2026-11-02 07:15:00,2026-11-02 10:17:00,2026-11-02 07:44:00,Frequência cardíaca sem leitura válida por 183 min,cobertura
+P04,sinais_vitais,sem_sinal,baixa,2026-11-02 07:15:00,2026-11-02 10:25:00,2026-11-02 07:44:00,Pressão sistólica sem leitura válida por 191 min,cobertura
+P04,sinais_vitais,sem_sinal,baixa,2026-11-02 07:15:00,2026-11-02 10:21:00,2026-11-02 07:44:00,Saturação de oxigênio sem leitura válida por 187 min,cobertura
+P04,sinais_vitais,sem_sinal,baixa,2026-11-02 07:15:00,2026-11-02 10:17:00,2026-11-02 07:44:00,Frequência respiratória sem leitura válida por 183 min,cobertura
+P04,sinais_vitais,pas_baixa,alta,2026-11-02 10:39:00,2026-11-02 10:41:00,2026-11-02 10:41:00,Pressão sistólica chegou a 90 mmHg (limite 90; mediana anterior 96),limite
+P04,sinais_vitais,sem_sinal,baixa,2026-11-02 11:45:00,2026-11-02 13:02:00,2026-11-02 12:14:00,Saturação de oxigênio sem leitura válida por 78 min,cobertura
+P04,sinais_vitais,spo2_baixa,media,2026-11-02 20:51:00,2026-11-02 20:55:00,2026-11-02 20:53:00,Saturação de oxigênio chegou a 93% (mediana anterior 98),desvio
+P04,sinais_vitais,spo2_baixa,media,2026-11-02 21:24:00,2026-11-02 21:46:00,2026-11-02 21:26:00,Saturação de oxigênio chegou a 92% (mediana anterior 98),desvio
+P04,sinais_vitais,pas_baixa,alta,2026-11-03 00:08:00,2026-11-03 00:11:00,2026-11-03 00:10:00,Pressão sistólica chegou a 89 mmHg (limite 90; mediana anterior 103),limite
+P04,sinais_vitais,pas_baixa,alta,2026-11-03 00:52:00,2026-11-03 00:59:00,2026-11-03 00:54:00,Pressão sistólica chegou a 88 mmHg (limite 90; mediana anterior 102),limite
+P04,sinais_vitais,spo2_baixa,alta,2026-11-03 03:45:00,2026-11-03 03:54:00,2026-11-03 03:47:00,Saturação de oxigênio chegou a 88% (limite 90; mediana anterior 95),limite
+P04,prescricao,salto_dose,media,2026-11-03 10:00:00,2026-11-03 10:00:00,2026-11-03 10:00:00,furosemida: de 40 para 120 mg/dia (3 vezes),regra
+P04,sinais_vitais,pas_baixa,alta,2026-11-03 13:00:00,2026-11-03 15:01:00,2026-11-03 13:02:00,Pressão sistólica chegou a 80 mmHg (limite 90; mediana anterior 111),limite+desvio
+P04,sinais_vitais,pas_baixa,alta,2026-11-03 15:17:00,2026-11-03 15:20:00,2026-11-03 15:19:00,Pressão sistólica chegou a 90 mmHg (limite 90; mediana anterior 90),limite
+P04,sinais_vitais,pas_baixa,alta,2026-11-03 16:12:00,2026-11-03 16:14:00,2026-11-03 16:14:00,Pressão sistólica chegou a 90 mmHg (limite 90; mediana anterior 90),limite
+P04,sinais_vitais,combinacao_incomum,baixa,2026-11-04 06:19:00,2026-11-04 06:21:00,2026-11-04 06:21:00,Combinação incomum de sinais: frequência respiratória 16 irpm e saturação de oxigênio 92%,isolation_forest
+P05,sinais_vitais,pas_alta,media,2026-11-02 15:32:00,2026-11-02 15:51:00,2026-11-02 15:34:00,Pressão sistólica chegou a 143 mmHg (mediana anterior 105),desvio
+P05,sinais_vitais,fc_alta,media,2026-11-03 03:48:00,2026-11-03 03:50:00,2026-11-03 03:50:00,Frequência cardíaca chegou a 89 bpm (mediana anterior 72),desvio
+P05,sinais_vitais,fc_alta,media,2026-11-03 06:22:00,2026-11-03 06:25:00,2026-11-03 06:24:00,Frequência cardíaca chegou a 92 bpm (mediana anterior 74),desvio
+P05,sinais_vitais,fc_alta,media,2026-11-03 07:56:00,2026-11-03 08:04:00,2026-11-03 07:58:00,Frequência cardíaca chegou a 104 bpm (mediana anterior 78),desvio
+P05,sinais_vitais,sem_sinal,baixa,2026-11-03 10:51:00,2026-11-03 11:49:00,2026-11-03 11:20:00,Frequência cardíaca sem leitura válida por 59 min,cobertura
+P05,sinais_vitais,sem_sinal,baixa,2026-11-03 10:51:00,2026-11-03 11:49:00,2026-11-03 11:20:00,Saturação de oxigênio sem leitura válida por 59 min,cobertura
+P05,sinais_vitais,sem_sinal,baixa,2026-11-03 10:51:00,2026-11-03 11:49:00,2026-11-03 11:20:00,Frequência respiratória sem leitura válida por 59 min,cobertura
+P05,sinais_vitais,sem_sinal,baixa,2026-11-03 10:52:00,2026-11-03 11:50:00,2026-11-03 11:21:00,Pressão sistólica sem leitura válida por 59 min,cobertura
+P05,sinais_vitais,pas_baixa,alta,2026-11-03 19:14:00,2026-11-03 19:41:00,2026-11-03 19:16:00,Pressão sistólica chegou a 85 mmHg (limite 90; mediana anterior 126),limite
+P05,sinais_vitais,pas_baixa,alta,2026-11-03 21:28:00,2026-11-03 21:33:00,2026-11-03 21:30:00,Pressão sistólica chegou a 87 mmHg (limite 90; mediana anterior 118),limite
+P05,sinais_vitais,pas_baixa,alta,2026-11-03 22:44:00,2026-11-03 23:07:00,2026-11-03 22:46:00,Pressão sistólica chegou a 84 mmHg (limite 90; mediana anterior 116),limite
+P05,sinais_vitais,pas_baixa,alta,2026-11-04 01:36:00,2026-11-04 02:12:00,2026-11-04 01:38:00,Pressão sistólica chegou a 83 mmHg (limite 90; mediana anterior 117),limite
+P05,sinais_vitais,spo2_baixa,media,2026-11-04 08:19:00,2026-11-04 08:21:00,2026-11-04 08:21:00,Saturação de oxigênio chegou a 96% (mediana anterior 100),desvio
+P05,sinais_vitais,sem_sinal,baixa,2026-11-04 08:22:00,2026-11-04 10:03:00,2026-11-04 08:51:00,Saturação de oxigênio sem leitura válida por 102 min,cobertura
+P05,sinais_vitais,pas_baixa,alta,2026-11-04 09:53:00,2026-11-04 10:00:00,2026-11-04 09:55:00,Pressão sistólica chegou a 89 mmHg (limite 90; mediana anterior 128),limite
+P06,sinais_vitais,fr_alta,media,2026-11-02 04:41:00,2026-11-02 04:55:00,2026-11-02 04:43:00,Frequência respiratória chegou a 20 irpm (mediana anterior 10),desvio
+P06,sinais_vitais,pas_baixa,alta,2026-11-02 07:03:00,2026-11-02 07:05:00,2026-11-02 07:05:00,Pressão sistólica chegou a 89 mmHg (limite 90; mediana anterior 109),limite
+P06,sinais_vitais,pas_baixa,alta,2026-11-02 08:15:00,2026-11-02 08:18:00,2026-11-02 08:17:00,Pressão sistólica chegou a 90 mmHg (limite 90; mediana anterior 107),limite
+P06,sinais_vitais,fr_alta,media,2026-11-02 08:52:00,2026-11-02 09:11:00,2026-11-02 08:54:00,Frequência respiratória chegou a 21 irpm (mediana anterior 11),desvio
+P06,sinais_vitais,pas_baixa,alta,2026-11-02 09:30:00,2026-11-02 09:32:00,2026-11-02 09:32:00,Pressão sistólica chegou a 88 mmHg (limite 90; mediana anterior 104),limite
+P06,sinais_vitais,fc_baixa,media,2026-11-02 10:03:00,2026-11-02 10:12:00,2026-11-02 10:05:00,Frequência cardíaca chegou a 63 bpm (mediana anterior 83),desvio
+P06,sinais_vitais,fc_baixa,media,2026-11-02 10:29:00,2026-11-02 10:31:00,2026-11-02 10:31:00,Frequência cardíaca chegou a 65 bpm (mediana anterior 82),desvio
+P06,sinais_vitais,spo2_baixa,media,2026-11-02 10:39:00,2026-11-02 10:44:00,2026-11-02 10:41:00,Saturação de oxigênio chegou a 96% (mediana anterior 100),desvio
+P06,sinais_vitais,pas_baixa,alta,2026-11-02 11:29:00,2026-11-02 11:35:00,2026-11-02 11:31:00,Pressão sistólica chegou a 80 mmHg (limite 90; mediana anterior 106),limite
+P06,sinais_vitais,pas_baixa,alta,2026-11-02 12:46:00,2026-11-02 12:51:00,2026-11-02 12:48:00,Pressão sistólica chegou a 85 mmHg (limite 90; mediana anterior 104),limite
+P06,movimentacao,imobilidade_prolongada,media,2026-11-02 13:02:00,2026-11-02 18:02:00,2026-11-02 15:02:00,Sem movimento nem mudança de posição por 300 min durante o dia,regra
+P06,prescricao,dose_acima_limite,alta,2026-11-02 16:00:00,2026-11-02 16:00:00,2026-11-02 16:00:00,"losartana: 500 mg/dia, acima do limite de 100",regra
+P06,sinais_vitais,pas_baixa,alta,2026-11-02 21:16:00,2026-11-02 21:20:00,2026-11-02 21:18:00,Pressão sistólica chegou a 89 mmHg (limite 90; mediana anterior 117),limite+desvio
+P06,sinais_vitais,spo2_baixa,alta,2026-11-02 21:17:00,2026-11-02 21:49:00,2026-11-02 21:19:00,Saturação de oxigênio chegou a 84% (limite 90; mediana anterior 95),limite+desvio
+P06,sinais_vitais,pas_baixa,alta,2026-11-03 01:36:00,2026-11-03 01:47:00,2026-11-03 01:38:00,Pressão sistólica chegou a 87 mmHg (limite 90; mediana anterior 104),limite
+P06,sinais_vitais,pas_baixa,alta,2026-11-03 04:38:00,2026-11-03 05:10:00,2026-11-03 04:40:00,Pressão sistólica chegou a 85 mmHg (limite 90; mediana anterior 96),limite
+P06,sinais_vitais,pas_baixa,alta,2026-11-03 05:28:00,2026-11-03 05:33:00,2026-11-03 05:30:00,Pressão sistólica chegou a 89 mmHg (limite 90; mediana anterior 96),limite
+P06,sinais_vitais,spo2_baixa,alta,2026-11-03 05:45:00,2026-11-03 05:49:00,2026-11-03 05:47:00,Saturação de oxigênio chegou a 89% (limite 90; mediana anterior 96),limite
+P06,sinais_vitais,pas_baixa,alta,2026-11-03 07:30:00,2026-11-03 07:32:00,2026-11-03 07:32:00,Pressão sistólica chegou a 89 mmHg (limite 90; mediana anterior 96),limite
+P06,sinais_vitais,spo2_baixa,alta,2026-11-03 13:00:00,2026-11-03 13:04:00,2026-11-03 13:02:00,Saturação de oxigênio chegou a 87% (limite 90; mediana anterior 94),limite+desvio
+P06,sinais_vitais,sem_sinal,baixa,2026-11-03 13:09:00,2026-11-03 13:46:00,2026-11-03 13:38:00,Frequência respiratória sem leitura válida por 38 min,cobertura
+P06,sinais_vitais,spo2_baixa,alta,2026-11-03 14:03:00,2026-11-03 15:53:00,2026-11-03 14:05:00,Saturação de oxigênio chegou a 75% (limite 90; mediana anterior 93),limite+desvio
+P06,sinais_vitais,fc_alta,media,2026-11-03 14:17:00,2026-11-03 14:26:00,2026-11-03 14:19:00,Frequência cardíaca chegou a 121 bpm (mediana anterior 100),desvio
+P06,sinais_vitais,fc_alta,media,2026-11-03 14:58:00,2026-11-03 15:07:00,2026-11-03 15:00:00,Frequência cardíaca chegou a 122 bpm (mediana anterior 101),desvio
+P06,sinais_vitais,pas_baixa,alta,2026-11-03 15:54:00,2026-11-03 16:18:00,2026-11-03 15:56:00,Pressão sistólica chegou a 84 mmHg (limite 90; mediana anterior 114),limite
+P07,sinais_vitais,sem_sinal,baixa,2026-11-02 13:17:00,2026-11-02 14:38:00,2026-11-02 13:46:00,Pressão sistólica sem leitura válida por 82 min,cobertura
+P07,sinais_vitais,spo2_baixa,alta,2026-11-02 13:25:00,2026-11-02 13:27:00,2026-11-02 13:27:00,Saturação de oxigênio chegou a 74% (limite 90),limite
+P07,sinais_vitais,spo2_baixa,alta,2026-11-02 15:28:00,2026-11-02 15:52:00,2026-11-02 15:30:00,Saturação de oxigênio chegou a 64% (limite 90; mediana anterior 97),limite+desvio
+P07,movimentacao,saida_leito_noturna,alta,2026-11-03 02:17:00,2026-11-03 02:37:00,2026-11-03 02:27:00,Fora do leito por 20 min à noite,regra
+P07,sinais_vitais,sem_sinal,baixa,2026-11-03 03:11:00,2026-11-03 03:54:00,2026-11-03 03:40:00,Saturação de oxigênio sem leitura válida por 44 min,cobertura
+P07,sinais_vitais,spo2_baixa,alta,2026-11-03 03:59:00,2026-11-03 04:16:00,2026-11-03 04:01:00,Saturação de oxigênio chegou a 74% (limite 90; mediana anterior 98),limite+desvio
+P07,sinais_vitais,spo2_baixa,alta,2026-11-03 05:27:00,2026-11-03 05:45:00,2026-11-03 05:29:00,Saturação de oxigênio chegou a 84% (limite 90; mediana anterior 98),limite+desvio
+P07,sinais_vitais,pas_alta,media,2026-11-03 06:00:00,2026-11-03 06:30:00,2026-11-03 06:02:00,Pressão sistólica chegou a 162 mmHg (mediana anterior 116),desvio
+P07,sinais_vitais,spo2_baixa,alta,2026-11-03 06:06:00,2026-11-03 06:21:00,2026-11-03 06:08:00,Saturação de oxigênio chegou a 76% (limite 90; mediana anterior 97),limite+desvio
+P07,sinais_vitais,spo2_baixa,alta,2026-11-03 12:36:00,2026-11-03 12:45:00,2026-11-03 12:38:00,Saturação de oxigênio chegou a 83% (limite 90; mediana anterior 99),limite+desvio
+P07,sinais_vitais,spo2_baixa,alta,2026-11-03 15:16:00,2026-11-03 15:18:00,2026-11-03 15:18:00,Saturação de oxigênio chegou a 87% (limite 90; mediana anterior 99),limite+desvio
+P07,sinais_vitais,fr_alta,alta,2026-11-03 18:47:00,2026-11-03 18:51:00,2026-11-03 18:49:00,Frequência respiratória chegou a 31 irpm (limite 30; mediana anterior 26),limite
+P07,sinais_vitais,sem_sinal,baixa,2026-11-03 19:04:00,2026-11-03 19:44:00,2026-11-03 19:33:00,Saturação de oxigênio sem leitura válida por 41 min,cobertura
+P07,sinais_vitais,sem_sinal,baixa,2026-11-03 20:28:00,2026-11-03 20:58:00,2026-11-03 20:57:00,Saturação de oxigênio sem leitura válida por 31 min,cobertura
+P07,sinais_vitais,sem_sinal,baixa,2026-11-03 22:11:00,2026-11-03 22:40:00,2026-11-03 22:40:00,Saturação de oxigênio sem leitura válida por 30 min,cobertura
+P07,sinais_vitais,spo2_baixa,media,2026-11-03 23:22:00,2026-11-03 23:26:00,2026-11-03 23:24:00,Saturação de oxigênio chegou a 92% (mediana anterior 98),desvio

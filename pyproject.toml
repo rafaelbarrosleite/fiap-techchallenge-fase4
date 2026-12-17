@@ -31,6 +31,7 @@ check-env = "monitoramento.app.check_env:main"
 prepare-data = "monitoramento.data.prepare:main"
 analyze-video = "monitoramento.video.analyze:main"
 analyze-audio = "monitoramento.audio.analyze:main"
+detect-anomalies = "monitoramento.anomaly.detect:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/monitoramento"]

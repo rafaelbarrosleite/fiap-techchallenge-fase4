@@ -1,0 +1,93 @@
+{
+  "sinais_vitais": {
+    "injecoes_por_cenario": 105,
+    "recall": {
+      "fc_alta": {
+        "só limites": 0.286,
+        "só desvio do paciente": 0.8,
+        "só Isolation Forest": 0.314,
+        "todos": 0.81
+      },
+      "fc_baixa": {
+        "só limites": 0.276,
+        "só desvio do paciente": 0.79,
+        "só Isolation Forest": 0.219,
+        "todos": 0.933
+      },
+      "pas_baixa": {
+        "só limites": 0.657,
+        "só desvio do paciente": 0.638,
+        "só Isolation Forest": 0.086,
+        "todos": 0.867
+      },
+      "spo2_baixa": {
+        "só limites": 0.781,
+        "só desvio do paciente": 0.771,
+        "só Isolation Forest": 0.381,
+        "todos": 0.971
+      },
+      "fr_alta": {
+        "só limites": 0.733,
+        "só desvio do paciente": 0.648,
+        "só Isolation Forest": 0.267,
+        "todos": 0.876
+      },
+      "piora_discreta": {
+        "só limites": 0.61,
+        "só desvio do paciente": 0.267,
+        "só Isolation Forest": 0.524,
+        "todos": 0.743
+      }
+    },
+    "atraso_mediano_min": {
+      "fc_alta": 9.0,
+      "fc_baixa": 9.5,
+      "pas_baixa": 11.0,
+      "spo2_baixa": 10.0,
+      "fr_alta": 10.0,
+      "piora_discreta": 12.5
+    },
+    "eventos_por_paciente_dia": {
+      "só Isolation Forest": 2.1,
+      "só desvio do paciente": 4.2,
+      "só limites": 5.9,
+      "todos": 9.0
+    }
+  },
+  "prescricoes": {
+    "internacoes": 700,
+    "total": {
+      "anomalias": 400,
+      "encontradas": 400,
+      "alarmes_falsos": 0,
+      "precisao": 1.0,
+      "recall": 1.0
+    },
+    "recall_por_tipo": {
+      "salto_dose": 1.0,
+      "dose_acima_limite": 1.0,
+      "suspensao_abrupta": 1.0,
+      "duplicidade_terapeutica": 1.0
+    }
+  },
+  "movimentacao": {
+    "internacoes": 700,
+    "total": {
+      "anomalias": 557,
+      "encontradas": 557,
+      "alarmes_falsos": 0,
+      "precisao": 1.0,
+      "recall": 1.0
+    },
+    "recall_por_tipo": {
+      "imobilidade_prolongada": 1.0,
+      "agitacao_noturna": 1.0,
+      "saida_leito_noturna": 1.0
+    },
+    "atraso_mediano_min": {
+      "imobilidade_prolongada": 120.0,
+      "agitacao_noturna": 30.0,
+      "saida_leito_noturna": 10.0
+    }
+  }
+}
