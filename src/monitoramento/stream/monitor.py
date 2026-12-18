@@ -104,6 +104,9 @@ def main(argv: list[str] | None = None) -> int:
             for a in m.alertas:
                 if a.estado != "reconhecido" and inst.momento - a.momento >= timedelta(minutes=args.responder_em):
                     m.reconhecer(a.id, inst.momento, "Equipe (simulada)")
+                    if a.momento >= de:
+                        print(f"[{inst.momento:%d/%m %H:%M}] ATENDIDO {a.id} {a.paciente_id}: resposta em "
+                              f"{pontos(a.historico[-1]['resposta_min'])} min, por Equipe (simulada)", flush=True)
 
     completo = not (args.pacientes or args.de or args.ate)
     print(f"\n{len(eventos)} eventos, {len(m.alertas)} alertas "

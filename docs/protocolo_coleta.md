@@ -84,7 +84,7 @@ Dois textos de consulta encenada (médico e paciente), cada um lido de dois jeit
 Os textos estão em [`configs/gravacoes.yaml`](../configs/gravacoes.yaml) (`textos`). Leia os dois papéis ou grave com outra pessoa como médico. Cada gravação dura de 40 a 70 s. Mantenha a mesma distância do microfone e o mesmo aparelho nas quatro: o volume da voz é uma das medidas. Leia o texto como está, sem dizer "Médico" e "Paciente".
 
 ```bash
-uv run analyze-audio data/raw/audio/consulta_*.wav
+uv run analyze-audio data/raw/audio/consulta_*
 ```
 
 ## 6. Limitações

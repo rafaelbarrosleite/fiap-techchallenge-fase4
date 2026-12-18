@@ -1,0 +1,654 @@
+{
+  "audio": {
+    "gravacoes": [
+      {
+        "gravacao": "consulta_a_normal",
+        "palavras": 78,
+        "erros": 2,
+        "wer": 0.026,
+        "trocas": [
+          [
+            "",
+            "bia"
+          ],
+          [
+            "duas",
+            "2"
+          ]
+        ],
+        "voz": {
+          "duracao_s": 35.9,
+          "taxa_fala": 138.92,
+          "taxa_articulacao": 178.2,
+          "palavras_por_grupo": 7.18,
+          "pausas_por_min": 17.58,
+          "pausa_media_s": 0.75,
+          "proporcao_pausas": 0.22,
+          "respiracoes_por_min": 1.76,
+          "nivel_db": -14.67,
+          "tom_mediano_hz": 104.38,
+          "variacao_tom_st": 6.5
+        },
+        "negativo": 0.13,
+        "voz_esperada": [],
+        "voz_obtida": [],
+        "termos_esperada": [],
+        "termos_obtida": []
+      },
+      {
+        "gravacao": "consulta_a_cansaco",
+        "palavras": 78,
+        "erros": 4,
+        "wer": 0.051,
+        "trocas": [
+          [
+            "o",
+            ""
+          ],
+          [
+            "duas",
+            "2"
+          ],
+          [
+            "para",
+            "pra"
+          ],
+          [
+            "para",
+            "pra"
+          ]
+        ],
+        "voz": {
+          "duracao_s": 41.0,
+          "taxa_fala": 115.04,
+          "taxa_articulacao": 174.14,
+          "palavras_por_grupo": 3.85,
+          "pausas_por_min": 28.39,
+          "pausa_media_s": 0.72,
+          "proporcao_pausas": 0.34,
+          "respiracoes_por_min": 4.48,
+          "nivel_db": -15.66,
+          "tom_mediano_hz": 105.59,
+          "variacao_tom_st": 6.9
+        },
+        "negativo": 0.12,
+        "voz_esperada": [
+          "fadiga_vocal"
+        ],
+        "voz_obtida": [
+          "fadiga_vocal"
+        ],
+        "termos_esperada": [],
+        "termos_obtida": []
+      },
+      {
+        "gravacao": "consulta_b_normal",
+        "palavras": 92,
+        "erros": 4,
+        "wer": 0.043,
+        "trocas": [
+          [
+            "senti",
+            "sentiu"
+          ],
+          [
+            "duas",
+            "2"
+          ],
+          [
+            "",
+            "depois"
+          ],
+          [
+            "desde",
+            "de"
+          ]
+        ],
+        "voz": {
+          "duracao_s": 37.1,
+          "taxa_fala": 150.49,
+          "taxa_articulacao": 201.08,
+          "palavras_por_grupo": 6.2,
+          "pausas_por_min": 22.65,
+          "pausa_media_s": 0.67,
+          "proporcao_pausas": 0.25,
+          "respiracoes_por_min": 3.24,
+          "nivel_db": -14.63,
+          "tom_mediano_hz": 109.32,
+          "variacao_tom_st": 7.53
+        },
+        "negativo": 0.79,
+        "voz_esperada": [],
+        "voz_obtida": [],
+        "termos_esperada": [
+          "cansaco",
+          "dor_no_peito",
+          "falta_de_ar",
+          "inchaco",
+          "tontura"
+        ],
+        "termos_obtida": [
+          "cansaco",
+          "dor_no_peito",
+          "falta_de_ar",
+          "inchaco",
+          "tontura"
+        ]
+      },
+      {
+        "gravacao": "consulta_b_dispneia",
+        "palavras": 92,
+        "erros": 5,
+        "wer": 0.054,
+        "trocas": [
+          [
+            "senti",
+            "sim"
+          ],
+          [
+            "sim",
+            "senti"
+          ],
+          [
+            "duas",
+            "2"
+          ],
+          [
+            "e",
+            ""
+          ],
+          [
+            "as",
+            "minhas"
+          ]
+        ],
+        "voz": {
+          "duracao_s": 56.2,
+          "taxa_fala": 98.82,
+          "taxa_articulacao": 170.73,
+          "palavras_por_grupo": 3.25,
+          "pausas_por_min": 29.32,
+          "pausa_media_s": 0.86,
+          "proporcao_pausas": 0.42,
+          "respiracoes_por_min": 18.46,
+          "nivel_db": -14.46,
+          "tom_mediano_hz": 113.83,
+          "variacao_tom_st": 5.71
+        },
+        "negativo": 0.75,
+        "voz_esperada": [
+          "dificuldade_respiratoria"
+        ],
+        "voz_obtida": [
+          "dificuldade_respiratoria",
+          "fadiga_vocal"
+        ],
+        "termos_esperada": [
+          "cansaco",
+          "dor_no_peito",
+          "falta_de_ar",
+          "inchaco",
+          "tontura"
+        ],
+        "termos_obtida": [
+          "cansaco",
+          "dor_no_peito",
+          "falta_de_ar",
+          "inchaco",
+          "tontura"
+        ]
+      }
+    ],
+    "faltam": [],
+    "wer": 0.044,
+    "voz": {
+      "itens": 4,
+      "esperados": 2,
+      "encontrados": 2,
+      "indevidos": 1,
+      "precisao": 0.667,
+      "recall": 1.0
+    },
+    "termos": {
+      "itens": 4,
+      "esperados": 10,
+      "encontrados": 10,
+      "indevidos": 0,
+      "precisao": 1.0,
+      "recall": 1.0
+    }
+  },
+  "frases": {
+    "ajuste": {
+      "itens": 60,
+      "esperados": 35,
+      "encontrados": 35,
+      "indevidos": 0,
+      "precisao": 1.0,
+      "recall": 1.0,
+      "grupos": {
+        "queixa direta": {
+          "frases": 15,
+          "certas": 15
+        },
+        "outro jeito de dizer": {
+          "frases": 13,
+          "certas": 13
+        },
+        "negação ou melhora": {
+          "frases": 11,
+          "certas": 11
+        },
+        "pergunta e resposta": {
+          "frases": 7,
+          "certas": 7
+        },
+        "hipótese, outra pessoa ou neutra": {
+          "frases": 14,
+          "certas": 14
+        }
+      },
+      "erros": []
+    },
+    "teste": {
+      "itens": 56,
+      "esperados": 32,
+      "encontrados": 16,
+      "indevidos": 7,
+      "precisao": 0.696,
+      "recall": 0.5,
+      "grupos": {
+        "queixa direta": {
+          "frases": 13,
+          "certas": 11
+        },
+        "outro jeito de dizer": {
+          "frases": 15,
+          "certas": 3
+        },
+        "negação ou melhora": {
+          "frases": 9,
+          "certas": 6
+        },
+        "pergunta e resposta": {
+          "frases": 6,
+          "certas": 4
+        },
+        "hipótese, outra pessoa ou neutra": {
+          "frases": 13,
+          "certas": 9
+        }
+      },
+      "erros": [
+        {
+          "texto": "Meu coração disparou no meio da consulta.",
+          "perdidos": [
+            "palpitacao"
+          ],
+          "indevidos": []
+        },
+        {
+          "texto": "Não é tontura, é falta de ar.",
+          "perdidos": [
+            "falta_de_ar"
+          ],
+          "indevidos": []
+        },
+        {
+          "texto": "Me falta o ar quando subo a ladeira.",
+          "perdidos": [
+            "falta_de_ar"
+          ],
+          "indevidos": []
+        },
+        {
+          "texto": "Preciso parar para recuperar o fôlego.",
+          "perdidos": [
+            "falta_de_ar"
+          ],
+          "indevidos": []
+        },
+        {
+          "texto": "Está difícil puxar o ar.",
+          "perdidos": [
+            "falta_de_ar"
+          ],
+          "indevidos": []
+        },
+        {
+          "texto": "Tenho umas pontadas no peito.",
+          "perdidos": [
+            "dor_no_peito"
+          ],
+          "indevidos": []
+        },
+        {
+          "texto": "Sinto o peito apertado.",
+          "perdidos": [
+            "dor_no_peito"
+          ],
+          "indevidos": []
+        },
+        {
+          "texto": "Fiquei com a vista escura e a cabeça girando.",
+          "perdidos": [
+            "tontura"
+          ],
+          "indevidos": []
+        },
+        {
+          "texto": "O coração fica pulando dentro do peito.",
+          "perdidos": [
+            "palpitacao"
+          ],
+          "indevidos": []
+        },
+        {
+          "texto": "Não tenho energia nem para sentar.",
+          "perdidos": [
+            "cansaco"
+          ],
+          "indevidos": []
+        },
+        {
+          "texto": "Fico acabado depois de andar dez metros.",
+          "perdidos": [
+            "cansaco"
+          ],
+          "indevidos": []
+        },
+        {
+          "texto": "Tem sangue na urina desde cedo.",
+          "perdidos": [
+            "sangramento"
+          ],
+          "indevidos": []
+        },
+        {
+          "texto": "Ele não reconhece mais a filha.",
+          "perdidos": [
+            "confusao"
+          ],
+          "indevidos": []
+        },
+        {
+          "texto": "Estou ardendo de quente e tremendo de frio.",
+          "perdidos": [
+            "febre"
+          ],
+          "indevidos": []
+        },
+        {
+          "texto": "O inchaço já melhorou bastante e sumiu.",
+          "perdidos": [],
+          "indevidos": [
+            "inchaco"
+          ]
+        },
+        {
+          "texto": "Deixei de ter falta de ar depois da inalação.",
+          "perdidos": [],
+          "indevidos": [
+            "falta_de_ar"
+          ]
+        },
+        {
+          "texto": "Palpitação eu nunca senti.",
+          "perdidos": [],
+          "indevidos": [
+            "palpitacao"
+          ]
+        },
+        {
+          "texto": "Tem sentido falta de ar? Às vezes, à noite.",
+          "perdidos": [
+            "falta_de_ar"
+          ],
+          "indevidos": []
+        },
+        {
+          "texto": "Ficou cansado no exercício? Bastante.",
+          "perdidos": [
+            "cansaco"
+          ],
+          "indevidos": []
+        },
+        {
+          "texto": "A bula fala em risco de desmaio.",
+          "perdidos": [],
+          "indevidos": [
+            "desmaio"
+          ]
+        },
+        {
+          "texto": "Vamos observar se aparece inchaço.",
+          "perdidos": [],
+          "indevidos": [
+            "inchaco"
+          ]
+        },
+        {
+          "texto": "Uma amiga minha teve dor no peito no mês passado.",
+          "perdidos": [],
+          "indevidos": [
+            "dor_no_peito"
+          ]
+        },
+        {
+          "texto": "Tenho receio de desmaiar na rua.",
+          "perdidos": [],
+          "indevidos": [
+            "desmaio"
+          ]
+        }
+      ]
+    }
+  },
+  "video": {
+    "videos": [
+      {
+        "video": "marcha_correta",
+        "esperado": [],
+        "obtido": [],
+        "certo": true,
+        "quadros_com_pose": 0.88
+      }
+    ],
+    "faltam": [
+      "sentar_levantar_correto",
+      "sentar_levantar_amplitude",
+      "sentar_levantar_tronco",
+      "elevacao_bracos_correto",
+      "elevacao_bracos_assimetria",
+      "elevacao_bracos_compensacao",
+      "marcha_obstaculo",
+      "marcha_queda_simulada",
+      "marcha_saida_area"
+    ],
+    "certos": 1,
+    "itens": 1,
+    "esperados": 0,
+    "encontrados": 0,
+    "indevidos": 0,
+    "precisao": null,
+    "recall": null
+  },
+  "anomalias": {
+    "sinais_vitais": {
+      "injecoes_por_cenario": 105,
+      "recall": {
+        "fc_alta": {
+          "só limites": 0.286,
+          "só desvio do paciente": 0.8,
+          "só Isolation Forest": 0.314,
+          "todos": 0.81
+        },
+        "fc_baixa": {
+          "só limites": 0.276,
+          "só desvio do paciente": 0.79,
+          "só Isolation Forest": 0.219,
+          "todos": 0.933
+        },
+        "pas_baixa": {
+          "só limites": 0.657,
+          "só desvio do paciente": 0.638,
+          "só Isolation Forest": 0.086,
+          "todos": 0.867
+        },
+        "spo2_baixa": {
+          "só limites": 0.781,
+          "só desvio do paciente": 0.771,
+          "só Isolation Forest": 0.381,
+          "todos": 0.971
+        },
+        "fr_alta": {
+          "só limites": 0.733,
+          "só desvio do paciente": 0.648,
+          "só Isolation Forest": 0.267,
+          "todos": 0.876
+        },
+        "piora_discreta": {
+          "só limites": 0.61,
+          "só desvio do paciente": 0.267,
+          "só Isolation Forest": 0.524,
+          "todos": 0.743
+        }
+      },
+      "atraso_mediano_min": {
+        "fc_alta": 9.0,
+        "fc_baixa": 9.5,
+        "pas_baixa": 11.0,
+        "spo2_baixa": 10.0,
+        "fr_alta": 10.0,
+        "piora_discreta": 12.5
+      },
+      "eventos_por_paciente_dia": {
+        "só Isolation Forest": 2.1,
+        "só desvio do paciente": 4.2,
+        "só limites": 5.9,
+        "todos": 9.0
+      }
+    },
+    "prescricoes": {
+      "internacoes": 700,
+      "total": {
+        "anomalias": 400,
+        "encontradas": 400,
+        "alarmes_falsos": 0,
+        "precisao": 1.0,
+        "recall": 1.0
+      },
+      "recall_por_tipo": {
+        "salto_dose": 1.0,
+        "dose_acima_limite": 1.0,
+        "suspensao_abrupta": 1.0,
+        "duplicidade_terapeutica": 1.0
+      }
+    },
+    "movimentacao": {
+      "internacoes": 700,
+      "total": {
+        "anomalias": 557,
+        "encontradas": 557,
+        "alarmes_falsos": 0,
+        "precisao": 1.0,
+        "recall": 1.0
+      },
+      "recall_por_tipo": {
+        "imobilidade_prolongada": 1.0,
+        "agitacao_noturna": 1.0,
+        "saida_leito_noturna": 1.0
+      },
+      "atraso_mediano_min": {
+        "imobilidade_prolongada": 120.0,
+        "agitacao_noturna": 30.0,
+        "saida_leito_noturna": 10.0
+      }
+    }
+  },
+  "fusao": {
+    "casos": [
+      {
+        "caso": "Falta de ar na voz e na fala + saturação em queda",
+        "esperado": "critica",
+        "repeticoes": 105,
+        "certos": 100,
+        "taxa": 0.952,
+        "criticos": 100,
+        "minutos_ate_alerta": 16.0
+      },
+      {
+        "caso": "Queixa de falta de ar com voz normal + saturação em queda",
+        "esperado": "critica",
+        "repeticoes": 105,
+        "certos": 100,
+        "taxa": 0.952,
+        "criticos": 100,
+        "minutos_ate_alerta": 16.0
+      },
+      {
+        "caso": "Queixa de dor no peito + frequência cardíaca alta",
+        "esperado": "critica",
+        "repeticoes": 105,
+        "certos": 84,
+        "taxa": 0.8,
+        "criticos": 84,
+        "minutos_ate_alerta": 16.0
+      },
+      {
+        "caso": "Dose acima do limite + pressão em queda",
+        "esperado": "critica",
+        "repeticoes": 105,
+        "certos": 92,
+        "taxa": 0.876,
+        "criticos": 92,
+        "minutos_ate_alerta": 10.0
+      },
+      {
+        "caso": "Saída do leito à noite + pressão em queda",
+        "esperado": "critica",
+        "repeticoes": 20,
+        "certos": 19,
+        "taxa": 0.95,
+        "criticos": 19,
+        "minutos_ate_alerta": 20.0
+      },
+      {
+        "caso": "Controle: saturação em queda, consulta sem queixas",
+        "esperado": "alta",
+        "repeticoes": 105,
+        "certos": 81,
+        "taxa": 0.771,
+        "criticos": 0,
+        "minutos_ate_alerta": 11.0
+      },
+      {
+        "caso": "Controle: consulta com queixas, sinais estáveis",
+        "esperado": "alta",
+        "repeticoes": 105,
+        "certos": 105,
+        "taxa": 1.0,
+        "criticos": 0,
+        "minutos_ate_alerta": null
+      },
+      {
+        "caso": "Controle: dose acima do limite, sinais estáveis",
+        "esperado": "alta",
+        "repeticoes": 105,
+        "certos": 105,
+        "taxa": 1.0,
+        "criticos": 0,
+        "minutos_ate_alerta": null
+      },
+      {
+        "caso": "Controle: consulta sem queixas, sinais estáveis",
+        "esperado": null,
+        "repeticoes": 105,
+        "certos": 105,
+        "taxa": 1.0,
+        "criticos": 0,
+        "minutos_ate_alerta": null
+      }
+    ]
+  }
+}

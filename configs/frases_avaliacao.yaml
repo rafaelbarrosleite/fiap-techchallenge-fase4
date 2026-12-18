@@ -1,0 +1,123 @@
+# Frases para avaliar os termos críticos (M7). `termos` é o que a pessoa afirma sentir agora ou ter sentido.
+#
+# ajuste: escritas antes de rodar a primeira versão do detector sobre elas; os erros serviram para melhorá-lo.
+# teste:  escritas antes dessa melhoria e só medidas depois dela. O detector não foi mexido com este resultado.
+ajuste:
+  - {grupo: "queixa direta", texto: "Acordei com falta de ar de madrugada.", termos: [falta_de_ar]}
+  - {grupo: "queixa direta", texto: "Senti uma dor no peito quando subi a escada.", termos: [dor_no_peito]}
+  - {grupo: "queixa direta", texto: "Ontem eu desmaiei no banheiro.", termos: [desmaio]}
+  - {grupo: "queixa direta", texto: "Tive febre a noite toda.", termos: [febre]}
+  - {grupo: "queixa direta", texto: "Estou com muita tontura quando levanto.", termos: [tontura]}
+  - {grupo: "queixa direta", texto: "Meus pés estão inchados desde domingo.", termos: [inchaco]}
+  - {grupo: "queixa direta", texto: "O curativo está sangrando de novo.", termos: [sangramento]}
+  - {grupo: "queixa direta", texto: "Sinto o coração acelerado sem fazer nada.", termos: [palpitacao]}
+  - {grupo: "queixa direta", texto: "Meu pai ficou confuso e não sabia onde estava.", termos: [confusao]}
+  - {grupo: "queixa direta", texto: "Ando muito cansada, até para tomar banho.", termos: [cansaco]}
+  - {grupo: "queixa direta", texto: "Tive calafrios e tontura depois do remédio.", termos: [febre, tontura]}
+  - {grupo: "queixa direta", texto: "Fico sem fôlego quando converso por muito tempo.", termos: [falta_de_ar]}
+  - {grupo: "queixa direta", texto: "É um aperto no peito que vai para o braço.", termos: [dor_no_peito]}
+  - {grupo: "queixa direta", texto: "Não é só cansaço, é falta de ar mesmo.", termos: [cansaco, falta_de_ar]}
+  - {grupo: "queixa direta", texto: "Melhorei da febre, mas continuo com palpitações.", termos: [palpitacao]}
+  - {grupo: "outro jeito de dizer", texto: "Parece que o ar não entra direito.", termos: [falta_de_ar]}
+  - {grupo: "outro jeito de dizer", texto: "Fico ofegante só de ir até a porta.", termos: [falta_de_ar]}
+  - {grupo: "outro jeito de dizer", texto: "Estou respirando com dificuldade desde cedo.", termos: [falta_de_ar]}
+  - {grupo: "outro jeito de dizer", texto: "Meu peito dói quando eu respiro fundo.", termos: [dor_no_peito]}
+  - {grupo: "outro jeito de dizer", texto: "Sinto um peso no peito.", termos: [dor_no_peito]}
+  - {grupo: "outro jeito de dizer", texto: "Apaguei por alguns segundos e caí.", termos: [desmaio]}
+  - {grupo: "outro jeito de dizer", texto: "O quarto começou a rodar.", termos: [tontura]}
+  - {grupo: "outro jeito de dizer", texto: "Minhas pernas incharam muito esta semana.", termos: [inchaco]}
+  - {grupo: "outro jeito de dizer", texto: "Meu coração bate forte e rápido à noite.", termos: [palpitacao]}
+  - {grupo: "outro jeito de dizer", texto: "Estou esgotado, não tenho força para nada.", termos: [cansaco]}
+  - {grupo: "outro jeito de dizer", texto: "Saiu sangue quando tossi.", termos: [sangramento]}
+  - {grupo: "outro jeito de dizer", texto: "Ela está falando coisas sem sentido e trocando os nomes.", termos: [confusao]}
+  - {grupo: "outro jeito de dizer", texto: "Minha temperatura chegou a trinta e nove.", termos: [febre]}
+  - {grupo: "negação ou melhora", texto: "Não tenho dor no peito.", termos: []}
+  - {grupo: "negação ou melhora", texto: "Nunca desmaiei.", termos: []}
+  - {grupo: "negação ou melhora", texto: "Estou sem febre há dois dias.", termos: []}
+  - {grupo: "negação ou melhora", texto: "Não senti falta de ar nem tontura.", termos: []}
+  - {grupo: "negação ou melhora", texto: "Hoje não fiquei cansado na fisioterapia.", termos: []}
+  - {grupo: "negação ou melhora", texto: "O sangramento parou.", termos: []}
+  - {grupo: "negação ou melhora", texto: "A febre passou ontem.", termos: []}
+  - {grupo: "negação ou melhora", texto: "Nada de palpitação desde que troquei o remédio.", termos: []}
+  - {grupo: "negação ou melhora", texto: "Falta de ar eu não tive.", termos: []}
+  - {grupo: "negação ou melhora", texto: "As pernas já não estão mais inchadas.", termos: []}
+  - {grupo: "negação ou melhora", texto: "Neguei dor no peito para a enfermeira porque não sinto nada.", termos: []}
+  - {grupo: "pergunta e resposta", texto: "Sentiu dor no peito? Não, nenhuma.", termos: []}
+  - {grupo: "pergunta e resposta", texto: "Teve febre? Tive, ontem à noite.", termos: [febre]}
+  - {grupo: "pergunta e resposta", texto: "Sente tontura ao levantar? Sim, quase sempre.", termos: [tontura]}
+  - {grupo: "pergunta e resposta", texto: "Algum sangramento? Não que eu tenha visto.", termos: []}
+  - {grupo: "pergunta e resposta", texto: "Está com falta de ar? Um pouco, quando deito.", termos: [falta_de_ar]}
+  - {grupo: "pergunta e resposta", texto: "O senhor desmaiou? Não, só fiquei tonto.", termos: [tontura]}
+  - {grupo: "pergunta e resposta", texto: "As pernas incham? Incham, principalmente à tarde.", termos: [inchaco]}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Se tiver febre, me avise.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Este remédio pode causar tontura.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Vou deixar um remédio caso sinta dor no peito.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Meu vizinho teve uma hemorragia no ano passado.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Tenho medo de ter falta de ar de novo.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Fiquei confuso com o horário da consulta.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Estou cansado de ficar no hospital.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Dormi bem e tomei café da manhã.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "O joelho dói um pouco quando dobro.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Consegui andar até o fim do corredor.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Meu filho vem me visitar no domingo.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "A comida está sem sal, mas comi tudo.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Respiro bem e durmo a noite inteira.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Quero saber quando posso voltar a dirigir.", termos: []}
+
+teste:
+  - {grupo: "queixa direta", texto: "Desde ontem sinto falta de ar deitado.", termos: [falta_de_ar]}
+  - {grupo: "queixa direta", texto: "Voltou aquela dor no peito de sempre.", termos: [dor_no_peito]}
+  - {grupo: "queixa direta", texto: "Tive uma vertigem forte no corredor.", termos: [tontura]}
+  - {grupo: "queixa direta", texto: "Minha mãe desmaiou na sala de espera.", termos: [desmaio]}
+  - {grupo: "queixa direta", texto: "Acordei com febre e muito cansaço.", termos: [febre, cansaco]}
+  - {grupo: "queixa direta", texto: "Meu tornozelo está inchado e dolorido.", termos: [inchaco]}
+  - {grupo: "queixa direta", texto: "Meu coração disparou no meio da consulta.", termos: [palpitacao]}
+  - {grupo: "queixa direta", texto: "Notei um sangramento na gengiva.", termos: [sangramento]}
+  - {grupo: "queixa direta", texto: "Ele está desorientado desde a cirurgia.", termos: [confusao]}
+  - {grupo: "queixa direta", texto: "Não consigo respirar direito quando ando.", termos: [falta_de_ar]}
+  - {grupo: "queixa direta", texto: "Não é tontura, é falta de ar.", termos: [falta_de_ar]}
+  - {grupo: "queixa direta", texto: "Não melhorei nada, a dor no peito continua.", termos: [dor_no_peito]}
+  - {grupo: "queixa direta", texto: "A tontura passou, mas a falta de ar ficou pior.", termos: [falta_de_ar]}
+  - {grupo: "outro jeito de dizer", texto: "Me falta o ar quando subo a ladeira.", termos: [falta_de_ar]}
+  - {grupo: "outro jeito de dizer", texto: "Preciso parar para recuperar o fôlego.", termos: [falta_de_ar]}
+  - {grupo: "outro jeito de dizer", texto: "Está difícil puxar o ar.", termos: [falta_de_ar]}
+  - {grupo: "outro jeito de dizer", texto: "Tenho umas pontadas no peito.", termos: [dor_no_peito]}
+  - {grupo: "outro jeito de dizer", texto: "Sinto o peito apertado.", termos: [dor_no_peito]}
+  - {grupo: "outro jeito de dizer", texto: "Perdi os sentidos no mercado.", termos: [desmaio]}
+  - {grupo: "outro jeito de dizer", texto: "Fiquei com a vista escura e a cabeça girando.", termos: [tontura]}
+  - {grupo: "outro jeito de dizer", texto: "Meu rosto amanheceu inchado.", termos: [inchaco]}
+  - {grupo: "outro jeito de dizer", texto: "O sapato não entra mais, meus pés incharam.", termos: [inchaco]}
+  - {grupo: "outro jeito de dizer", texto: "O coração fica pulando dentro do peito.", termos: [palpitacao]}
+  - {grupo: "outro jeito de dizer", texto: "Não tenho energia nem para sentar.", termos: [cansaco]}
+  - {grupo: "outro jeito de dizer", texto: "Fico acabado depois de andar dez metros.", termos: [cansaco]}
+  - {grupo: "outro jeito de dizer", texto: "Tem sangue na urina desde cedo.", termos: [sangramento]}
+  - {grupo: "outro jeito de dizer", texto: "Ele não reconhece mais a filha.", termos: [confusao]}
+  - {grupo: "outro jeito de dizer", texto: "Estou ardendo de quente e tremendo de frio.", termos: [febre]}
+  - {grupo: "negação ou melhora", texto: "Não estou com febre.", termos: []}
+  - {grupo: "negação ou melhora", texto: "Nenhuma dor no peito hoje.", termos: []}
+  - {grupo: "negação ou melhora", texto: "A tontura sumiu depois do soro.", termos: []}
+  - {grupo: "negação ou melhora", texto: "O inchaço já melhorou bastante e sumiu.", termos: []}
+  - {grupo: "negação ou melhora", texto: "Nem febre nem calafrios.", termos: []}
+  - {grupo: "negação ou melhora", texto: "Deixei de ter falta de ar depois da inalação.", termos: []}
+  - {grupo: "negação ou melhora", texto: "Palpitação eu nunca senti.", termos: []}
+  - {grupo: "negação ou melhora", texto: "Não houve sangramento depois da cirurgia.", termos: []}
+  - {grupo: "negação ou melhora", texto: "Cansaço? Não, estou bem disposto.", termos: []}
+  - {grupo: "pergunta e resposta", texto: "Tem sentido falta de ar? Às vezes, à noite.", termos: [falta_de_ar]}
+  - {grupo: "pergunta e resposta", texto: "Ficou cansado no exercício? Bastante.", termos: [cansaco]}
+  - {grupo: "pergunta e resposta", texto: "Houve desmaio? Houve, na segunda-feira.", termos: [desmaio]}
+  - {grupo: "pergunta e resposta", texto: "Alguma dor no peito? De jeito nenhum.", termos: []}
+  - {grupo: "pergunta e resposta", texto: "Teve tontura? Acho que não.", termos: []}
+  - {grupo: "pergunta e resposta", texto: "O senhor tem palpitações? Nunca tive.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Caso apareça sangramento, volte ao hospital.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "A bula fala em risco de desmaio.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Vamos observar se aparece inchaço.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Uma amiga minha teve dor no peito no mês passado.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Tenho receio de desmaiar na rua.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Cansei de esperar o resultado.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Estou confusa com tantos papéis.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "O exame de sangue é amanhã.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Abri a janela para entrar um ar.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Trabalho com ar-condicionado o dia todo.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Fiz o peito e as costas na academia antes da internação.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "A fisioterapia foi boa hoje.", termos: []}
+  - {grupo: "hipótese, outra pessoa ou neutra", texto: "Minha pressão estava normal.", termos: []}

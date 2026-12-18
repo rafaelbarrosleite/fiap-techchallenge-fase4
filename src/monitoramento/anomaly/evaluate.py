@@ -34,7 +34,7 @@ def injetar(limpo: pd.DataFrame, i: int, cenario: dict, cfg: dict) -> pd.DataFra
     return x
 
 
-def _janelas_livres(limpo: pd.DataFrame, eventos: list[Evento], cfg: dict, n: int, rng) -> list[int]:
+def janelas_livres(limpo: pd.DataFrame, eventos: list[Evento], cfg: dict, n: int, rng) -> list[int]:
     """Posições com histórico completo, sinal bom e nenhum alerta natural por perto."""
     contexto = cfg["linha_base_min"] + cfg["suavizacao_min"]
     ocupado = np.zeros(len(limpo), dtype=bool)
@@ -57,7 +57,7 @@ def avaliar_sinais(df: pd.DataFrame, cfg: dict, por_paciente: int = 15, semente:
         for nome, metodos in METODOS.items():
             naturais.append({"metodo": nome, "eventos": len(vitals.detectar(p, *med[p], cfg, modelo, metodos)),
                              "dias": len(limpo) / 1440})
-        livres = _janelas_livres(limpo, vitals.detectar(p, *med[p], cfg, modelo), cfg, por_paciente, rng)
+        livres = janelas_livres(limpo, vitals.detectar(p, *med[p], cfg, modelo), cfg, por_paciente, rng)
         for cenario, mudanca in CENARIOS.items():
             for i in livres:
                 trecho = injetar(limpo, i, mudanca, cfg).iloc[i - contexto:i + DURACAO]

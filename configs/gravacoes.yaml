@@ -27,10 +27,15 @@ audio:
   # Desenho 2x2: o mesmo texto lido com voz normal e alterada separa o conteúdo
   # (Text Analytics) da voz (indicadores acústicos).
   gravacoes:
-    - {arquivo: consulta_a_normal.wav,   texto: consulta_a, voz: normal,   esperado: {termos_criticos: false, alteracao_vocal: false}}
-    - {arquivo: consulta_a_cansaco.wav,  texto: consulta_a, voz: cansaco,  esperado: {termos_criticos: false, alteracao_vocal: true}}
-    - {arquivo: consulta_b_normal.wav,   texto: consulta_b, voz: normal,   esperado: {termos_criticos: true,  alteracao_vocal: false}}
-    - {arquivo: consulta_b_dispneia.wav, texto: consulta_b, voz: dispneia, esperado: {termos_criticos: true,  alteracao_vocal: true}}
+    - {arquivo: consulta_a_normal.wav,   texto: consulta_a, voz: normal,   esperado: {termos_criticos: false, alteracao_vocal: false, voz: []}}
+    - {arquivo: consulta_a_cansaco.wav,  texto: consulta_a, voz: cansaco,  esperado: {termos_criticos: false, alteracao_vocal: true, voz: [fadiga_vocal]}}
+    - {arquivo: consulta_b_normal.wav,   texto: consulta_b, voz: normal,   esperado: {termos_criticos: true,  alteracao_vocal: false, voz: []}}
+    - {arquivo: consulta_b_dispneia.wav, texto: consulta_b, voz: dispneia, esperado: {termos_criticos: true,  alteracao_vocal: true, voz: [dificuldade_respiratoria]}}
+
+# Termos críticos que cada texto afirma (perguntas do médico só contam se a resposta confirma).
+termos_esperados:
+  consulta_a: []
+  consulta_b: [cansaco, falta_de_ar, dor_no_peito, tontura, inchaco]
 
 # Textos de referência das consultas (encenadas). Também servem para medir o erro da transcrição.
 textos:

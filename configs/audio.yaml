@@ -53,40 +53,42 @@ termos_criticos:
     rotulo: Falta de ar
     gravidade: alta
     variantes: [falta de ar, falta ar, dificuldade para respirar, dificuldade de respirar, dificuldade respiratória,
-                não consigo respirar, sem fôlego, sufocado, sufocada, sufocando]
+                não consigo respirar, sem fôlego, sufocado, sufocada, sufocando, ofegante, ar não entra, respirando com dificuldade]
   dor_no_peito:
     rotulo: Dor no peito
     gravidade: alta
-    variantes: [dor no peito, dores no peito, dor torácica, pressão no peito, aperto no peito]
+    variantes: [dor no peito, dores no peito, dor torácica, pressão no peito, aperto no peito, peso no peito, peito dói]
   desmaio:
     rotulo: Desmaio
     gravidade: alta
-    variantes: [desmaio, desmaiei, desmaiou, desmaiar, perdi a consciência, perdi os sentidos]
+    variantes: [desmaio, desmaiei, desmaiou, desmaiar, perdi a consciência, perdi os sentidos, apaguei, apagou]
   confusao:
     rotulo: Confusão mental
     gravidade: alta
-    variantes: [confusão mental, confuso, confusa, desorientado, desorientada]
+    variantes: [confusão mental, confuso, confusa, desorientado, desorientada, coisas sem sentido]
   sangramento:
     rotulo: Sangramento
     gravidade: alta
-    variantes: [sangramento, sangrando, sangrou, hemorragia]
+    variantes: [sangramento, sangrando, sangrou, hemorragia, saiu sangue, tossi sangue]
   tontura:
     rotulo: Tontura
     gravidade: media
-    variantes: [tontura, tonturas, tonto, tonta, vertigem]
+    variantes: [tontura, tonturas, tonto, tonta, vertigem, começou a rodar, tudo rodando]
   cansaco:
     rotulo: Cansaço
     gravidade: media
-    variantes: [cansaço, cansado, cansada, exausto, exausta, fadiga, sem energia, sem forças]
+    variantes: [cansaço, cansado, cansada, exausto, exausta, fadiga, sem energia, sem forças, esgotado, esgotada, não tenho força, não tenho forças]
   palpitacao:
     rotulo: Palpitação
     gravidade: media
-    variantes: [palpitação, palpitações, coração acelerado, coração disparado]
+    variantes: [palpitação, palpitações, coração acelerado, coração disparado, coração bate forte,
+                coração bate rápido]
   inchaco:
     rotulo: Inchaço
     gravidade: media
-    variantes: [inchaço, inchado, inchada, inchados, inchadas, edema]
+    variantes: [inchaço, inchado, inchada, inchados, inchadas, edema, inchou, incharam, incha, incham]
   febre:
     rotulo: Febre
     gravidade: media
-    variantes: [febre, calafrio, calafrios]
+    variantes: [febre, calafrio, calafrios, temperatura chegou a trinta e oito, temperatura chegou a trinta e nove,
+                temperatura chegou a 38, temperatura chegou a 39]

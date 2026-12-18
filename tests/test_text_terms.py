@@ -25,6 +25,19 @@ def nomes(texto, saude=()):
     ("Sentiu falta de ar? Não, doutor.", []),
     ("Sentiu falta de ar? Senti, sim.", ["falta_de_ar"]),
     ("Sentiu falta de ar?", []),
+    ("Não é só cansaço, é falta de ar.", ["cansaco", "falta_de_ar"]),
+    ("A febre passou, a tontura não.", ["tontura"]),
+    ("Não tenho febre, tenho falta de ar.", ["falta_de_ar"]),
+    ("Falta de ar eu não tive.", []),
+    ("Se tiver febre, me avise.", []),
+    ("Ela se sente tonta.", ["tontura"]),
+    ("Se eu ando, sinto falta de ar.", ["falta_de_ar"]),
+    ("Meu vizinho teve febre.", []),
+    ("Estou cansado de esperar.", []),
+    ("Estou cansado de manhã.", ["cansaco"]),
+    ("As pernas incham? Incham, sim.", ["inchaco", "inchaco"]),
+    ("As pernas incham? Não incham.", []),
+    ("Não tenho força nas pernas.", ["cansaco"]),
     ("Fiz um contorno na rua.", []),  # "tonto" não casa dentro de outra palavra
 ])
 def test_negacao_e_perguntas(texto, esperado):
@@ -32,7 +45,7 @@ def test_negacao_e_perguntas(texto, esperado):
 
 
 def test_negacao_marcada_pela_azure():
-    texto = "A tontura passou por completo."
+    texto = "A tontura ficou para trás."
     assert nomes(texto) == ["tontura"]
     assert nomes(texto, [{"texto": "tontura", "inicio": 2, "certeza": "negative"}]) == []
     assert nomes(texto, [{"texto": "tontura", "inicio": 2, "certeza": "positive"}]) == ["tontura"]

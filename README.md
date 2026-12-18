@@ -4,7 +4,13 @@ Projeto da Pós Tech FIAP (IA para Devs, 8IADT). Sistema que monitora pacientes 
 
 > **Uso exclusivamente acadêmico.** Pacientes e prescrições são fictícios. Não é ferramenta clínica.
 
-**Estado:** em construção. O plano completo está em [`docs/plano_implementacao.md`](docs/plano_implementacao.md).
+**Documentos**
+
+- [Relatório técnico](docs/relatorio_tecnico.md) ([PDF](docs/relatorio_tecnico.pdf)): fluxo, modelos, resultados e exemplos
+- [Matriz de rastreabilidade](docs/matriz_rastreabilidade.md): cada item do enunciado, com código, teste e evidência
+- [Plano de implementação](docs/plano_implementacao.md): decisões e limites de cada etapa
+
+**Estado:** falta analisar 9 das 10 gravações de fisioterapia e publicar o vídeo de demonstração.
 
 ## Instalação
 
@@ -61,7 +67,7 @@ Em um Apple M4, a análise leva cerca de 0,4 s por quadro a 10 quadros por segun
 ## Análise de áudio
 
 ```bash
-uv run analyze-audio data/raw/audio/consulta_b_dispneia.wav --provider azure
+uv run analyze-audio data/raw/audio/consulta_b_dispneia.m4a --provider azure
 ```
 
 Aceita WAV, outros formatos e vídeos (a conversão usa o `ffmpeg`). Para cada gravação, grava em `artifacts/audio/<áudio>/<provider>/`:
@@ -137,3 +143,30 @@ Abre em `http://localhost:8501`, acessível só neste computador.
 Para demonstrar: em **Ponto de partida**, escolha um alerta crítico e clique em **Recomeçar daqui**. Depois clique em **Iniciar**. A simulação começa 10 minutos antes e pausa quando o alerta aparece. Escreva o que foi feito e clique em **Atender**.
 
 O painel lê as análises já gravadas em `artifacts/`; rode antes `prepare-data`, `analyze-video` e `analyze-audio`. Cada ação fica em `logs/alertas_painel.jsonl`.
+
+## Avaliação
+
+```bash
+uv run detect-anomalies
+uv run evaluate
+```
+
+O segundo comando junta tudo em [`artifacts/avaliacao/relatorio.md`](artifacts/avaliacao/relatorio.md):
+
+| Parte | Como é medida |
+|---|---|
+| Transcrição (Azure) | Palavras erradas em relação ao texto lido nas gravações |
+| Voz e termos críticos | Gabarito das gravações e frases novas, separadas em ajuste e teste |
+| Vídeo | Desvios encontrados contra os esperados em cada gravação |
+| Anomalias | Alterações artificiais em sinais reais e novas internações sintéticas |
+| Alertas | Casos de ponta a ponta, com controles que não podem gerar alerta crítico |
+
+Gravações que ainda não foram analisadas aparecem como pendentes no relatório.
+
+## Relatório em PDF
+
+```bash
+uv run python scripts/build_report_pdf.py
+```
+
+Usa o Google Chrome instalado no macOS e precisa de internet para desenhar o diagrama. Os testes conferem se os principais números do relatório batem com os resultados em `artifacts/`.

@@ -32,6 +32,7 @@ prepare-data = "monitoramento.data.prepare:main"
 analyze-video = "monitoramento.video.analyze:main"
 analyze-audio = "monitoramento.audio.analyze:main"
 detect-anomalies = "monitoramento.anomaly.detect:main"
+evaluate = "monitoramento.evaluation.run:main"
 monitor = "monitoramento.stream.monitor:main"
 
 [tool.hatch.build.targets.wheel]

@@ -174,6 +174,14 @@ Definido na M6:
 - Sinais vitais: anomalias injetadas com posição conhecida; precisão, recall e atraso de detecção.
 - Fusão: casos de ponta a ponta com o alerta esperado.
 
+Definido na M7:
+
+- Transcrição da Azure: 4,4% de palavras erradas em quatro gravações de uma pessoa.
+- Termos críticos: o detector acertava tudo nas gravações e errava muito em frases novas. Na primeira versão, o conjunto de ajuste deu precisão de 58% e recall de 51%, e o de teste, 56% e 44%. Depois da melhoria, feita só com os erros do conjunto de ajuste, o de teste foi a 70% e 50%. Os erros do teste não foram corrigidos, para a medida continuar válida; a maioria são queixas ditas de outro jeito.
+- As duas listas de frases foram escritas pela mesma equipe que fez o detector, então a medida ainda tende ao otimismo.
+- Alertas: nos casos de ponta a ponta, de 80% a 95% geraram o crítico esperado; as perdas vêm da detecção dos sinais. Nenhum dos 420 controles gerou crítico.
+- Vídeo: só a marcha correta está medida, e a área de caminhada foi ajustada com esse mesmo vídeo. A avaliação se completa sozinha quando os outros nove forem analisados.
+
 ---
 
 ## 5. Estrutura proposta do repositório
