@@ -1,0 +1,97 @@
+# Fusão das fontes e alertas (M5). Uso acadêmico: pesos, combinações e condutas são ilustrativos.
+
+risco:
+  # Cada fonte contribui com o seu evento mais grave ainda válido; o risco é a soma das fontes mais as combinações.
+  pontos: {alta: 3, media: 2, baixa: 0.5}
+  ignorar: [sem_sinal]          # falha de sensor gera alerta técnico, mas não é piora do paciente
+  # Minutos em que um evento continua contando depois de terminar.
+  validade_min: {sinais_vitais: 60, movimentacao: 120, prescricao: 1440, video: 360, audio: 360}
+  # A prescrição é uma possível causa, não um sinal de piora: sozinha pesa menos e conta mais nas combinações.
+  peso_fonte: {prescricao: 0.5}
+  niveis: {moderado: 1.5, alto: 3, critico: 6}   # 6 = duas fontes graves ao mesmo tempo
+
+# Eventos que, juntos, dizem mais do que separados. Cada grupo precisa de pelo menos um evento válido,
+# e os grupos precisam vir de fontes diferentes. `bonus` soma ao risco; `prioridade` é a do alerta.
+combinacoes:
+  insuficiencia_respiratoria:
+    rotulo: Falta de ar com sinais vitais alterados
+    prioridade: critica
+    bonus: 3
+    grupos: [[falta_de_ar, dificuldade_respiratoria], [spo2_baixa, fr_alta, fr_baixa]]
+  dor_no_peito_com_alteracao:
+    rotulo: Dor no peito com pressão ou batimentos alterados
+    prioridade: critica
+    bonus: 3
+    grupos: [[dor_no_peito], [fc_alta, fc_baixa, pas_alta, pas_baixa, spo2_baixa]]
+  efeito_de_medicacao:
+    rotulo: Pressão ou batimentos baixos depois de dose fora do esperado
+    prioridade: critica
+    bonus: 3
+    grupos: [[salto_dose, dose_acima_limite], [pas_baixa, fc_baixa]]
+  queda_com_causa_provavel:
+    rotulo: Queda ou saída do leito com pressão baixa ou tontura
+    prioridade: critica
+    bonus: 3
+    grupos: [[queda, saida_leito_noturna], [pas_baixa, fc_baixa, tontura, desmaio]]
+  fadiga_no_exercicio:
+    rotulo: Cansaço com queda de desempenho na fisioterapia
+    prioridade: alta
+    bonus: 1
+    grupos: [[cansaco, fadiga_vocal], [amplitude_reduzida, inclinacao_tronco, assimetria]]
+
+alertas:
+  # O mesmo motivo não gera outro alerta antes disto, a menos que se agrave.
+  repetir_apos_min: {critica: 240, alta: 120, media: 120, baixa: 240}
+  escalar_apos_min: 10          # alerta crítico sem resposta é repassado
+  escalar_para: Médico de plantão
+  destinatarios:                # por prioridade
+    critica: [Médico responsável, Enfermagem]
+    alta: [Enfermagem, Médico responsável]
+    media: [Enfermagem]
+    baixa: [Enfermagem (verificar sensor)]
+
+condutas:
+  insuficiencia_respiratoria: Avaliar à beira do leito agora; conferir oxigenação e via aérea.
+  dor_no_peito_com_alteracao: Avaliar à beira do leito agora; considerar eletrocardiograma.
+  efeito_de_medicacao: Rever a prescrição antes da próxima dose e medir a pressão de novo.
+  queda_com_causa_provavel: Avaliar trauma, medir a pressão e reforçar a prevenção de quedas.
+  fadiga_no_exercicio: Interromper ou reduzir o exercício e reavaliar o plano de fisioterapia.
+  risco_multimodal: Reavaliar o paciente; mais de uma fonte indica piora.
+  queda: Avaliar trauma e não levantar o paciente sem ajuda.
+  spo2_baixa: Conferir o sensor e a oxigenação.
+  fc_alta: Conferir o ritmo e procurar dor, febre ou sangramento.
+  fc_baixa: Conferir o ritmo e os medicamentos em uso.
+  pas_alta: Repetir a medida e conferir a medicação.
+  pas_baixa: Repetir a medida e avaliar hidratação e medicação.
+  fr_alta: Avaliar o esforço respiratório.
+  fr_baixa: Avaliar a sedação e o nível de consciência.
+  salto_dose: Confirmar a dose com quem prescreveu.
+  dose_acima_limite: Suspender a próxima dose até confirmar com quem prescreveu.
+  suspensao_abrupta: Confirmar se a suspensão foi intencional.
+  duplicidade_terapeutica: Confirmar com quem prescreveu se os dois medicamentos são necessários.
+  imobilidade_prolongada: Mudar o paciente de posição e examinar a pele.
+  agitacao_noturna: Verificar dor, confusão ou desconforto.
+  saida_leito_noturna: Ir ao quarto; risco de queda.
+  sem_sinal: Verificar o posicionamento do sensor.
+  obstaculo_area_critica: Retirar o objeto da área de caminhada.
+  fora_da_area: Reorientar o paciente e acompanhar a marcha.
+  padrao: Avaliar o paciente na próxima ronda.
+
+# Liga as gravações encenadas aos pacientes. Os sinais são de pessoas reais e anônimas do MIMIC; a consulta e a
+# fisioterapia são encenadas por outra pessoa, em horários escolhidos para demonstrar a fusão.
+# Gravações que ainda não foram analisadas são ignoradas, com aviso.
+cenario:
+  - {paciente: P01, momento: "2026-11-03 09:00", audio: consulta_a_normal}
+  - {paciente: P01, momento: "2026-11-03 10:30", video: marcha_correta}
+  - {paciente: P02, momento: "2026-11-03 10:30", video: marcha_saida_area}
+  - {paciente: P02, momento: "2026-11-03 15:30", video: marcha_obstaculo}
+  - {paciente: P03, momento: "2026-11-03 15:10", audio: consulta_b_normal}
+  - {paciente: P03, momento: "2026-11-04 10:30", video: sentar_levantar_tronco}
+  - {paciente: P04, momento: "2026-11-02 15:30", video: sentar_levantar_correto}
+  - {paciente: P04, momento: "2026-11-03 15:30", video: marcha_queda_simulada}
+  - {paciente: P05, momento: "2026-11-03 10:30", video: elevacao_bracos_assimetria}
+  - {paciente: P05, momento: "2026-11-03 15:30", video: elevacao_bracos_correto}
+  - {paciente: P06, momento: "2026-11-03 10:30", video: elevacao_bracos_compensacao}
+  - {paciente: P06, momento: "2026-11-03 14:20", audio: consulta_b_dispneia}
+  - {paciente: P07, momento: "2026-11-03 11:00", audio: consulta_a_cansaco}
+  - {paciente: P07, momento: "2026-11-03 15:30", video: sentar_levantar_amplitude}

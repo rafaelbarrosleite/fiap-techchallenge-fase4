@@ -38,7 +38,8 @@ def analisar(df: pd.DataFrame, cfg: dict) -> list[Evento]:
                 eventos.append(Evento(paciente, ORIGEM, tipo, cfg["gravidade"][tipo], t.iloc[a].to_pydatetime(),
                                       (t.iloc[b] + passo).to_pydatetime(),
                                       (t.iloc[a + precisa - 1] + passo).to_pydatetime(),
-                                      texto.format(n[b] * minutos), "regra"))
+                                      texto.format(n[b] * minutos), "regra",
+                                      texto.format(precisa * minutos)))
 
         # De dia o paciente se mexe: exige atividade quase nula. À noite ele dorme: conta só a troca de posição.
         registrar("imobilidade_prolongada", sem_troca & ~noite & (ativ < im["atividade_max"]), im["dia_min"],

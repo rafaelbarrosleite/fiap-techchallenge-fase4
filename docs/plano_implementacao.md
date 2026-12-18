@@ -146,9 +146,26 @@ Tudo local com scikit-learn. O Azure Anomaly Detector não entra: a Microsoft ma
 - O motor de alertas gera o alerta para a equipe com a justificativa e grava em `logs/alertas.jsonl`.
 - "Tempo real": um reprodutor emite os dados no ritmo original (ou acelerado) e o painel atualiza.
 
+Definido na M5:
+
+- Só fontes diferentes se somam: vários sintomas da mesma consulta contam uma vez. A prescrição pesa metade, por ser possível causa e não sinal de piora.
+- Nada do futuro entra na decisão: durante a simulação, um evento aparece com a gravidade e o valor conhecidos naquele minuto. Há teste para isso.
+- Na primeira versão havia 27 alertas críticos; a maioria vinha da mesma prescrição somada a qualquer outra alteração. Com peso menor para a prescrição e limite crítico equivalente a duas fontes graves, ficaram 9. O ajuste foi feito lendo esses mesmos alertas, sem gabarito clínico.
+- As gravações são encenadas e ligadas a pacientes do MIMIC em horários escolhidos para demonstrar a fusão. Ela prova que o fluxo funciona, não que a combinação ocorreria nesses pacientes.
+- O vídeo e o áudio são analisados sobre o arquivo completo e entram na simulação quando a gravação termina.
+- O envio à equipe é simulado (terminal, registro e painel).
+
 ### 4.6 Interface de demonstração
 
 Streamlit com abas: Vídeo, Áudio, Sinais e prescrições, Painel de alertas (tempo real) e Relatório do paciente. A equipe pode reconhecer um alerta, o que cobre a "resposta a anomalias" pedida no vídeo.
+
+Definido na M6:
+
+- O painel usa o mesmo monitor da linha de comando; a lógica da sessão fica em `app/live.py`, testada sem interface.
+- "Ao vivo" é a reprodução da internação, com relógio simulado. A página de alertas e o relatório do paciente só mostram o que já seria conhecido naquele instante; a página de sinais mostra a internação inteira.
+- Os pontos de partida são os alertas críticos, calculados antes só para facilitar a demonstração.
+- Vídeo e áudio são analisados antes, pela linha de comando. O painel não chama a Azure.
+- O acesso é só local, porque há voz e imagem de pessoas. Não há login.
 
 ### 4.7 Avaliação
 

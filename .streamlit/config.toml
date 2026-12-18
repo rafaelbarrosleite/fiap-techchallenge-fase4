@@ -1,0 +1,5 @@
+[server]
+address = "localhost"  # o painel mostra voz e imagem de pessoas: só este computador acessa
+
+[browser]
+gatherUsageStats = false

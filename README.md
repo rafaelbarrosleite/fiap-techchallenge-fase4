@@ -94,3 +94,46 @@ Analisa sinais vitais, prescrições e movimentação dos 7 pacientes e grava em
 | Movimentação (sintética) | Regras: imobilidade prolongada, agitação noturna, saída do leito à noite |
 
 Os detectores usam só dados do passado, como num monitoramento em tempo real, e cada evento registra quando o aviso seria possível. Os limites ficam em [`configs/anomalias.yaml`](configs/anomalias.yaml).
+
+## Monitoramento e alertas
+
+```bash
+uv run monitor
+```
+
+Reproduz a internação minuto a minuto, junta vídeo, áudio, sinais vitais, prescrições e movimentação e emite os alertas. O relatório fica em `artifacts/alertas/` e cada ação em `logs/alertas.jsonl`.
+
+Para acompanhar um caso em ritmo acelerado, com a equipe respondendo em 5 minutos:
+
+```bash
+uv run monitor --pacientes P06 --de "2026-11-03 14:00" --ate "2026-11-03 14:40" --velocidade 600 --responder-em 5
+```
+
+Como um alerta é decidido:
+
+1. Cada fonte contribui com o seu evento mais grave ainda válido, e o risco do paciente é a soma.
+2. Algumas combinações entre fontes geram alerta crítico, como falta de ar na consulta com saturação baixa no monitor.
+3. Repetições do mesmo motivo são agrupadas para não cansar a equipe.
+4. O alerta traz evidências, conduta sugerida e destinatários. Um crítico sem resposta em 10 minutos é repassado ao plantão.
+
+Pesos, combinações, condutas e o cenário que liga as gravações aos pacientes ficam em [`configs/fusao.yaml`](configs/fusao.yaml). O envio é simulado: nenhuma mensagem sai do computador.
+
+## Painel da equipe médica
+
+```bash
+uv run streamlit run src/monitoramento/app/ui.py
+```
+
+Abre em `http://localhost:8501`, acessível só neste computador.
+
+| Página | O que mostra |
+|---|---|
+| Alertas ao vivo | Risco de cada paciente, alertas pendentes com evidências e conduta, sinais das últimas 6 horas |
+| Vídeo | Vídeo anotado, desvios e medidas do exercício |
+| Áudio | Gravação, transcrição com termos críticos, sentimento e medidas da voz |
+| Sinais e prescrições | Internação completa, com os eventos marcados e a avaliação dos detectores |
+| Relatório do paciente | Risco, alertas, respostas e linha do tempo até o instante da simulação, com download |
+
+Para demonstrar: em **Ponto de partida**, escolha um alerta crítico e clique em **Recomeçar daqui**. Depois clique em **Iniciar**. A simulação começa 10 minutos antes e pausa quando o alerta aparece. Escreva o que foi feito e clique em **Atender**.
+
+O painel lê as análises já gravadas em `artifacts/`; rode antes `prepare-data`, `analyze-video` e `analyze-audio`. Cada ação fica em `logs/alertas_painel.jsonl`.

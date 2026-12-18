@@ -1,0 +1,2467 @@
+[
+  {
+    "id": "A0001",
+    "paciente_id": "P02",
+    "momento": "2026-11-02 00:56:00",
+    "prioridade": "alta",
+    "titulo": "Respiração rápida",
+    "motivos": [
+      "fr_alta"
+    ],
+    "evidencias": [
+      "02/11 00:54 [sinais_vitais] Respiração rápida: Frequência respiratória em 30,9 irpm (limite 30; mediana anterior 29)"
+    ],
+    "conduta": "Avaliar o esforço respiratório.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0002",
+    "paciente_id": "P02",
+    "momento": "2026-11-02 02:58:00",
+    "prioridade": "alta",
+    "titulo": "Respiração rápida",
+    "motivos": [
+      "fr_alta"
+    ],
+    "evidencias": [
+      "02/11 02:56 [sinais_vitais] Respiração rápida: Frequência respiratória em 31,6 irpm (limite 30; mediana anterior 28)"
+    ],
+    "conduta": "Avaliar o esforço respiratório.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0003",
+    "paciente_id": "P06",
+    "momento": "2026-11-02 04:43:00",
+    "prioridade": "media",
+    "titulo": "Respiração rápida",
+    "motivos": [
+      "fr_alta"
+    ],
+    "evidencias": [
+      "02/11 04:41 [sinais_vitais] Respiração rápida: Frequência respiratória em 19,4 irpm (mediana anterior 10)"
+    ],
+    "conduta": "Avaliar o esforço respiratório.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 2,
+    "nivel": "moderado",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0004",
+    "paciente_id": "P02",
+    "momento": "2026-11-02 05:53:00",
+    "prioridade": "alta",
+    "titulo": "Respiração rápida",
+    "motivos": [
+      "fr_alta"
+    ],
+    "evidencias": [
+      "02/11 05:51 [sinais_vitais] Respiração rápida: Frequência respiratória em 31,4 irpm (limite 30; mediana anterior 29)"
+    ],
+    "conduta": "Avaliar o esforço respiratório.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0005",
+    "paciente_id": "P06",
+    "momento": "2026-11-02 07:05:00",
+    "prioridade": "alta",
+    "titulo": "Pressão baixa",
+    "motivos": [
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "02/11 07:03 [sinais_vitais] Pressão baixa: Pressão sistólica chegou a 89,3 mmHg (limite 90; mediana anterior 109)"
+    ],
+    "conduta": "Repetir a medida e avaliar hidratação e medicação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0006",
+    "paciente_id": "P04",
+    "momento": "2026-11-02 07:44:00",
+    "prioridade": "baixa",
+    "titulo": "Sem sinal",
+    "motivos": [
+      "sem_sinal"
+    ],
+    "evidencias": [
+      "02/11 07:15 [sinais_vitais] Sem sinal: Frequência cardíaca sem leitura válida há 30 min"
+    ],
+    "conduta": "Verificar o posicionamento do sensor.",
+    "destinatarios": [
+      "Enfermagem (verificar sensor)"
+    ],
+    "risco": 0,
+    "nivel": "baixo",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0007",
+    "paciente_id": "P02",
+    "momento": "2026-11-02 08:30:00",
+    "prioridade": "media",
+    "titulo": "Pressão alta",
+    "motivos": [
+      "pas_alta"
+    ],
+    "evidencias": [
+      "02/11 08:28 [sinais_vitais] Pressão alta: Pressão sistólica em 171,8 mmHg (mediana anterior 130)"
+    ],
+    "conduta": "Repetir a medida e conferir a medicação.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 2,
+    "nivel": "moderado",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0008",
+    "paciente_id": "P06",
+    "momento": "2026-11-02 08:54:00",
+    "prioridade": "media",
+    "titulo": "Respiração rápida",
+    "motivos": [
+      "fr_alta"
+    ],
+    "evidencias": [
+      "02/11 08:52 [sinais_vitais] Respiração rápida: Frequência respiratória em 20 irpm (mediana anterior 11)"
+    ],
+    "conduta": "Avaliar o esforço respiratório.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0009",
+    "paciente_id": "P02",
+    "momento": "2026-11-02 08:55:00",
+    "prioridade": "alta",
+    "titulo": "Respiração rápida",
+    "motivos": [
+      "fr_alta"
+    ],
+    "evidencias": [
+      "02/11 08:53 [sinais_vitais] Respiração rápida: Frequência respiratória em 30,1 irpm (limite 30; mediana anterior 29)"
+    ],
+    "conduta": "Avaliar o esforço respiratório.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0010",
+    "paciente_id": "P06",
+    "momento": "2026-11-02 09:32:00",
+    "prioridade": "alta",
+    "titulo": "Pressão baixa",
+    "motivos": [
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "02/11 09:30 [sinais_vitais] Pressão baixa: Pressão sistólica chegou a 87,6 mmHg (limite 90; mediana anterior 104)"
+    ],
+    "conduta": "Repetir a medida e avaliar hidratação e medicação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0011",
+    "paciente_id": "P06",
+    "momento": "2026-11-02 10:05:00",
+    "prioridade": "media",
+    "titulo": "Frequência cardíaca baixa",
+    "motivos": [
+      "fc_baixa"
+    ],
+    "evidencias": [
+      "02/11 10:03 [sinais_vitais] Frequência cardíaca baixa: Frequência cardíaca em 65,1 bpm (mediana anterior 83)"
+    ],
+    "conduta": "Conferir o ritmo e os medicamentos em uso.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0012",
+    "paciente_id": "P04",
+    "momento": "2026-11-02 10:41:00",
+    "prioridade": "alta",
+    "titulo": "Pressão baixa",
+    "motivos": [
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "02/11 10:39 [sinais_vitais] Pressão baixa: Pressão sistólica chegou a 89,9 mmHg (limite 90; mediana anterior 96)"
+    ],
+    "conduta": "Repetir a medida e avaliar hidratação e medicação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0013",
+    "paciente_id": "P06",
+    "momento": "2026-11-02 10:41:00",
+    "prioridade": "media",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "02/11 10:39 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 96% (mediana anterior 100)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 2,
+    "nivel": "moderado",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0014",
+    "paciente_id": "P02",
+    "momento": "2026-11-02 11:37:00",
+    "prioridade": "alta",
+    "titulo": "Pressão alta",
+    "motivos": [
+      "pas_alta"
+    ],
+    "evidencias": [
+      "02/11 11:35 [sinais_vitais] Pressão alta: Pressão sistólica em 208,5 mmHg (limite 200; mediana anterior 155)"
+    ],
+    "conduta": "Repetir a medida e conferir a medicação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0015",
+    "paciente_id": "P02",
+    "momento": "2026-11-02 11:43:00",
+    "prioridade": "alta",
+    "titulo": "Respiração rápida",
+    "motivos": [
+      "fr_alta"
+    ],
+    "evidencias": [
+      "02/11 11:41 [sinais_vitais] Respiração rápida: Frequência respiratória em 31,5 irpm (limite 30; mediana anterior 29)"
+    ],
+    "conduta": "Avaliar o esforço respiratório.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0016",
+    "paciente_id": "P04",
+    "momento": "2026-11-02 12:14:00",
+    "prioridade": "baixa",
+    "titulo": "Sem sinal",
+    "motivos": [
+      "sem_sinal"
+    ],
+    "evidencias": [
+      "02/11 11:45 [sinais_vitais] Sem sinal: Saturação de oxigênio sem leitura válida há 30 min"
+    ],
+    "conduta": "Verificar o posicionamento do sensor.",
+    "destinatarios": [
+      "Enfermagem (verificar sensor)"
+    ],
+    "risco": 0,
+    "nivel": "baixo",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0017",
+    "paciente_id": "P06",
+    "momento": "2026-11-02 12:48:00",
+    "prioridade": "alta",
+    "titulo": "Pressão baixa",
+    "motivos": [
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "02/11 12:46 [sinais_vitais] Pressão baixa: Pressão sistólica em 85,3 mmHg (limite 90; mediana anterior 104)"
+    ],
+    "conduta": "Repetir a medida e avaliar hidratação e medicação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0018",
+    "paciente_id": "P02",
+    "momento": "2026-11-02 13:00:00",
+    "prioridade": "alta",
+    "titulo": "Dose acima do limite",
+    "motivos": [
+      "dose_acima_limite"
+    ],
+    "evidencias": [
+      "02/11 13:00 [prescricao] Dose acima do limite: losartana: 500 mg/dia, acima do limite de 100"
+    ],
+    "conduta": "Suspender a próxima dose até confirmar com quem prescreveu.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 4.5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0019",
+    "paciente_id": "P03",
+    "momento": "2026-11-02 13:06:00",
+    "prioridade": "alta",
+    "titulo": "Respiração rápida",
+    "motivos": [
+      "fr_alta"
+    ],
+    "evidencias": [
+      "02/11 13:04 [sinais_vitais] Respiração rápida: Frequência respiratória em 34,2 irpm (limite 30; sem histórico)"
+    ],
+    "conduta": "Avaliar o esforço respiratório.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0020",
+    "paciente_id": "P02",
+    "momento": "2026-11-02 13:17:00",
+    "prioridade": "baixa",
+    "titulo": "Sem sinal",
+    "motivos": [
+      "sem_sinal"
+    ],
+    "evidencias": [
+      "02/11 12:48 [sinais_vitais] Sem sinal: Pressão sistólica sem leitura válida há 30 min"
+    ],
+    "conduta": "Verificar o posicionamento do sensor.",
+    "destinatarios": [
+      "Enfermagem (verificar sensor)"
+    ],
+    "risco": 4.5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0021",
+    "paciente_id": "P03",
+    "momento": "2026-11-02 13:26:00",
+    "prioridade": "baixa",
+    "titulo": "Sem sinal",
+    "motivos": [
+      "sem_sinal"
+    ],
+    "evidencias": [
+      "02/11 12:57 [sinais_vitais] Sem sinal: Pressão sistólica sem leitura válida há 30 min"
+    ],
+    "conduta": "Verificar o posicionamento do sensor.",
+    "destinatarios": [
+      "Enfermagem (verificar sensor)"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0022",
+    "paciente_id": "P07",
+    "momento": "2026-11-02 13:27:00",
+    "prioridade": "alta",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "02/11 13:25 [sinais_vitais] Saturação baixa: Saturação de oxigênio chegou a 74% (limite 90; sem histórico)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0023",
+    "paciente_id": "P03",
+    "momento": "2026-11-02 13:42:00",
+    "prioridade": "alta",
+    "titulo": "Frequência cardíaca alta",
+    "motivos": [
+      "fc_alta",
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "02/11 13:40 [sinais_vitais] Frequência cardíaca alta: Frequência cardíaca em 135,4 bpm (limite 130; mediana anterior 127)",
+      "02/11 13:40 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 85,5% (limite 90; mediana anterior 93)"
+    ],
+    "conduta": "Conferir o ritmo e procurar dor, febre ou sangramento.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0024",
+    "paciente_id": "P07",
+    "momento": "2026-11-02 13:46:00",
+    "prioridade": "baixa",
+    "titulo": "Sem sinal",
+    "motivos": [
+      "sem_sinal"
+    ],
+    "evidencias": [
+      "02/11 13:17 [sinais_vitais] Sem sinal: Pressão sistólica sem leitura válida há 30 min"
+    ],
+    "conduta": "Verificar o posicionamento do sensor.",
+    "destinatarios": [
+      "Enfermagem (verificar sensor)"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0025",
+    "paciente_id": "P02",
+    "momento": "2026-11-02 13:56:00",
+    "prioridade": "alta",
+    "titulo": "Respiração rápida",
+    "motivos": [
+      "fr_alta"
+    ],
+    "evidencias": [
+      "02/11 13:54 [sinais_vitais] Respiração rápida: Frequência respiratória em 32,6 irpm (limite 30; mediana anterior 28)"
+    ],
+    "conduta": "Avaliar o esforço respiratório.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 4.5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0026",
+    "paciente_id": "P01",
+    "momento": "2026-11-02 14:02:00",
+    "prioridade": "media",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "02/11 14:00 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 90,9% (mediana anterior 97)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 2,
+    "nivel": "moderado",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0027",
+    "paciente_id": "P01",
+    "momento": "2026-11-02 14:10:00",
+    "prioridade": "alta",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "02/11 14:00 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 90,9% (mediana anterior 97)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0028",
+    "paciente_id": "P06",
+    "momento": "2026-11-02 15:02:00",
+    "prioridade": "media",
+    "titulo": "Imobilidade prolongada",
+    "motivos": [
+      "imobilidade_prolongada"
+    ],
+    "evidencias": [
+      "02/11 13:02 [movimentacao] Imobilidade prolongada: Sem movimento nem mudança de posição por 120 min durante o dia"
+    ],
+    "conduta": "Mudar o paciente de posição e examinar a pele.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 2,
+    "nivel": "moderado",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0029",
+    "paciente_id": "P02",
+    "momento": "2026-11-02 15:16:00",
+    "prioridade": "media",
+    "titulo": "Imobilidade prolongada",
+    "motivos": [
+      "imobilidade_prolongada"
+    ],
+    "evidencias": [
+      "02/11 13:16 [movimentacao] Imobilidade prolongada: Sem movimento nem mudança de posição por 120 min durante o dia"
+    ],
+    "conduta": "Mudar o paciente de posição e examinar a pele.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 3.5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0030",
+    "paciente_id": "P03",
+    "momento": "2026-11-02 15:25:00",
+    "prioridade": "alta",
+    "titulo": "Pressão baixa",
+    "motivos": [
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "02/11 15:23 [sinais_vitais] Pressão baixa: Pressão sistólica em 86,5 mmHg (limite 90; mediana anterior 99)"
+    ],
+    "conduta": "Repetir a medida e avaliar hidratação e medicação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0031",
+    "paciente_id": "P07",
+    "momento": "2026-11-02 15:30:00",
+    "prioridade": "alta",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "02/11 15:28 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 67,8% (limite 90; mediana anterior 97)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0032",
+    "paciente_id": "P05",
+    "momento": "2026-11-02 15:34:00",
+    "prioridade": "media",
+    "titulo": "Pressão alta",
+    "motivos": [
+      "pas_alta"
+    ],
+    "evidencias": [
+      "02/11 15:32 [sinais_vitais] Pressão alta: Pressão sistólica em 141,6 mmHg (mediana anterior 105)"
+    ],
+    "conduta": "Repetir a medida e conferir a medicação.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 2,
+    "nivel": "moderado",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0033",
+    "paciente_id": "P06",
+    "momento": "2026-11-02 16:00:00",
+    "prioridade": "alta",
+    "titulo": "Dose acima do limite",
+    "motivos": [
+      "dose_acima_limite"
+    ],
+    "evidencias": [
+      "02/11 16:00 [prescricao] Dose acima do limite: losartana: 500 mg/dia, acima do limite de 100"
+    ],
+    "conduta": "Suspender a próxima dose até confirmar com quem prescreveu.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3.5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0034",
+    "paciente_id": "P02",
+    "momento": "2026-11-02 18:57:00",
+    "prioridade": "media",
+    "titulo": "Pressão alta",
+    "motivos": [
+      "pas_alta"
+    ],
+    "evidencias": [
+      "02/11 18:55 [sinais_vitais] Pressão alta: Pressão sistólica chegou a 193,7 mmHg (mediana anterior 148)"
+    ],
+    "conduta": "Repetir a medida e conferir a medicação.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 5.5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0035",
+    "paciente_id": "P03",
+    "momento": "2026-11-02 19:34:00",
+    "prioridade": "alta",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "02/11 19:32 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 88,1% (limite 90; mediana anterior 95)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0036",
+    "paciente_id": "P04",
+    "momento": "2026-11-02 20:53:00",
+    "prioridade": "media",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "02/11 20:51 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 93,6% (mediana anterior 98)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 2,
+    "nivel": "moderado",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0037",
+    "paciente_id": "P06",
+    "momento": "2026-11-02 21:18:00",
+    "prioridade": "critica",
+    "titulo": "Pressão ou batimentos baixos depois de dose fora do esperado",
+    "motivos": [
+      "efeito_de_medicacao",
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "02/11 16:00 [prescricao] Dose acima do limite: losartana: 500 mg/dia, acima do limite de 100",
+      "02/11 21:16 [sinais_vitais] Pressão baixa: Pressão sistólica em 88,8 mmHg (limite 90; mediana anterior 117)"
+    ],
+    "conduta": "Rever a prescrição antes da próxima dose e medir a pressão de novo.",
+    "destinatarios": [
+      "Médico responsável",
+      "Enfermagem"
+    ],
+    "risco": 7.5,
+    "nivel": "critico",
+    "estado": "escalado",
+    "historico": [
+      {
+        "acao": "escalado",
+        "id": "A0037",
+        "paciente_id": "P06",
+        "momento": "2026-11-02 21:28:00",
+        "para": "Médico de plantão"
+      }
+    ]
+  },
+  {
+    "id": "A0038",
+    "paciente_id": "P06",
+    "momento": "2026-11-02 21:19:00",
+    "prioridade": "alta",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "02/11 21:17 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 86,6% (limite 90; mediana anterior 95)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 7.5,
+    "nivel": "critico",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0039",
+    "paciente_id": "P03",
+    "momento": "2026-11-02 21:33:00",
+    "prioridade": "alta",
+    "titulo": "Pressão baixa",
+    "motivos": [
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "02/11 21:31 [sinais_vitais] Pressão baixa: Pressão sistólica em 88 mmHg (limite 90; mediana anterior 87)"
+    ],
+    "conduta": "Repetir a medida e avaliar hidratação e medicação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0040",
+    "paciente_id": "P01",
+    "momento": "2026-11-02 21:35:00",
+    "prioridade": "alta",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "02/11 21:33 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 89% (limite 90; mediana anterior 97)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0041",
+    "paciente_id": "P02",
+    "momento": "2026-11-03 00:02:00",
+    "prioridade": "alta",
+    "titulo": "Respiração rápida",
+    "motivos": [
+      "fr_alta"
+    ],
+    "evidencias": [
+      "03/11 00:00 [sinais_vitais] Respiração rápida: Frequência respiratória chegou a 30,6 irpm (limite 30; mediana anterior 22)"
+    ],
+    "conduta": "Avaliar o esforço respiratório.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 4.5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0042",
+    "paciente_id": "P01",
+    "momento": "2026-11-03 00:07:00",
+    "prioridade": "baixa",
+    "titulo": "Sem sinal",
+    "motivos": [
+      "sem_sinal"
+    ],
+    "evidencias": [
+      "02/11 23:38 [sinais_vitais] Sem sinal: Frequência respiratória sem leitura válida há 30 min"
+    ],
+    "conduta": "Verificar o posicionamento do sensor.",
+    "destinatarios": [
+      "Enfermagem (verificar sensor)"
+    ],
+    "risco": 0,
+    "nivel": "baixo",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0043",
+    "paciente_id": "P04",
+    "momento": "2026-11-03 00:10:00",
+    "prioridade": "alta",
+    "titulo": "Pressão baixa",
+    "motivos": [
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "03/11 00:08 [sinais_vitais] Pressão baixa: Pressão sistólica em 88,6 mmHg (limite 90; mediana anterior 103)"
+    ],
+    "conduta": "Repetir a medida e avaliar hidratação e medicação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0044",
+    "paciente_id": "P01",
+    "momento": "2026-11-03 01:34:00",
+    "prioridade": "alta",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "03/11 01:32 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 85,1% (limite 90; mediana anterior 97)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0045",
+    "paciente_id": "P06",
+    "momento": "2026-11-03 01:38:00",
+    "prioridade": "critica",
+    "titulo": "Pressão ou batimentos baixos depois de dose fora do esperado",
+    "motivos": [
+      "efeito_de_medicacao",
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "02/11 16:00 [prescricao] Dose acima do limite: losartana: 500 mg/dia, acima do limite de 100",
+      "03/11 01:36 [sinais_vitais] Pressão baixa: Pressão sistólica em 88,3 mmHg (limite 90; mediana anterior 104)"
+    ],
+    "conduta": "Rever a prescrição antes da próxima dose e medir a pressão de novo.",
+    "destinatarios": [
+      "Médico responsável",
+      "Enfermagem"
+    ],
+    "risco": 7.5,
+    "nivel": "critico",
+    "estado": "escalado",
+    "historico": [
+      {
+        "acao": "escalado",
+        "id": "A0045",
+        "paciente_id": "P06",
+        "momento": "2026-11-03 01:48:00",
+        "para": "Médico de plantão"
+      }
+    ]
+  },
+  {
+    "id": "A0046",
+    "paciente_id": "P01",
+    "momento": "2026-11-03 02:15:00",
+    "prioridade": "critica",
+    "titulo": "Risco crítico em mais de uma fonte",
+    "motivos": [
+      "risco_multimodal",
+      "saida_leito_noturna"
+    ],
+    "evidencias": [
+      "03/11 01:32 [sinais_vitais] Saturação baixa: Saturação de oxigênio chegou a 85,1% (limite 90; mediana anterior 97)",
+      "03/11 02:05 [movimentacao] Saída do leito à noite: Fora do leito por 10 min à noite"
+    ],
+    "conduta": "Reavaliar o paciente; mais de uma fonte indica piora.",
+    "destinatarios": [
+      "Médico responsável",
+      "Enfermagem"
+    ],
+    "risco": 6,
+    "nivel": "critico",
+    "estado": "escalado",
+    "historico": [
+      {
+        "acao": "escalado",
+        "id": "A0046",
+        "paciente_id": "P01",
+        "momento": "2026-11-03 02:25:00",
+        "para": "Médico de plantão"
+      }
+    ]
+  },
+  {
+    "id": "A0047",
+    "paciente_id": "P07",
+    "momento": "2026-11-03 02:27:00",
+    "prioridade": "alta",
+    "titulo": "Saída do leito à noite",
+    "motivos": [
+      "saida_leito_noturna"
+    ],
+    "evidencias": [
+      "03/11 02:17 [movimentacao] Saída do leito à noite: Fora do leito por 10 min à noite"
+    ],
+    "conduta": "Ir ao quarto; risco de queda.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0048",
+    "paciente_id": "P02",
+    "momento": "2026-11-03 02:36:00",
+    "prioridade": "media",
+    "titulo": "Agitação noturna",
+    "motivos": [
+      "agitacao_noturna"
+    ],
+    "evidencias": [
+      "03/11 02:06 [movimentacao] Agitação noturna: Movimentação intensa no leito por 30 min durante a noite"
+    ],
+    "conduta": "Verificar dor, confusão ou desconforto.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 3.5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0049",
+    "paciente_id": "P07",
+    "momento": "2026-11-03 03:40:00",
+    "prioridade": "baixa",
+    "titulo": "Sem sinal",
+    "motivos": [
+      "sem_sinal"
+    ],
+    "evidencias": [
+      "03/11 03:11 [sinais_vitais] Sem sinal: Saturação de oxigênio sem leitura válida há 30 min"
+    ],
+    "conduta": "Verificar o posicionamento do sensor.",
+    "destinatarios": [
+      "Enfermagem (verificar sensor)"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0050",
+    "paciente_id": "P04",
+    "momento": "2026-11-03 03:47:00",
+    "prioridade": "alta",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "03/11 03:45 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 88,5% (limite 90; mediana anterior 95)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0051",
+    "paciente_id": "P05",
+    "momento": "2026-11-03 03:50:00",
+    "prioridade": "media",
+    "titulo": "Frequência cardíaca alta",
+    "motivos": [
+      "fc_alta"
+    ],
+    "evidencias": [
+      "03/11 03:48 [sinais_vitais] Frequência cardíaca alta: Frequência cardíaca chegou a 89,3 bpm (mediana anterior 72)"
+    ],
+    "conduta": "Conferir o ritmo e procurar dor, febre ou sangramento.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 2,
+    "nivel": "moderado",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0052",
+    "paciente_id": "P07",
+    "momento": "2026-11-03 04:01:00",
+    "prioridade": "media",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "03/11 03:59 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 74,4% (mediana anterior 98)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0053",
+    "paciente_id": "P07",
+    "momento": "2026-11-03 04:02:00",
+    "prioridade": "critica",
+    "titulo": "Risco crítico em mais de uma fonte",
+    "motivos": [
+      "risco_multimodal",
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "03/11 02:17 [movimentacao] Saída do leito à noite: Fora do leito por 20 min à noite",
+      "03/11 03:59 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 74,4% (mediana anterior 98)"
+    ],
+    "conduta": "Reavaliar o paciente; mais de uma fonte indica piora.",
+    "destinatarios": [
+      "Médico responsável",
+      "Enfermagem"
+    ],
+    "risco": 6,
+    "nivel": "critico",
+    "estado": "escalado",
+    "historico": [
+      {
+        "acao": "escalado",
+        "id": "A0053",
+        "paciente_id": "P07",
+        "momento": "2026-11-03 04:12:00",
+        "para": "Médico de plantão"
+      }
+    ]
+  },
+  {
+    "id": "A0054",
+    "paciente_id": "P03",
+    "momento": "2026-11-03 04:33:00",
+    "prioridade": "alta",
+    "titulo": "Pressão baixa",
+    "motivos": [
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "03/11 04:31 [sinais_vitais] Pressão baixa: Pressão sistólica em 89,4 mmHg (limite 90; mediana anterior 100)"
+    ],
+    "conduta": "Repetir a medida e avaliar hidratação e medicação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0055",
+    "paciente_id": "P06",
+    "momento": "2026-11-03 04:40:00",
+    "prioridade": "alta",
+    "titulo": "Pressão baixa",
+    "motivos": [
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "03/11 04:38 [sinais_vitais] Pressão baixa: Pressão sistólica em 86,8 mmHg (limite 90; mediana anterior 96)"
+    ],
+    "conduta": "Repetir a medida e avaliar hidratação e medicação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 7.5,
+    "nivel": "critico",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0056",
+    "paciente_id": "P06",
+    "momento": "2026-11-03 05:47:00",
+    "prioridade": "alta",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "03/11 05:45 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 88,7% (limite 90; mediana anterior 96)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 7.5,
+    "nivel": "critico",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0057",
+    "paciente_id": "P07",
+    "momento": "2026-11-03 06:02:00",
+    "prioridade": "media",
+    "titulo": "Pressão alta",
+    "motivos": [
+      "pas_alta"
+    ],
+    "evidencias": [
+      "03/11 06:00 [sinais_vitais] Pressão alta: Pressão sistólica em 143,5 mmHg (mediana anterior 116)"
+    ],
+    "conduta": "Repetir a medida e conferir a medicação.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0058",
+    "paciente_id": "P07",
+    "momento": "2026-11-03 06:08:00",
+    "prioridade": "alta",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "03/11 06:06 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 81,5% (limite 90; mediana anterior 97)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0059",
+    "paciente_id": "P05",
+    "momento": "2026-11-03 06:24:00",
+    "prioridade": "media",
+    "titulo": "Frequência cardíaca alta",
+    "motivos": [
+      "fc_alta"
+    ],
+    "evidencias": [
+      "03/11 06:22 [sinais_vitais] Frequência cardíaca alta: Frequência cardíaca em 92,3 bpm (mediana anterior 74)"
+    ],
+    "conduta": "Conferir o ritmo e procurar dor, febre ou sangramento.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 2,
+    "nivel": "moderado",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0060",
+    "paciente_id": "P03",
+    "momento": "2026-11-03 07:10:00",
+    "prioridade": "media",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "03/11 07:08 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 92% (mediana anterior 96)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 2,
+    "nivel": "moderado",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0061",
+    "paciente_id": "P02",
+    "momento": "2026-11-03 07:32:00",
+    "prioridade": "media",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "03/11 07:30 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 91,5% (mediana anterior 97)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 3.5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0062",
+    "paciente_id": "P06",
+    "momento": "2026-11-03 07:32:00",
+    "prioridade": "critica",
+    "titulo": "Pressão ou batimentos baixos depois de dose fora do esperado",
+    "motivos": [
+      "efeito_de_medicacao",
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "02/11 16:00 [prescricao] Dose acima do limite: losartana: 500 mg/dia, acima do limite de 100",
+      "03/11 07:30 [sinais_vitais] Pressão baixa: Pressão sistólica chegou a 89,1 mmHg (limite 90; mediana anterior 96)"
+    ],
+    "conduta": "Rever a prescrição antes da próxima dose e medir a pressão de novo.",
+    "destinatarios": [
+      "Médico responsável",
+      "Enfermagem"
+    ],
+    "risco": 7.5,
+    "nivel": "critico",
+    "estado": "escalado",
+    "historico": [
+      {
+        "acao": "escalado",
+        "id": "A0062",
+        "paciente_id": "P06",
+        "momento": "2026-11-03 07:42:00",
+        "para": "Médico de plantão"
+      }
+    ]
+  },
+  {
+    "id": "A0063",
+    "paciente_id": "P03",
+    "momento": "2026-11-03 09:11:00",
+    "prioridade": "media",
+    "titulo": "Respiração rápida",
+    "motivos": [
+      "fr_alta"
+    ],
+    "evidencias": [
+      "03/11 09:09 [sinais_vitais] Respiração rápida: Frequência respiratória em 28,1 irpm (mediana anterior 12)"
+    ],
+    "conduta": "Avaliar o esforço respiratório.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 2,
+    "nivel": "moderado",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0064",
+    "paciente_id": "P04",
+    "momento": "2026-11-03 10:00:00",
+    "prioridade": "media",
+    "titulo": "Salto de dose",
+    "motivos": [
+      "salto_dose"
+    ],
+    "evidencias": [
+      "03/11 10:00 [prescricao] Salto de dose: furosemida: de 40 para 120 mg/dia (3 vezes)"
+    ],
+    "conduta": "Confirmar a dose com quem prescreveu.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 1.0,
+    "nivel": "baixo",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0065",
+    "paciente_id": "P07",
+    "momento": "2026-11-03 11:01:00",
+    "prioridade": "media",
+    "titulo": "Voz com sinais de cansaço",
+    "motivos": [
+      "fadiga_vocal"
+    ],
+    "evidencias": [
+      "03/11 11:00 [audio] Voz com sinais de cansaço: ritmo da fala 115,0 palavras/min (normal: 138,9); fração do tempo em pausa 0,34 (normal: 0,22)"
+    ],
+    "conduta": "Avaliar o paciente na próxima ronda.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 2,
+    "nivel": "moderado",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0066",
+    "paciente_id": "P05",
+    "momento": "2026-11-03 11:20:00",
+    "prioridade": "baixa",
+    "titulo": "Sem sinal",
+    "motivos": [
+      "sem_sinal"
+    ],
+    "evidencias": [
+      "03/11 10:51 [sinais_vitais] Sem sinal: Frequência cardíaca sem leitura válida há 30 min"
+    ],
+    "conduta": "Verificar o posicionamento do sensor.",
+    "destinatarios": [
+      "Enfermagem (verificar sensor)"
+    ],
+    "risco": 0,
+    "nivel": "baixo",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0067",
+    "paciente_id": "P02",
+    "momento": "2026-11-03 11:45:00",
+    "prioridade": "baixa",
+    "titulo": "Sem sinal",
+    "motivos": [
+      "sem_sinal"
+    ],
+    "evidencias": [
+      "03/11 11:16 [sinais_vitais] Sem sinal: Frequência cardíaca sem leitura válida há 30 min"
+    ],
+    "conduta": "Verificar o posicionamento do sensor.",
+    "destinatarios": [
+      "Enfermagem (verificar sensor)"
+    ],
+    "risco": 1.5,
+    "nivel": "moderado",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0068",
+    "paciente_id": "P03",
+    "momento": "2026-11-03 12:00:00",
+    "prioridade": "alta",
+    "titulo": "Duplicidade terapêutica",
+    "motivos": [
+      "duplicidade_terapeutica"
+    ],
+    "evidencias": [
+      "03/11 12:00 [prescricao] Duplicidade terapêutica: heparina iniciado com enoxaparina em uso (mesma classe: anticoagulante)"
+    ],
+    "conduta": "Confirmar com quem prescreveu se os dois medicamentos são necessários.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 1.5,
+    "nivel": "moderado",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0069",
+    "paciente_id": "P07",
+    "momento": "2026-11-03 12:38:00",
+    "prioridade": "media",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "03/11 12:36 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 90,5% (mediana anterior 99)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 4,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0070",
+    "paciente_id": "P07",
+    "momento": "2026-11-03 12:42:00",
+    "prioridade": "alta",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "03/11 12:36 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 90,5% (mediana anterior 99)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0071",
+    "paciente_id": "P02",
+    "momento": "2026-11-03 12:57:00",
+    "prioridade": "alta",
+    "titulo": "Respiração rápida",
+    "motivos": [
+      "fr_alta"
+    ],
+    "evidencias": [
+      "03/11 12:55 [sinais_vitais] Respiração rápida: Frequência respiratória em 30,1 irpm (limite 30; mediana anterior 24)"
+    ],
+    "conduta": "Avaliar o esforço respiratório.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 4.5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0072",
+    "paciente_id": "P04",
+    "momento": "2026-11-03 13:02:00",
+    "prioridade": "critica",
+    "titulo": "Pressão ou batimentos baixos depois de dose fora do esperado",
+    "motivos": [
+      "efeito_de_medicacao",
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "03/11 10:00 [prescricao] Salto de dose: furosemida: de 40 para 120 mg/dia (3 vezes)",
+      "03/11 13:00 [sinais_vitais] Pressão baixa: Pressão sistólica em 86,8 mmHg (limite 90; mediana anterior 111)"
+    ],
+    "conduta": "Rever a prescrição antes da próxima dose e medir a pressão de novo.",
+    "destinatarios": [
+      "Médico responsável",
+      "Enfermagem"
+    ],
+    "risco": 7.0,
+    "nivel": "critico",
+    "estado": "escalado",
+    "historico": [
+      {
+        "acao": "escalado",
+        "id": "A0072",
+        "paciente_id": "P04",
+        "momento": "2026-11-03 13:12:00",
+        "para": "Médico de plantão"
+      }
+    ]
+  },
+  {
+    "id": "A0073",
+    "paciente_id": "P06",
+    "momento": "2026-11-03 13:02:00",
+    "prioridade": "alta",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "03/11 13:00 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 87% (limite 90; mediana anterior 94)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 4.5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0074",
+    "paciente_id": "P01",
+    "momento": "2026-11-03 13:10:00",
+    "prioridade": "media",
+    "titulo": "Pressão baixa",
+    "motivos": [
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "03/11 13:08 [sinais_vitais] Pressão baixa: Pressão sistólica em 120,7 mmHg (mediana anterior 157)"
+    ],
+    "conduta": "Repetir a medida e avaliar hidratação e medicação.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 2,
+    "nivel": "moderado",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0075",
+    "paciente_id": "P06",
+    "momento": "2026-11-03 13:38:00",
+    "prioridade": "baixa",
+    "titulo": "Sem sinal",
+    "motivos": [
+      "sem_sinal"
+    ],
+    "evidencias": [
+      "03/11 13:09 [sinais_vitais] Sem sinal: Frequência respiratória sem leitura válida há 30 min"
+    ],
+    "conduta": "Verificar o posicionamento do sensor.",
+    "destinatarios": [
+      "Enfermagem (verificar sensor)"
+    ],
+    "risco": 4.5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0076",
+    "paciente_id": "P06",
+    "momento": "2026-11-03 14:19:00",
+    "prioridade": "media",
+    "titulo": "Frequência cardíaca alta",
+    "motivos": [
+      "fc_alta"
+    ],
+    "evidencias": [
+      "03/11 14:17 [sinais_vitais] Frequência cardíaca alta: Frequência cardíaca em 120,7 bpm (mediana anterior 100)"
+    ],
+    "conduta": "Conferir o ritmo e procurar dor, febre ou sangramento.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 4.5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0077",
+    "paciente_id": "P01",
+    "momento": "2026-11-03 14:21:00",
+    "prioridade": "baixa",
+    "titulo": "Sem sinal",
+    "motivos": [
+      "sem_sinal"
+    ],
+    "evidencias": [
+      "03/11 13:52 [sinais_vitais] Sem sinal: Pressão sistólica sem leitura válida há 30 min"
+    ],
+    "conduta": "Verificar o posicionamento do sensor.",
+    "destinatarios": [
+      "Enfermagem (verificar sensor)"
+    ],
+    "risco": 2,
+    "nivel": "moderado",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0078",
+    "paciente_id": "P06",
+    "momento": "2026-11-03 14:21:00",
+    "prioridade": "critica",
+    "titulo": "Falta de ar com sinais vitais alterados",
+    "motivos": [
+      "insuficiencia_respiratoria",
+      "dor_no_peito_com_alteracao",
+      "dificuldade_respiratoria",
+      "dor_no_peito",
+      "falta_de_ar",
+      "cansaco",
+      "fadiga_vocal",
+      "inchaco",
+      "tontura"
+    ],
+    "evidencias": [
+      "03/11 14:03 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 89,8% (limite 90; mediana anterior 93)",
+      "03/11 14:20 [audio] Fala com sinais de falta de ar: palavras entre pausas 3,2 (normal: 6,2); respirações audíveis por minuto 18,5 (normal: 3,2)",
+      "03/11 14:20 [audio] Dor no peito: “pressão no peito” em: Também senti uma pressão no peito e um pouco de tontura.",
+      "03/11 14:20 [audio] Falta de ar: “falta de ar” em: Sentiu falta de ar? Sim, senti.",
+      "03/11 14:20 [audio] Cansaço: “cansaço” em: Estou com muito cansaço.",
+      "03/11 14:20 [audio] Voz com sinais de cansaço: ritmo da fala 98,8 palavras/min (normal: 150,5); fração do tempo em pausa 0,42 (normal: 0,25); variação do tom 5,7 semitons (normal: 7,5)",
+      "03/11 14:20 [audio] Inchaço: “inchadas” em: À noite, minhas pernas estão inchadas.",
+      "03/11 14:20 [audio] Tontura: “tontura” em: Também senti uma pressão no peito e um pouco de tontura."
+    ],
+    "conduta": "Avaliar à beira do leito agora; conferir oxigenação e via aérea.",
+    "destinatarios": [
+      "Médico responsável",
+      "Enfermagem"
+    ],
+    "risco": 13.5,
+    "nivel": "critico",
+    "estado": "escalado",
+    "historico": [
+      {
+        "acao": "escalado",
+        "id": "A0078",
+        "paciente_id": "P06",
+        "momento": "2026-11-03 14:31:00",
+        "para": "Médico de plantão"
+      }
+    ]
+  },
+  {
+    "id": "A0079",
+    "paciente_id": "P01",
+    "momento": "2026-11-03 14:51:00",
+    "prioridade": "media",
+    "titulo": "Frequência cardíaca alta",
+    "motivos": [
+      "fc_alta"
+    ],
+    "evidencias": [
+      "03/11 14:49 [sinais_vitais] Frequência cardíaca alta: Frequência cardíaca em 115 bpm (mediana anterior 58)"
+    ],
+    "conduta": "Conferir o ritmo e procurar dor, febre ou sangramento.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 2,
+    "nivel": "moderado",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0080",
+    "paciente_id": "P03",
+    "momento": "2026-11-03 15:02:00",
+    "prioridade": "media",
+    "titulo": "Respiração lenta",
+    "motivos": [
+      "fr_baixa"
+    ],
+    "evidencias": [
+      "03/11 15:00 [sinais_vitais] Respiração lenta: Frequência respiratória em 16,9 irpm (mediana anterior 28)"
+    ],
+    "conduta": "Avaliar a sedação e o nível de consciência.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 3.5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0081",
+    "paciente_id": "P03",
+    "momento": "2026-11-03 15:04:00",
+    "prioridade": "media",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "03/11 15:02 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 92% (mediana anterior 97)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 3.5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0082",
+    "paciente_id": "P03",
+    "momento": "2026-11-03 15:11:00",
+    "prioridade": "critica",
+    "titulo": "Falta de ar com sinais vitais alterados",
+    "motivos": [
+      "insuficiencia_respiratoria",
+      "dor_no_peito_com_alteracao",
+      "dor_no_peito",
+      "falta_de_ar",
+      "cansaco",
+      "inchaco",
+      "tontura"
+    ],
+    "evidencias": [
+      "03/11 15:02 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 92% (mediana anterior 97)",
+      "03/11 15:10 [audio] Falta de ar: “falta de ar” em: Sentiu falta de ar? Senti sim.",
+      "03/11 15:10 [audio] Dor no peito: “pressão no peito” em: Também sentiu uma pressão no peito e um pouco de tontura.",
+      "03/11 15:10 [audio] Cansaço: “cansaço” em: Estou com muito cansaço.",
+      "03/11 15:10 [audio] Inchaço: “inchadas” em: Agora está mais fraca, mas voltou 2 vezes depois de ontem à noite e as pernas estão inchadas.",
+      "03/11 15:10 [audio] Tontura: “tontura” em: Também sentiu uma pressão no peito e um pouco de tontura."
+    ],
+    "conduta": "Avaliar à beira do leito agora; conferir oxigenação e via aérea.",
+    "destinatarios": [
+      "Médico responsável",
+      "Enfermagem"
+    ],
+    "risco": 12.5,
+    "nivel": "critico",
+    "estado": "escalado",
+    "historico": [
+      {
+        "acao": "escalado",
+        "id": "A0082",
+        "paciente_id": "P03",
+        "momento": "2026-11-03 15:21:00",
+        "para": "Médico de plantão"
+      }
+    ]
+  },
+  {
+    "id": "A0083",
+    "paciente_id": "P07",
+    "momento": "2026-11-03 15:18:00",
+    "prioridade": "alta",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "03/11 15:16 [sinais_vitais] Saturação baixa: Saturação de oxigênio chegou a 86,9% (limite 90; mediana anterior 99)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0084",
+    "paciente_id": "P04",
+    "momento": "2026-11-03 15:19:00",
+    "prioridade": "alta",
+    "titulo": "Pressão baixa",
+    "motivos": [
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "03/11 15:17 [sinais_vitais] Pressão baixa: Pressão sistólica em 89,5 mmHg (limite 90; mediana anterior 90)"
+    ],
+    "conduta": "Repetir a medida e avaliar hidratação e medicação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 7.0,
+    "nivel": "critico",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0085",
+    "paciente_id": "P03",
+    "momento": "2026-11-03 15:34:00",
+    "prioridade": "alta",
+    "titulo": "Respiração rápida",
+    "motivos": [
+      "fr_alta"
+    ],
+    "evidencias": [
+      "03/11 15:32 [sinais_vitais] Respiração rápida: Frequência respiratória em 31 irpm (limite 30; mediana anterior 28)"
+    ],
+    "conduta": "Avaliar o esforço respiratório.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 13.5,
+    "nivel": "critico",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0086",
+    "paciente_id": "P06",
+    "momento": "2026-11-03 15:56:00",
+    "prioridade": "critica",
+    "titulo": "Pressão ou batimentos baixos depois de dose fora do esperado",
+    "motivos": [
+      "efeito_de_medicacao",
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "02/11 16:00 [prescricao] Dose acima do limite: losartana: 500 mg/dia, acima do limite de 100",
+      "03/11 15:54 [sinais_vitais] Pressão baixa: Pressão sistólica em 83,8 mmHg (limite 90; mediana anterior 114)"
+    ],
+    "conduta": "Rever a prescrição antes da próxima dose e medir a pressão de novo.",
+    "destinatarios": [
+      "Médico responsável",
+      "Enfermagem"
+    ],
+    "risco": 16.5,
+    "nivel": "critico",
+    "estado": "escalado",
+    "historico": [
+      {
+        "acao": "escalado",
+        "id": "A0086",
+        "paciente_id": "P06",
+        "momento": "2026-11-03 16:06:00",
+        "para": "Médico de plantão"
+      }
+    ]
+  },
+  {
+    "id": "A0087",
+    "paciente_id": "P03",
+    "momento": "2026-11-03 16:44:00",
+    "prioridade": "alta",
+    "titulo": "Pressão baixa",
+    "motivos": [
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "03/11 16:42 [sinais_vitais] Pressão baixa: Pressão sistólica chegou a 87,4 mmHg (limite 90; mediana anterior 103)"
+    ],
+    "conduta": "Repetir a medida e avaliar hidratação e medicação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 13.5,
+    "nivel": "critico",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0088",
+    "paciente_id": "P02",
+    "momento": "2026-11-03 16:59:00",
+    "prioridade": "alta",
+    "titulo": "Respiração rápida",
+    "motivos": [
+      "fr_alta"
+    ],
+    "evidencias": [
+      "03/11 16:57 [sinais_vitais] Respiração rápida: Frequência respiratória em 35 irpm (limite 30; mediana anterior 25)"
+    ],
+    "conduta": "Avaliar o esforço respiratório.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0089",
+    "paciente_id": "P03",
+    "momento": "2026-11-03 17:03:00",
+    "prioridade": "alta",
+    "titulo": "Respiração lenta",
+    "motivos": [
+      "fr_baixa"
+    ],
+    "evidencias": [
+      "03/11 16:59 [sinais_vitais] Respiração lenta: Frequência respiratória em 7,1 irpm (mediana anterior 28)"
+    ],
+    "conduta": "Avaliar a sedação e o nível de consciência.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 13.5,
+    "nivel": "critico",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0090",
+    "paciente_id": "P02",
+    "momento": "2026-11-03 17:05:00",
+    "prioridade": "baixa",
+    "titulo": "Sem sinal",
+    "motivos": [
+      "sem_sinal"
+    ],
+    "evidencias": [
+      "03/11 16:36 [sinais_vitais] Sem sinal: Pressão sistólica sem leitura válida há 30 min"
+    ],
+    "conduta": "Verificar o posicionamento do sensor.",
+    "destinatarios": [
+      "Enfermagem (verificar sensor)"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0091",
+    "paciente_id": "P07",
+    "momento": "2026-11-03 18:49:00",
+    "prioridade": "alta",
+    "titulo": "Respiração rápida",
+    "motivos": [
+      "fr_alta"
+    ],
+    "evidencias": [
+      "03/11 18:47 [sinais_vitais] Respiração rápida: Frequência respiratória em 30,7 irpm (limite 30; mediana anterior 26)"
+    ],
+    "conduta": "Avaliar o esforço respiratório.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0092",
+    "paciente_id": "P05",
+    "momento": "2026-11-03 19:16:00",
+    "prioridade": "alta",
+    "titulo": "Pressão baixa",
+    "motivos": [
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "03/11 19:14 [sinais_vitais] Pressão baixa: Pressão sistólica em 86,2 mmHg (limite 90; mediana anterior 126)"
+    ],
+    "conduta": "Repetir a medida e avaliar hidratação e medicação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0093",
+    "paciente_id": "P07",
+    "momento": "2026-11-03 19:33:00",
+    "prioridade": "baixa",
+    "titulo": "Sem sinal",
+    "motivos": [
+      "sem_sinal"
+    ],
+    "evidencias": [
+      "03/11 19:04 [sinais_vitais] Sem sinal: Saturação de oxigênio sem leitura válida há 30 min"
+    ],
+    "conduta": "Verificar o posicionamento do sensor.",
+    "destinatarios": [
+      "Enfermagem (verificar sensor)"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0094",
+    "paciente_id": "P05",
+    "momento": "2026-11-03 21:30:00",
+    "prioridade": "alta",
+    "titulo": "Pressão baixa",
+    "motivos": [
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "03/11 21:28 [sinais_vitais] Pressão baixa: Pressão sistólica em 87,3 mmHg (limite 90; mediana anterior 118)"
+    ],
+    "conduta": "Repetir a medida e avaliar hidratação e medicação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0095",
+    "paciente_id": "P03",
+    "momento": "2026-11-03 21:36:00",
+    "prioridade": "alta",
+    "titulo": "Pressão baixa",
+    "motivos": [
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "03/11 21:34 [sinais_vitais] Pressão baixa: Pressão sistólica em 88,7 mmHg (limite 90; mediana anterior 103)"
+    ],
+    "conduta": "Repetir a medida e avaliar hidratação e medicação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 4.5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0096",
+    "paciente_id": "P07",
+    "momento": "2026-11-03 23:24:00",
+    "prioridade": "media",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "03/11 23:22 [sinais_vitais] Saturação baixa: Saturação de oxigênio em 91,5% (mediana anterior 98)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 2,
+    "nivel": "moderado",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0097",
+    "paciente_id": "P05",
+    "momento": "2026-11-04 01:38:00",
+    "prioridade": "alta",
+    "titulo": "Pressão baixa",
+    "motivos": [
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "04/11 01:36 [sinais_vitais] Pressão baixa: Pressão sistólica em 89,2 mmHg (limite 90; mediana anterior 117)"
+    ],
+    "conduta": "Repetir a medida e avaliar hidratação e medicação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0098",
+    "paciente_id": "P03",
+    "momento": "2026-11-04 02:57:00",
+    "prioridade": "media",
+    "titulo": "Respiração rápida",
+    "motivos": [
+      "fr_alta"
+    ],
+    "evidencias": [
+      "04/11 02:55 [sinais_vitais] Respiração rápida: Frequência respiratória chegou a 20,3 irpm (mediana anterior 12)"
+    ],
+    "conduta": "Avaliar o esforço respiratório.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 3.5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0099",
+    "paciente_id": "P03",
+    "momento": "2026-11-04 04:55:00",
+    "prioridade": "alta",
+    "titulo": "Pressão baixa",
+    "motivos": [
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "04/11 04:53 [sinais_vitais] Pressão baixa: Pressão sistólica em 84,3 mmHg (limite 90; mediana anterior 96)"
+    ],
+    "conduta": "Repetir a medida e avaliar hidratação e medicação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 4.5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0100",
+    "paciente_id": "P03",
+    "momento": "2026-11-04 05:06:00",
+    "prioridade": "alta",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "04/11 05:04 [sinais_vitais] Saturação baixa: Saturação de oxigênio chegou a 88,2% (limite 90; mediana anterior 97)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 4.5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0101",
+    "paciente_id": "P03",
+    "momento": "2026-11-04 06:56:00",
+    "prioridade": "media",
+    "titulo": "Frequência cardíaca alta",
+    "motivos": [
+      "fc_alta"
+    ],
+    "evidencias": [
+      "04/11 06:54 [sinais_vitais] Frequência cardíaca alta: Frequência cardíaca chegou a 124,6 bpm (mediana anterior 108)"
+    ],
+    "conduta": "Conferir o ritmo e procurar dor, febre ou sangramento.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 4.5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0102",
+    "paciente_id": "P05",
+    "momento": "2026-11-04 08:21:00",
+    "prioridade": "media",
+    "titulo": "Saturação baixa",
+    "motivos": [
+      "spo2_baixa"
+    ],
+    "evidencias": [
+      "04/11 08:19 [sinais_vitais] Saturação baixa: Saturação de oxigênio chegou a 96% (mediana anterior 100)"
+    ],
+    "conduta": "Conferir o sensor e a oxigenação.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 2,
+    "nivel": "moderado",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0103",
+    "paciente_id": "P03",
+    "momento": "2026-11-04 08:29:00",
+    "prioridade": "media",
+    "titulo": "Respiração rápida",
+    "motivos": [
+      "fr_alta"
+    ],
+    "evidencias": [
+      "04/11 08:27 [sinais_vitais] Respiração rápida: Frequência respiratória em 21,5 irpm (mediana anterior 13)"
+    ],
+    "conduta": "Avaliar o esforço respiratório.",
+    "destinatarios": [
+      "Enfermagem"
+    ],
+    "risco": 3.5,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0104",
+    "paciente_id": "P05",
+    "momento": "2026-11-04 08:51:00",
+    "prioridade": "baixa",
+    "titulo": "Sem sinal",
+    "motivos": [
+      "sem_sinal"
+    ],
+    "evidencias": [
+      "04/11 08:22 [sinais_vitais] Sem sinal: Saturação de oxigênio sem leitura válida há 30 min"
+    ],
+    "conduta": "Verificar o posicionamento do sensor.",
+    "destinatarios": [
+      "Enfermagem (verificar sensor)"
+    ],
+    "risco": 2,
+    "nivel": "moderado",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0105",
+    "paciente_id": "P05",
+    "momento": "2026-11-04 09:55:00",
+    "prioridade": "alta",
+    "titulo": "Pressão baixa",
+    "motivos": [
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "04/11 09:53 [sinais_vitais] Pressão baixa: Pressão sistólica em 88,9 mmHg (limite 90; mediana anterior 128)"
+    ],
+    "conduta": "Repetir a medida e avaliar hidratação e medicação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0106",
+    "paciente_id": "P03",
+    "momento": "2026-11-04 12:11:00",
+    "prioridade": "baixa",
+    "titulo": "Sem sinal",
+    "motivos": [
+      "sem_sinal"
+    ],
+    "evidencias": [
+      "04/11 11:42 [sinais_vitais] Sem sinal: Frequência cardíaca sem leitura válida por 30 min"
+    ],
+    "conduta": "Verificar o posicionamento do sensor.",
+    "destinatarios": [
+      "Enfermagem (verificar sensor)"
+    ],
+    "risco": 0,
+    "nivel": "baixo",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0107",
+    "paciente_id": "P03",
+    "momento": "2026-11-04 17:20:00",
+    "prioridade": "alta",
+    "titulo": "Frequência cardíaca alta",
+    "motivos": [
+      "fc_alta"
+    ],
+    "evidencias": [
+      "04/11 17:18 [sinais_vitais] Frequência cardíaca alta: Frequência cardíaca em 136,9 bpm (limite 130; mediana anterior 113)"
+    ],
+    "conduta": "Conferir o ritmo e procurar dor, febre ou sangramento.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0108",
+    "paciente_id": "P03",
+    "momento": "2026-11-04 18:15:00",
+    "prioridade": "alta",
+    "titulo": "Pressão baixa",
+    "motivos": [
+      "pas_baixa"
+    ],
+    "evidencias": [
+      "04/11 18:13 [sinais_vitais] Pressão baixa: Pressão sistólica em 87,1 mmHg (limite 90; mediana anterior 100)"
+    ],
+    "conduta": "Repetir a medida e avaliar hidratação e medicação.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  },
+  {
+    "id": "A0109",
+    "paciente_id": "P03",
+    "momento": "2026-11-04 18:54:00",
+    "prioridade": "alta",
+    "titulo": "Respiração rápida",
+    "motivos": [
+      "fr_alta"
+    ],
+    "evidencias": [
+      "04/11 18:52 [sinais_vitais] Respiração rápida: Frequência respiratória em 32,7 irpm (limite 30; mediana anterior 23)"
+    ],
+    "conduta": "Avaliar o esforço respiratório.",
+    "destinatarios": [
+      "Enfermagem",
+      "Médico responsável"
+    ],
+    "risco": 3,
+    "nivel": "alto",
+    "estado": "aberto",
+    "historico": []
+  }
+]

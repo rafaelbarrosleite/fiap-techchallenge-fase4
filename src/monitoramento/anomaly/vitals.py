@@ -14,7 +14,8 @@ ORIGEM = "sinais_vitais"
 
 
 def _valor(v: float, sinal: dict) -> str:
-    return f"{v:.0f}%" if sinal["unidade"] == "%" else f"{v:.0f} {sinal['unidade']}"
+    n = f"{round(v, 1):g}".replace(".", ",")  # com uma casa: 89,8 não aparece como "90 (limite 90)"
+    return n + ("%" if sinal["unidade"] == "%" else f" {sinal['unidade']}")
 
 
 def limpar(df: pd.DataFrame, cfg: dict) -> pd.DataFrame:
@@ -72,14 +73,20 @@ def detectar(paciente: str, suave: pd.DataFrame, z: pd.DataFrame, cfg: dict, mod
             for a, b, det in _trechos(lim | desvio, pers, unir):
                 pior = float(np.nanmin(v[a:b + 1]) if sinal < 0 else np.nanmax(v[a:b + 1]))
                 # Um minuto isolado além do limite não basta para gravidade alta.
-                clinico = bool(_trechos(lim[a:b + 1], pers, 0))
-                usados = [n for n, m in (("limite", clinico), ("desvio", desvio[a:b + 1].any())) if m]
+                clinicos = _trechos(lim[a:b + 1], pers, 0)
+                usados = [n for n, m in (("limite", clinicos), ("desvio", desvio[a:b + 1].any())) if m]
                 antes = v[max(0, a - cfg["linha_base_min"]):a]
-                habitual = f"; mediana anterior {np.nanmedian(antes):.0f}" if np.isfinite(antes).any() else ""
-                texto = (f"{c['nome']} chegou a {_valor(pior, c)}"
-                         + (f" (limite {c[chave]}{habitual})" if clinico else f" ({habitual[2:] or 'sem histórico'})"))
-                eventos.append(Evento(paciente, ORIGEM, c[lado], "alta" if clinico else "media", t[a], t[b], t[det],
-                                      texto, "+".join(usados)))
+                habitual = f"mediana anterior {np.nanmedian(antes):.0f}" if np.isfinite(antes).any() else "sem histórico"
+                alta_em = a + clinicos[0][2] if clinicos else None
+
+                def texto(valor: float, clinico: bool, verbo: str, c=c, chave=chave, habitual=habitual) -> str:
+                    return f"{c['nome']} {verbo} {_valor(valor, c)} ({f'limite {c[chave]}; ' if clinico else ''}{habitual})"
+
+                eventos.append(Evento(
+                    paciente, ORIGEM, c[lado], "alta" if clinicos else "media", t[a], t[b], t[det],
+                    texto(pior, bool(clinicos), "chegou a"), "+".join(usados),
+                    descricao_inicial=texto(v[det], bool(clinicos) and alta_em <= det, "em"),
+                    agravado_em=t[alta_em] if clinicos and alta_em > det else None))
                 ocupado[max(0, a - unir):b + unir + 1] = True
 
     if modelo is not None and "isolation_forest" in metodos:
@@ -102,7 +109,8 @@ def sem_sinal(paciente: str, limpo: pd.DataFrame, cfg: dict) -> list[Evento]:
     """Sensor sem leitura válida: não é piora do paciente, mas o monitoramento está cego."""
     t = list(limpo.index.to_pydatetime())
     return [Evento(paciente, ORIGEM, "sem_sinal", "baixa", t[a], t[b], t[det],
-                   f"{c['nome']} sem leitura válida por {b - a + 1} min", "cobertura")
+                   f"{c['nome']} sem leitura válida por {b - a + 1} min", "cobertura",
+                   f"{c['nome']} sem leitura válida há {cfg['sem_sinal_min']} min")
             for s, c in cfg["sinais"].items()
             for a, b, det in _trechos(limpo[s].isna().to_numpy(), cfg["sem_sinal_min"], 0)]
 
